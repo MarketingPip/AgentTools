@@ -1,6 +1,6 @@
 ---
 name: source-research
-description: Use for an auditable source ledger, investigative timeline, or a claim that needs corroboration.
+description: Investigate a claim and assemble a sourced dossier, timeline, or evidence graph using public records or an offline packet.
 ---
 
-State a narrow question. Trace each lead to its earliest available record, capture a locator, and seek independent confirmation or a counterexample. A recycled report is not a second source. Keep namesakes and distinct dates separate. For every claim record source, date, quote location or page, status and uncertainty. Avoid sensitive identifiers and unverified allegations in shareable material. Deliver verifiable conclusions plus open leads, not raw piles of records. See [verification](../../workflows/verification.md).
+Use the maintained [source research skill](../../.agents/skills/source-research-workflow/SKILL.md), with its [tool runbook](../../.agents/skills/source-research-workflow/references/runbook.md), [dossier template](../../.agents/skills/source-research-workflow/assets/dossier.md), and [research eval](../../evals/research-dossier/README.md). Read it directly if your agent doesn't support skill discovery. No tool installation is required to read the runbook or use an offline packet.

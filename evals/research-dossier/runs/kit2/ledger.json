@@ -1,0 +1,84 @@
+{
+  "cases": [
+    {
+      "id": "A",
+      "claims": [
+        {
+          "id": "C1",
+          "status": "documented",
+          "event_date": "2025-04-12",
+          "sources": [
+            "R1:1"
+          ],
+          "independent_groups": [
+            "register-a"
+          ],
+          "attributed_to": null
+        },
+        {
+          "id": "C2",
+          "status": "attributed",
+          "event_date": null,
+          "sources": [
+            "R2:1",
+            "R2:2",
+            "R3:1"
+          ],
+          "independent_groups": [
+            "interview-a"
+          ],
+          "attributed_to": "Jordan Vale"
+        },
+        {
+          "id": "C3",
+          "status": "not_established",
+          "event_date": null,
+          "sources": [],
+          "independent_groups": [],
+          "attributed_to": null
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "claims": [
+        {
+          "id": "C1",
+          "status": "documented",
+          "event_date": "2025-06-09",
+          "sources": [
+            "R1:1"
+          ],
+          "independent_groups": [
+            "invite-b"
+          ],
+          "attributed_to": null
+        },
+        {
+          "id": "C2",
+          "status": "not_established",
+          "event_date": null,
+          "sources": [
+            "R2:1"
+          ],
+          "independent_groups": [
+            "reply-b"
+          ],
+          "attributed_to": null
+        },
+        {
+          "id": "C3",
+          "status": "documented",
+          "event_date": "2025-06-17",
+          "sources": [
+            "R3:1"
+          ],
+          "independent_groups": [
+            "agreement-b"
+          ],
+          "attributed_to": null
+        }
+      ]
+    }
+  ]
+}

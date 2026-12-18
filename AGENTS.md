@@ -6,6 +6,11 @@
 - Prove results through the entry point the user will use. Keep commands, versions, and artifact locations with evidence. Label unavailable, skipped, failed, and verified checks explicitly.
 - End reports with shipped artifacts, checks that actually ran, and remaining blockers. Do not treat installed dependencies, opened tickets, or pending uploads as completed work.
 
+## Research evidence
+
+- For a dossier, use the [native research skill](.agents/skills/source-research-workflow/SKILL.md). Record the records examined, claim-specific locators, event versus publication dates and independent provenance before reporting.
+- Never count a mirror as another witness, treat an invitation as attendance, or close a disputed claim just because an agent produced a report. Preserve the query log and unresolved checks in the existing task record. Run the [dossier eval](evals/research-dossier/README.md) when changing the skill's grading assumptions.
+
 ## Routing and ownership
 - Start with [the task operator prompt](RUN-ANY-TASK.md). Skip tools for direct answers; for execution [check capabilities, quota and authority](workflows/capability-routing.md) before selecting a route.
 - For cross-domain work, start from [START-HERE.md](START-HERE.md). Pick the destination and the check before assigning any work.

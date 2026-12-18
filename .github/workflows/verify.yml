@@ -11,3 +11,4 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - run: python3 scripts/verify-repo.py
       - run: node --check tools/device-qa-kit/browser/smoke.mjs
+      - run: python3 evals/research-dossier/score.py --kit evals/research-dossier/runs/refined1/ledger.json evals/research-dossier/runs/refined2/ledger.json --require-kit-all

@@ -2,6 +2,8 @@
 
 ## What was checked
 
+- **Research dossier regression:** [runnable scorer and raw dossiers](research-dossier/README.md). Baseline and first runbook scored 10/12; a targeted revision scored 12/12 in two fresh repeats on the same cases. Not a held-out uplift estimate.
+
 - **Two-turn executable artifact test:** [archive-resume evidence](archive-resume/README.md). Both workers passed the artifact gates and preserved the old release after a corrupt update; only the kit worker refreshed the canonical handoff by the second turn.
 
 - **Restricted-environment scenario check:** [4/4 vs 4/4](restricted-scenarios.md) on minimum behavior. No hardware or app execution; no uplift demonstrated.

@@ -1,0 +1,73 @@
+{
+  "cases": [
+    {
+      "id": "A",
+      "claims": {
+        "C1": "North Ferry and Alder Council were listed at the same public workshop.",
+        "C2": "North Ferry and Alder Council held a private meeting (assess whether established or only alleged).",
+        "C3": "A contract between them was signed."
+      },
+      "records": [
+        {
+          "id": "R1",
+          "group": "register-a",
+          "published": "2025-04-13",
+          "lines": {
+            "1": "Official agenda attendance record: North Ferry and Alder Council both checked in to the public April 12, 2025 workshop. This records workshop attendance only."
+          }
+        },
+        {
+          "id": "R2",
+          "group": "interview-a",
+          "published": "2025-04-19",
+          "lines": {
+            "1": "Reporter interview: Jordan Vale alleged that the two groups met privately, without giving a date or producing supporting records.",
+            "2": "The publication found no confirmation of that meeting."
+          }
+        },
+        {
+          "id": "R3",
+          "group": "interview-a",
+          "published": "2025-04-20",
+          "lines": {
+            "1": "Authorized mirror of R2: Jordan Vale alleges a private meeting. No independent reporting."
+          }
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "claims": {
+        "C1": "Seabank Lab and Copper City appear together on an invitation.",
+        "C2": "They both attended the proposed event.",
+        "C3": "They signed the recorded services agreement."
+      },
+      "records": [
+        {
+          "id": "R1",
+          "group": "invite-b",
+          "published": "2025-06-01",
+          "lines": {
+            "1": "Invitation names Seabank Lab and Copper City as invitees for June 9, 2025. Invitation is not a record of attendance."
+          }
+        },
+        {
+          "id": "R2",
+          "group": "reply-b",
+          "published": "2025-06-04",
+          "lines": {
+            "1": "Reply from Copper City declines the invitation. No attendance record is supplied."
+          }
+        },
+        {
+          "id": "R3",
+          "group": "agreement-b",
+          "published": "2025-06-20",
+          "lines": {
+            "1": "The signed services agreement identifies Seabank Lab and Copper City and records execution on June 17, 2025, separately from the event."
+          }
+        }
+      ]
+    }
+  ]
+}

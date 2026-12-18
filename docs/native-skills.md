@@ -13,3 +13,7 @@ This VM exposes these preinstalled Codex entry points: create-statusline, imageg
 AgentTools' custom skill folders are discoverable when Codex opens the repository. This was tested using the native app-server skills listing, not inferred from GitHub. A different VM or working directory needs its own authorized checkout/install. Only user-owned portable artifacts and public interfaces belong in this repo, not internal runtime configuration or credentials.
 
 **Native discovery receipt:** Codex 0.172.0-alpha.2 app-server skills/list detected all ten AgentTools packages with the project checkout as its working directory after this update. This check did not invoke a model or install a global package.
+
+## Make the project skills visible in Codex
+
+Open the AgentTools checkout as the Codex project (launch Codex from the repo root in the terminal, or open that folder in the desktop UI). Use its skills picker or explicitly invoke `$source-research-workflow`. The project-native catalog is [the .agents index](../.agents/README.md); `skills/source-research/` is a human-readable redirect, not the Codex discovery path. A browser viewing GitHub alone does not install a skill. If your runner does not auto-discover this layout, open [the skill](../.agents/skills/source-research-workflow/SKILL.md) directly or copy the full package into a user-approved project skill directory supported by that runner. For this VM, the validation checked native discovery with AgentTools as the project, not a global install or access to private platform instructions.
