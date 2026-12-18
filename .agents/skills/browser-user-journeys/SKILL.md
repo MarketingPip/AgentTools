@@ -11,3 +11,5 @@ description: Test an owned or authorized app as a realistic user in a browser. U
 4. Convert a confirmed defect into a reproducible test with a clean fixture. Include a deliberate negative control to prove the relay does not pass a broken app. Report confirmed behavior and friction separately from design suggestions.
 
 See the [sample personas](assets/personas.feature) and [AgentTools device fixture](https://github.com/MarketingPip/AgentTools/tree/main/tools/device-qa-kit/browser). Use the maintained [agent-browser](https://github.com/vercel-labs/agent-browser) or [Playwright MCP](https://github.com/microsoft/playwright-mcp) when approved and available. Use [Impeccable](https://github.com/pbakaus/impeccable) for design critique and keep its advice distinct from demonstrated UI behavior.
+
+For repeatable video from a sanitized local fixture use [Browser Capture](../../../tools/browser-capture/README.md). For gameplay acceptance use [Game Studio QA](../game-studio-qa/SKILL.md).

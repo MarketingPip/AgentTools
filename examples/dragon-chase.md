@@ -15,3 +15,7 @@
 4. Compare image pairs before/after concealment and review the full decoded shot. Store frame indices, plot any movement problems and preserve earlier versions.
 
 The full archive inventory and restore information are held with the [Tibia project backups](https://github.com/MarketingPip/tibia-tools/pull/2). This repository links the example instead of copying game art and project backups into the shared handbook.
+
+## Rebuild the actual scene
+
+Use the [editable archive and commands](../tools/chase-replay/README.md) to compile the original layers and render the scene again. This is the same V3 project, not a substitute image or an attempt to regenerate the art.

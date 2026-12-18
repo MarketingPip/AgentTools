@@ -1,0 +1,35 @@
+{
+  "type": "actual Playwright recording of a synthetic local HTML fixture; not archival footage",
+  "browser": "161.0.8219.4",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "opened": "fixture.html",
+  "captured": [
+    "01-opening.png",
+    "02-evidence.png",
+    "local-browser-walkthrough.webm"
+  ],
+  "verified": {
+    "scrolled": true,
+    "clicked": true,
+    "visibleText": "SAMPLE-042",
+    "externalRequestCount": 0,
+    "pageErrors": [],
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "format": {
+        "duration": "5.720000"
+      }
+    }
+  }
+}

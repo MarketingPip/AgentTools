@@ -12,3 +12,5 @@ description: Turn agreed behavior into a runnable acceptance scenario and implem
 5. Report criterion → test → observed result. Distinguish pass, fail, blocked and not run. Include the command and evidence path.
 
 Reference: [Cucumber's Gherkin specification](https://cucumber.io/docs/gherkin/reference/).
+
+For playable games, hand off from model/rules tests to [Game Studio QA](../game-studio-qa/SKILL.md) for real input, replay and negative controls.
