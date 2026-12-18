@@ -17,6 +17,7 @@ Give any agent the [copy-ready task prompt](RUN-ANY-TASK.md), even offline. Use 
 | Resume after context loss; verify end-to-end completion | [Checkpoints and closeout](workflows/resume-and-close.md) |
 | A task loop with retry and stop rules | [Task execution workflow](workflows/task-execution.md) |
 | Tested studio, TDD and browser skills | [Project skill packages](.agents/README.md) |
+| Delivery status across projects | [Delivery ledger](docs/delivery-ledger.md) |
 | How to select, write, and test skills | [Skill lifecycle](workflows/skill-lifecycle.md) |
 | Find skills beyond this repo (skills.sh, official libraries, fallback) | [Skill discovery](docs/find-skills.md) |
 | Research or backup evidence | [Verification and evidence](workflows/verification.md) |

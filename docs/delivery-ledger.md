@@ -1,0 +1,19 @@
+# Delivery ledger
+
+Snapshot: 2026-12-18. This is the cross-project index, not a replacement for each repository's PR and tests. An incoming follow-up adds to the relevant row unless the owner explicitly replaces it. Do not close a row until the acceptance evidence was run on the delivered revision. See [resume and close](../workflows/resume-and-close.md).
+
+| Deliverable | Status | Where to verify or what remains |
+| --- | --- | --- |
+| AgentTools project-native skills | On main | All 12 actual `SKILL.md` files fetched with matching metadata at [ea908ff](https://github.com/MarketingPip/AgentTools/commit/ea908ff648c47e7e7a14d22dd92853c0075eb220). See [VM skill inventory](native-skills.md) and [.agents catalog](../.agents/README.md). |
+| San Lázaro evidence template | On main | [Editable project and renderer](../tools/evidence-cut/README.md). |
+| Browser-capture evidence fix | Open PR | [AgentTools #1](https://github.com/MarketingPip/AgentTools/pull/1) contains Chromium and FFmpeg receipts and two failing negative controls. Not yet on main. |
+| Broader resource-to-workflow inventory | Open | Recover the user's previously supplied sources by domain; mark each as reference, packaged, executable or verified. Coding, health and finance are separate acceptance tracks. High-stakes workflows require primary sources, provenance, safety boundaries and reviewed test cases. Do not equate a successful install with coverage. |
+| Agent skill routing evaluation | Baseline on main; further comparison pending | [Eval index](../evals/README.md). The new held-out comparison is not the existing routing or targeted browser regression result. |
+| Tibia scene and screenshot tools | On main | [Tibia Tools #1](https://github.com/MarketingPip/tibia-tools/pull/1) merged. |
+| Tibia sprite and animation archives | Open PR | [Tibia Tools #2](https://github.com/MarketingPip/tibia-tools/pull/2). Recheck the failing casebook gate before considering a merge. |
+| Tibia screenshot-to-OTBM, repeatable maps and residual evidence | Open PR | [Tibia Tools #3](https://github.com/MarketingPip/tibia-tools/pull/3). Authored map fixtures have known-answer evidence. The three TibiaPlay screenshots are not verified native OTBMs. |
+| OT World Studio real 8.60 map and review | Open PR | [OT World Studio #1](https://github.com/MarketingPip/ot-world-studio/pull/1). The ground-only screenshot and OTBM cover this fixture, not stacked or multi-floor maps. |
+| OT World Studio desktop workspace | Running | [Implementation task](codex://threads/6b250473-6cb0-83e9-8c7e-081ea347e195?hostId=durable). Require actual browser Gherkin, isolated tabs, searchable native picker, loss-aware export and screenshots. Local-model personas are exploratory, not human usability proof. |
+| OT World Studio in-editor AI agent | Running in the same task, separate from personas | Require actual local-model UI run through the provider and validated map actions where supported, plus isolation, undo and error checks. Do not count fake provider tests as live Bonsai proof. |
+
+Keep installed third-party packages, project skills, host-provided capabilities and private runtime files separate. If a VM-scoped installation can no longer be located, record its pinned origin and status rather than reporting it as still installed or copying private host state.
