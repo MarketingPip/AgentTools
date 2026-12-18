@@ -1,0 +1,44 @@
+{
+  "series":"THE PAPER TRAIL",
+  "title":"The San Lázaro file",
+  "place":"SAN LÁZARO  /  MEXICO CITY",
+  "latitude":19.4296,
+  "longitude":-99.1195,
+  "case_id":"PGR/11-15-01",
+  "fps":30,
+  "seconds":[5,5,5,6,4],
+  "source_cards":[
+    {
+      "tag":"01   /   NEWSPAPER",
+      "title":"A case number in print",
+      "source":"Crónica de Hoy · English translation published by Narco News",
+      "date":"2001",
+      "excerpt":"investigation number",
+      "url":"https://www.narconews.com/Issue14/mexicancapitol1.html",
+      "caption":"Start with the identifier, not the headline."
+    },
+    {
+      "tag":"02   /   OFFICIAL MINUTES",
+      "title":"The same number, seven years later",
+      "source":"PGR Information Committee · Acta 16 · p. 3, §6.1",
+      "date":"2008",
+      "image":"assets/acta-16-crop.png",
+      "highlight":[0.006,0.51,0.172,0.91],
+      "url":"https://stastdgv2portfgr032.blob.core.windows.net/transparencia/AccesoalaInformacion/Actas2008/Acta_16.pdf#page=3",
+      "caption":"The committee authorized more time to look for records."
+    },
+    {
+      "tag":"03   /   DISCLOSURE RECORD",
+      "title":"Neither confirm nor deny",
+      "source":"PGR Information Committee · Acta 18 · p. 6, §III.3.1",
+      "date":"2008",
+      "image":"assets/acta-18-crop.png",
+      "highlight":[0.014,0.50,0.902,0.66],
+      "url":"https://stastdgv2portfgr032.blob.core.windows.net/transparencia/AccesoalaInformacion/Actas2008/Acta_18.pdf#page=6",
+      "caption":"For two related requests, the majority proposed withholding whether the file existed."
+    }
+  ],
+  "end_title":"What the record shows",
+  "end_lines":["A documented disclosure decision.","The final court outcome remains unverified."],
+  "map_credit":"Map data: Natural Earth · Location graphic, not footage"
+}

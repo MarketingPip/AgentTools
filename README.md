@@ -15,6 +15,8 @@ A private toolbox for agents working on MarketingPip projects. It contains reusa
 | A task loop with retry and stop rules | [Task execution workflow](workflows/task-execution.md) |
 | How to select, write, and test skills | [Skill lifecycle](workflows/skill-lifecycle.md) |
 | Research or backup evidence | [Verification and evidence](workflows/verification.md) |
+| Evidence video renderer and editable examples | [Evidence Cut](tools/evidence-cut/README.md) |
+| Browser-WASM and hardware QA options | [Unkernel evaluation](docs/research/unkernel.md) |
 | Project-specific reusable work | [Project index](docs/project-index.md) |
 
 Keep credentials, private runtime instructions, raw customer material, and vendor images out of Git.

@@ -19,3 +19,5 @@ For parallel work, assign one artifact and path owner to each worker. Include in
 
 ## Reuse before rewriting
 Write down which capability is missing. Review upstream documentation, platform support, terms, release activity, and known failure modes. Compare an existing tool, a small adapter, and only then a custom implementation. Benchmark the user's real path with the same input and settings. Profile separately: environment/boot, I/O/network, and application CPU. Optimize the largest measured component and prove the same acceptance checks on the new path. A different language is not a success criterion.
+
+Use a [worker brief](../templates/worker-brief.md) for Codex or another coding agent. An example: one worker owns the browser fixture, one researches supported device runners, and the coordinator alone writes or advances the shared Git branch. The workers return evidence, not just a completion label.

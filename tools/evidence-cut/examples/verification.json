@@ -1,0 +1,14 @@
+{
+  "profile": "examples/synthetic.json",
+  "status": "pass",
+  "render_command": "python render.py --project examples/synthetic.json --out template-preview.mp4",
+  "duration_seconds": 15,
+  "width": 1920,
+  "height": 1080,
+  "frames": 360,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "full_decode": "passed",
+  "original_example_stills": "Five original example stills matched the VM renderer pixel for pixel.",
+  "scope": "Synthetic editor fixture; original evidence project is also included separately."
+}
