@@ -7,6 +7,7 @@
 - End reports with shipped artifacts, checks that actually ran, and remaining blockers. Do not treat installed dependencies, opened tickets, or pending uploads as completed work.
 
 ## Routing and ownership
+- For cross-domain work, start from [START-HERE.md](START-HERE.md). Pick the destination and the check before assigning any work.
 - Open [the discoverable skills](.agents/README.md) or the [reference catalog](skills/README.md). Read the selected SKILL.md and only the references needed for the task. Repository skills are operating guides, not authorization to run external actions.
 - Check existing tools and benchmark the actual bottleneck before proposing a rewrite. Use the [task loop](workflows/task-execution.md) for nontrivial work. Give parallel workers independent paths and one coordinator.
 - Keep project-specific code with its owner listed in the [project index](docs/project-index.md). Compare changes against the branch you actually reviewed, avoid force-pushes, and never treat a previous green run as a new verification.

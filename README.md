@@ -3,6 +3,7 @@
 A private toolbox for agents working on MarketingPip projects. It contains reusable procedures, local test tools, and evidence from known runs. Product code stays in its own repository.
 
 ## Start here
+Point any agent at [START-HERE.md](START-HERE.md) for the task-based handbook.
 
 1. Read [AGENTS.md](AGENTS.md) for the repository rules.
 2. Pick a [discoverable skill](.agents/README.md) or consult the [reference catalog](skills/README.md).

@@ -10,5 +10,12 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [spec-driven-tdd](skills/spec-driven-tdd/SKILL.md) | Turn the behavior into a Gherkin scenario and prove red → green → refactor. |
 | [browser-user-journeys](skills/browser-user-journeys/SKILL.md) | Explore realistic keyboard, first-use, mobile and recovery paths. |
 | [bounded-task-loop](skills/bounded-task-loop/SKILL.md) | Use a finite Ralph-style loop with visible state and a completion gate. |
+| [work-coordinator](skills/work-coordinator/SKILL.md) | Assign and integrate independent work across any job. |
+| [writing-workbench](skills/writing-workbench/SKILL.md) | Produce reviewed, usable writing for a real audience. |
+| [source-research-workflow](skills/source-research-workflow/SKILL.md) | Produce an auditable fact check or source ledger. |
 
 The project follows the [Agent Skills format](https://agentskills.io/specification) and [Codex project skill layout](https://developers.openai.com/codex/skills/). For a maintained external skill, start with [the upstream catalog](../docs/upstream-skills.md).
+
+## Validation
+
+All nine project packages passed the official Agent Skills `skills-ref validate` implementation and Codex skill-creator's `quick_validate.py`. A malformed folder/name fixture was rejected by the reference validator. Run either validator on new packages and run the skill's executable examples separately; schema validity does not prove useful behavior.
