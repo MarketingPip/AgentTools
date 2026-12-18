@@ -4,11 +4,21 @@ This sample records a real Chromium page loading a synthetic local fixture, smoo
 
 From `tools/browser-capture` inside AgentTools, first install the existing pinned Playwright dependencies in `tools/device-qa-kit/browser` with `npm ci` and provision matching Chromium and FFmpeg using its Playwright CLI (`npx playwright install chromium`). You also need host `ffprobe` (comes with FFmpeg). Reuse an existing matching browser cache with `PLAYWRIGHT_BROWSERS_PATH`. No packages or browsers are downloaded by the capture script.
 
+`click.evidenceRegion` is required (for example, `#evidence`). It must match exactly one attached, hidden element just before the click. After the click, that region and the exact `click.expectedText` inside it must become visible. Text elsewhere on the page does not count; failed verification writes no receipt. Update existing shot specs to include this selector.
+
 ```sh
 node capture.mjs shots.json ./capture-results
 ```
 
 To run the example from another location, point `BROWSER_QA_ROOT` to the directory containing the same device QA `package.json` and installed Node dependencies. Defaults use the relative repo layout. The fixture must be an HTML file within this example folder; all external browser requests are blocked and any attempted external request fails the run. Use an unused output directory to avoid clobbering previous evidence. Output: a genuine Playwright-recorded WebM with no audio, opening and evidence PNGs, and a JSON verification receipt. The Playwright-generated intermediate WebM can be removed after checking the named deliverable.
+
+## Regression test
+
+```sh
+node --test capture.test.mjs
+```
+
+This runs the capture entry point against real Chromium, checks the successful WebM with FFmpeg, and verifies that a visible marker outside a card with a disabled click handler cannot produce a receipt.
 
 ## Look at the real capture
 
