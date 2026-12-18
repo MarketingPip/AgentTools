@@ -1,0 +1,20 @@
+# AgentTools
+
+A private toolbox for agents working on MarketingPip projects. It contains reusable procedures, local test tools, and evidence from known runs. Product code stays in its own repository.
+
+## Start here
+
+1. Read [AGENTS.md](AGENTS.md) for the repository rules.
+2. Pick the closest skill in the [skill catalog](skills/README.md).
+3. Follow the linked workflow, run the acceptance checks, and record what actually passed with the [handoff template](templates/task-handoff.md).
+4. Run `python3 scripts/verify-repo.py` before handing off a repository change.
+
+| Looking for | Go here |
+| --- | --- |
+| Browser, Android, or Muse host preflight | [Device and browser QA kit](tools/device-qa-kit/README.md) |
+| A task loop with retry and stop rules | [Task execution workflow](workflows/task-execution.md) |
+| How to select, write, and test skills | [Skill lifecycle](workflows/skill-lifecycle.md) |
+| Research or backup evidence | [Verification and evidence](workflows/verification.md) |
+| Project-specific reusable work | [Project index](docs/project-index.md) |
+
+Keep credentials, private runtime instructions, raw customer material, and vendor images out of Git.
