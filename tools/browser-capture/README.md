@@ -10,7 +10,7 @@ From `tools/browser-capture` inside AgentTools, first install the existing pinne
 node capture.mjs shots.json ./capture-results
 ```
 
-To run the example from another location, point `BROWSER_QA_ROOT` to the directory containing the same device QA `package.json` and installed Node dependencies. Defaults use the relative repo layout. The fixture must be an HTML file within this example folder; all external browser requests are blocked and any attempted external request fails the run. Use an unused output directory to avoid clobbering previous evidence. Output: a genuine Playwright-recorded WebM with no audio, opening and evidence PNGs, and a JSON verification receipt. The Playwright-generated intermediate WebM can be removed after checking the named deliverable.
+To run the example from another location, point `BROWSER_QA_ROOT` to the directory containing the same device QA `package.json` and installed Node dependencies. Defaults use the relative repo layout. The fixture must be an existing regular `.html` file whose resolved path stays inside this example folder. Missing files, directories, and links that resolve outside the folder fail before recording or creating output. All external browser requests are blocked and any attempted external request fails the run. Use an unused output directory to avoid clobbering previous evidence. Output: a genuine Playwright-recorded WebM with no audio, opening and evidence PNGs, and a JSON verification receipt. The Playwright-generated intermediate WebM can be removed after checking the named deliverable.
 
 ## Regression test
 
@@ -18,7 +18,7 @@ To run the example from another location, point `BROWSER_QA_ROOT` to the directo
 node --test capture.test.mjs
 ```
 
-This runs the capture entry point against real Chromium, checks the successful WebM with FFmpeg, and verifies that a visible marker outside a card with a disabled click handler cannot produce a receipt.
+This runs the capture entry point against real Chromium, checks the successful WebM with FFmpeg, and verifies that a visible marker outside a card with a disabled click handler cannot produce a receipt. It also checks that invalid fixture paths produce no output directory.
 
 ## Look at the real capture
 

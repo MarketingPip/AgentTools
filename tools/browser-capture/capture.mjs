@@ -2,26 +2,37 @@
 import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {fileURLToPath,pathToFileURL} from 'node:url';
-import {dirname,basename,resolve,relative,isAbsolute} from 'node:path';
+import {dirname,basename,resolve,relative,isAbsolute,sep} from 'node:path';
 import {constants as fsConstants} from 'node:fs';
-import {access,mkdir,readFile,copyFile,writeFile} from 'node:fs/promises';
+import {access,mkdir,readFile,copyFile,writeFile,realpath,stat} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 const here=dirname(fileURLToPath(import.meta.url));
 const depRoot=process.env.BROWSER_QA_ROOT??resolve(here,'../device-qa-kit/browser');
 const require=createRequire(resolve(depRoot,'package.json'));
-const {chromium}=require('playwright');
 const config=JSON.parse(await readFile(resolve(here,process.argv[2]??'shots.json'),'utf8'));
 const output=resolve(process.argv[3]??'capture-results');
 const safeName=n=>{assert.ok(typeof n==='string'&&n===basename(n)&&!['.','..',''].includes(n),'invalid artifact name');return n};
 const names=[config.openingStill,config.evidenceStill,config.videoName,'capture-receipt.json'].map(safeName);
 assert.equal(new Set(names).size,names.length,'artifact name reused');
-const fixture=resolve(here,config.fixture);const rel=relative(here,fixture);
-assert.ok(rel&&!isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('../')&&fixture.endsWith('.html'),'fixture must be local to template');
+const fixtureError='fixture must be an existing regular .html file inside the template directory';
+const inside=(root,candidate)=>{
+ const rel=relative(root,candidate);
+ return !!rel&&!isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('..'+sep);
+};
+assert.ok(typeof config.fixture==='string'&&config.fixture.length>0,fixtureError);
+const requested=resolve(here,config.fixture);
+assert.ok(inside(here,requested)&&requested.endsWith('.html'),fixtureError);
+const template=await realpath(here);
+const fixture=await realpath(requested).catch(()=>{throw Error(fixtureError)});
+assert.ok(inside(template,fixture)&&fixture.endsWith('.html'),fixtureError);
+const info=await stat(fixture).catch(()=>{throw Error(fixtureError)});
+assert.ok(info.isFile(),fixtureError);
 for(const n of [config.viewport.width,config.viewport.height])assert.ok(Number.isInteger(n)&&n>=320&&n<=1920);
 for(const n of [config.openingHoldMs,config.scroll.durationMs,config.click.settleMs])assert.ok(Number.isInteger(n)&&n>=0&&n<=15000);
 for(const key of ['target','evidenceRegion','expectedText']){
  assert.ok(typeof config.click[key]==='string'&&config.click[key].trim(),`click.${key} is required`);
 }
+const {chromium}=require('playwright');
 await mkdir(output,{recursive:true});
 for(const n of names){try{await access(resolve(output,n));throw Error('refusing to overwrite '+n)}catch(e){if(e.code!=='ENOENT')throw e}}
 const localUrl=pathToFileURL(fixture).href;
