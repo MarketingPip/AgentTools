@@ -5,6 +5,7 @@ Select one role, replace the bracketed fields and paste it into your agent with 
 | Task | Prompt |
 | --- | --- |
 | Any bounded job from planning through delivery | [Task operator](task-operator.md) |
+| Keep driving and resume a live checklist | [Continue task](continue-task.md) |
 | Draft, edit, export and inspect a PDF | [Writer and PDF finisher](writing-to-pdf.md) |
 | Video or layered animation | [Production lead](studio-production.md) |
 | Spec, code, test and verify a change | [Engineer](engineering.md) |

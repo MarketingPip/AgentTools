@@ -7,8 +7,10 @@
 - End reports with shipped artifacts, checks that actually ran, and remaining blockers. Do not treat installed dependencies, opened tickets, or pending uploads as completed work.
 
 ## Routing and ownership
+- Start with [the task operator prompt](RUN-ANY-TASK.md). Skip tools for direct answers; for execution [check capabilities, quota and authority](workflows/capability-routing.md) before selecting a route.
 - For cross-domain work, start from [START-HERE.md](START-HERE.md). Pick the destination and the check before assigning any work.
 - Open [the discoverable skills](.agents/README.md) or the [reference catalog](skills/README.md). Read the selected SKILL.md and only the references needed for the task. Repository skills are operating guides, not authorization to run external actions.
 - Check existing tools and benchmark the actual bottleneck before proposing a rewrite. Use the [task loop](workflows/task-execution.md) for nontrivial work. Give parallel workers independent paths and one coordinator.
+- For multistep or interruptible work, [checkpoint, resume, and close](workflows/resume-and-close.md) in the existing project tracker. Keep it current on every working turn with the [continuation prompt](prompts/continue-task.md). Never rely on chat alone for pending commitments.
 - Keep project-specific code with its owner listed in the [project index](docs/project-index.md). Compare changes against the branch you actually reviewed, avoid force-pushes, and never treat a previous green run as a new verification.
 - Before reporting, run `python3 scripts/verify-repo.py` plus the workflow-specific tests and fill a [handoff receipt](templates/task-handoff.md).

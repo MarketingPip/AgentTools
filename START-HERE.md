@@ -2,7 +2,7 @@
 
 This handbook is for any agent, not just Codex or coding. Open the section matching the requested result. In Codex, this repository also exposes the packages under `.agents/skills/`. Other Agent Skills-compatible agents can load a whole package, and any agent can read its SKILL.md directly.
 
-Start with [SETUP](SETUP.md) for downloads and permissions or copy a [role prompt](prompts/README.md). For arithmetic, a one-line rewrite, or another straightforward task, skip unnecessary skills and tools. A saved draft with no PDF means export is blocked, not complete.
+Use the [copy-ready agent prompt](RUN-ANY-TASK.md) when handing this kit to any agent. Check the [capability playbook](workflows/capability-routing.md) before assuming a shell, network, storage or permission. Start with [SETUP](SETUP.md) for downloads and permissions or copy a [role prompt](prompts/README.md). For arithmetic, a one-line rewrite, or another straightforward task, skip unnecessary skills and tools. A saved draft with no PDF means export is blocked, not complete.
 1. **Define done.** State the deliverable, destination, boundaries, acceptance checks, and decisions that need explicit approval.
 2. **Look first.** Inspect the current files, tools and prior work. Reuse maintained implementations and established workflows before building another one. Record the one or two facts that justify your choice.
 3. **Plan only as far as needed.** Break work into checkable units. Do simple work directly; delegate independent units, with an owner, constraints and a test. Keep one coordinator responsible for final delivery.

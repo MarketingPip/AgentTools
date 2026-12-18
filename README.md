@@ -4,7 +4,7 @@ A private toolbox for agents working on MarketingPip projects. It contains reusa
 
 ## Start here
 [Download and setup](SETUP.md) · [Copy-ready role prompts](prompts/README.md) · [Native skills](docs/native-skills.md) · [Evaluation](evals/README.md).
-Point any agent at [START-HERE.md](START-HERE.md) for the task-based handbook.
+Give any agent the [copy-ready task prompt](RUN-ANY-TASK.md), even offline. Use the [task handbook](START-HERE.md) for domain routes or [capability playbook](workflows/capability-routing.md) when the environment is restricted.
 
 1. Read [AGENTS.md](AGENTS.md) for the repository rules.
 2. Pick a [discoverable skill](.agents/README.md) or consult the [reference catalog](skills/README.md).
@@ -14,6 +14,7 @@ Point any agent at [START-HERE.md](START-HERE.md) for the task-based handbook.
 | Looking for | Go here |
 | --- | --- |
 | Browser, Android, or Muse host preflight | [Device and browser QA kit](tools/device-qa-kit/README.md) |
+| Resume after context loss; verify end-to-end completion | [Checkpoints and closeout](workflows/resume-and-close.md) |
 | A task loop with retry and stop rules | [Task execution workflow](workflows/task-execution.md) |
 | Tested studio, TDD and browser skills | [Project skill packages](.agents/README.md) |
 | How to select, write, and test skills | [Skill lifecycle](workflows/skill-lifecycle.md) |

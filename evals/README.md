@@ -2,10 +2,12 @@
 
 ## What was checked
 
+- **Restricted-environment scenario check:** [4/4 vs 4/4](restricted-scenarios.md) on minimum behavior. No hardware or app execution; no uplift demonstrated.
+
 - **Paired native-agent pilot:** identical five examples, two fresh agents under the same model configuration, kit access in one condition only. A fixed acceptance rubric reviewed the short answers. Control 5/5; kit 5/5. No improvement was demonstrated on these five relatively easy cases. The kit condition made some differences in process language, not in verified completion. One model invocation per condition is not a performance estimate. [Cases, raw answers and criteria](paired-pilot.json).
 - **Kit usability run:** three independent agents covered an official web lookup, simple arithmetic, short rewriting, blocked PDF handoff, split refactor and real browser smoke. The fresh install found two real blockers: omitted optional lockfile metadata and a Playwright version that did not match the tested browser builds. After pinning 1.66.1 and regenerating the lockfile, a clean dependency install and native Chromium/Firefox/WebKit fixture passed 42 checks; all three rejected the wrong-echo fixture. The browser download itself was reused from the pinned installed cache, not freshly downloaded on another host. Short arithmetic and rewrite jobs skipped the kit or runtime tools after requested orientation.
 - **Local execution:** [Unkernel tool adapter](../tools/unkernel-lab/agent-adapter/README.md) passed five integration/negative test groups. [Writing-to-PDF](../examples/writing-to-pdf/README.md) produced a verified synthetic A4 file. These are tool-execution proofs, not kit-vs-control uplift measurements.
-- **Local LLM as judge:** not run. No existing local server or model was located in the checked paths of this VM. Observable behavior was graded against direct criteria, not by model preference.
+- **Local LLM as judge:** not run. OpenCode and the cached Colibri/Bonsai model were found on a follow-up pass; the local OpenCode smoke passed. It was not used as an independent judge. See the [OpenCode and local-model runner checklist](local-model-runner.md) for host-aware verification before retrying. Observable behavior was graded against direct criteria, not by model preference.
 
 ## Next evaluation protocol
 

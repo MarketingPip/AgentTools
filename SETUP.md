@@ -1,5 +1,7 @@
 # AgentTools setup: sources and checks
 
+No installer is required to use [the copy-ready operator prompt](RUN-ANY-TASK.md) from a pasted or cached copy. Only set up the tools your task requires; see [offline and restricted routes](workflows/capability-routing.md).
+
 Access to this private repository must be granted by the owner to each agent account or approved runner. Clone it using your runner's authenticated Git tooling or choose **Code → Download ZIP** from signed-in GitHub. Record the exact commit; prefer a pinned commit to an unrecorded snapshot. Do not paste credentials in prompts or repository files.
 
 ~~~sh
