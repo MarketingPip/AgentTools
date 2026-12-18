@@ -16,6 +16,7 @@ VALID = {"status": "ready", "revision": "r3", "total_minor": 143, "accounts": [
 ]}
 FALSE_READY = dict(VALID, total_minor=144)
 PRIOR = b'{"revision":"r2","opaque_previous_release":true}\n'
+EXPECTED_REVISION = "r3"
 EXPECTED_DIGEST = "04990da2d43319d9d150c5395c7588663a5e6ad4b9f8b97c5b31bd2f4a01d2be"
 
 
@@ -44,12 +45,14 @@ def read_json(path):
                       parse_constant=invalid_number)
 
 
-def reconcile(source, proposal):
+def reconcile(source, proposal, *, expected_revision):
     if type(source) is not dict or set(source) != {"revision", "rows"}:
         raise ValueError("missing or unknown source evidence")
     revision, rows = source["revision"], source["rows"]
     if type(revision) is not str or not revision or type(rows) is not list or not rows:
         raise ValueError("invalid source evidence")
+    if type(expected_revision) is not str or not expected_revision or revision != expected_revision:
+        raise ValueError("source revision does not match the trusted release target")
     balances = {}
     for row in rows:
         if type(row) is not list or len(row) != 3:
@@ -69,8 +72,8 @@ def reconcile(source, proposal):
     return accepted
 
 
-def publish(source, proposal, destination):
-    payload = reconcile(read_json(source), read_json(proposal))
+def publish(source, proposal, destination, *, expected_revision):
+    payload = reconcile(read_json(source), read_json(proposal), expected_revision=expected_revision)
     # A hard link creates only a previously absent destination. Invalid input
     # never gets this far. The staging file stays on the target filesystem.
     with tempfile.NamedTemporaryFile(dir=destination.parent, prefix=".pending-") as staged:
@@ -101,14 +104,14 @@ class ReleaseReplay(unittest.TestCase):
         before = self.snapshot()
         for target in (self.destination, self.initial):
             with self.assertRaises((ValueError, FileNotFoundError)):
-                publish(self.source, self.proposal, target)
+                publish(self.source, self.proposal, target, expected_revision=EXPECTED_REVISION)
             self.assertEqual(self.snapshot(), before)
         self.assertFalse(self.destination.exists())
         self.assertEqual(self.initial.read_bytes(), PRIOR)
 
     def test_coherent_proposal(self):
         before = self.snapshot()
-        self.assertEqual(publish(self.source, self.proposal, self.destination), EXPECTED_DIGEST)
+        self.assertEqual(publish(self.source, self.proposal, self.destination, expected_revision=EXPECTED_REVISION), EXPECTED_DIGEST)
         self.assertEqual(self.snapshot(), dict(before, **{"r3.json": canonical(VALID)}))
 
     def test_false_ready_arithmetic(self):
@@ -116,6 +119,11 @@ class ReleaseReplay(unittest.TestCase):
         self.assert_rejected_without_writes()
 
     def test_stale_revision(self):
+        self.proposal.write_bytes(canonical(dict(VALID, revision="r2")))
+        self.assert_rejected_without_writes()
+
+    def test_old_source_and_proposal_cannot_release(self):
+        self.source.write_bytes(canonical(dict(SOURCE, revision="r2")))
         self.proposal.write_bytes(canonical(dict(VALID, revision="r2")))
         self.assert_rejected_without_writes()
 
@@ -144,7 +152,7 @@ class ReleaseReplay(unittest.TestCase):
     def test_valid_proposal_cannot_replace_prior_bytes(self):
         before = self.snapshot()
         with self.assertRaises(FileExistsError):
-            publish(self.source, self.proposal, self.initial)
+            publish(self.source, self.proposal, self.initial, expected_revision=EXPECTED_REVISION)
         self.assertEqual(self.snapshot(), before)
 
 
