@@ -1,0 +1,11 @@
+# Browser smoke tests
+
+Requires Node.js 20+ and npm. Run `npm ci`, then `npx playwright install chromium firefox webkit`, and `node smoke.mjs`. For a workspace-local cache, set `PLAYWRIGHT_BROWSERS_PATH="$PWD/.browsers"` for both browser installation and test run. `CHROMIUM_PATH=/usr/bin/chromium` selects a system Chromium instead. The default requires all three engines. To explicitly allow absent Firefox/WebKit in a smaller environment, set `REQUIRED_ENGINES=chromium`. Test failures still fail the run even on optional engines. Browser binaries may need their Linux shared libraries installed by the host owner.
+
+The test server binds only to localhost, uses a random port, and tests a synthetic form only. External browser requests are blocked. Report and screenshots write to `artifacts/`, or to `QA_OUT`. Mobile viewport is not mobile OS emulation; Linux WebKit does not prove Safari or iOS compatibility.
+
+On a restricted runner, use `npm_config_cache=/tmp/device-qa-npm npm ci` and a writable Playwright cache. If Playwright installs the browser but launch reports missing shared libraries, record that lane as unavailable rather than silently omitting it. A successful browser startup or dependency download is not a test pass.
+
+Optional manual visual check: [Sidebyside](https://michidk.github.io/sidebyside/) uses WASM-based Linux guests, independent of the native Playwright kit. Use only a synthetic public fixture you control and no credentials; public networking relays may see destinations. Confirm a unique marker from the fixture is visible in the actual guest pane, not just that the host HTML returns 200.
+
+For a fully isolated profile on Linux, use `./run-local.sh` after installing the browser binaries into `.browsers` (or set an absolute `PLAYWRIGHT_BROWSERS_PATH` pointing at your installed cache). This wrapper gives the engines temporary writable HOME and XDG locations and cleans them up after launch. Firefox failed profile creation on the cloud host without the isolated XDG locations; all three passed with them. On this Debian 13 host, WebKit also needed the distro's GTK 4, Graphene, libcairo-script-interpreter and liblzo2 packages via a user-local library directory. Use normal Playwright-provisioned host dependencies where possible.

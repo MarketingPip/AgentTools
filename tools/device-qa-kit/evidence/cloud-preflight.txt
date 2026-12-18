@@ -1,0 +1,16 @@
+arch=x86_64
+os=Debian GNU/Linux 13 (trixie)
+cpu=9
+MemTotal:       10206448 kB
+MemAvailable:    9361832 kB
+/dev/kvm absent
+/dev/dri absent
+/dev/net/tun absent
+node available
+npm available
+python3 available
+adb not on PATH
+emulator not on PATH
+chromium available
+firefox not on PATH
+No devices connected, network probes made, or system settings changed by this preflight.

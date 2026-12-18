@@ -1,0 +1,6 @@
+{
+  "serial": "emulator-5560",
+  "status": "failed",
+  "error": "ADB did not report sys.boot_completed=1 within the polling budget",
+  "verification_seconds": 360.7
+}

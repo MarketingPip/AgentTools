@@ -1,0 +1,9 @@
+{
+  "app": "Sidebyside upstream hosted build",
+  "guest": "Epiphany WebKit",
+  "runtime": "Linux guest in WebAssembly, Canvas 2D display",
+  "guest_launched": true,
+  "keyboard_input": true,
+  "public_page_visible": true,
+  "scope": "Single manual public sample page; not an automated dependency or recurring target"
+}

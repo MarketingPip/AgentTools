@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "platform": "linux",
+  "arch": "x64",
+  "localFixture": true,
+  "runs": [
+    {
+      "engine": "chromium",
+      "required": true,
+      "checks": [
+        {
+          "view": "desktop",
+          "viewport": {
+            "width": 1200,
+            "height": 750
+          },
+          "screenshot": "chromium-desktop.png",
+          "checks": [
+            "document",
+            "no-overflow",
+            "responsive-grid",
+            "keyboard-submit",
+            "echo",
+            "storage-reload",
+            "no-page-errors"
+          ]
+        },
+        {
+          "view": "mobile-viewport",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "screenshot": "chromium-mobile-viewport.png",
+          "checks": [
+            "document",
+            "no-overflow",
+            "responsive-grid",
+            "keyboard-submit",
+            "echo",
+            "storage-reload",
+            "no-page-errors"
+          ]
+        }
+      ],
+      "version": "161.0.8219.4",
+      "status": "pass"
+    },
+    {
+      "engine": "firefox",
+      "required": true,
+      "checks": [
+        {
+          "view": "desktop",
+          "viewport": {
+            "width": 1200,
+            "height": 750
+          },
+          "screenshot": "firefox-desktop.png",
+          "checks": [
+            "document",
+            "no-overflow",
+            "responsive-grid",
+            "keyboard-submit",
+            "echo",
+            "storage-reload",
+            "no-page-errors"
+          ]
+        },
+        {
+          "view": "mobile-viewport",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "screenshot": "firefox-mobile-viewport.png",
+          "checks": [
+            "document",
+            "no-overflow",
+            "responsive-grid",
+            "keyboard-submit",
+            "echo",
+            "storage-reload",
+            "no-page-errors"
+          ]
+        }
+      ],
+      "version": "162.0.1",
+      "status": "pass"
+    },
+    {
+      "engine": "webkit",
+      "required": true,
+      "checks": [
+        {
+          "view": "desktop",
+          "viewport": {
+            "width": 1200,
+            "height": 750
+          },
+          "screenshot": "webkit-desktop.png",
+          "checks": [
+            "document",
+            "no-overflow",
+            "responsive-grid",
+            "keyboard-submit",
+            "echo",
+            "storage-reload",
+            "no-page-errors"
+          ]
+        },
+        {
+          "view": "mobile-viewport",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "screenshot": "webkit-mobile-viewport.png",
+          "checks": [
+            "document",
+            "no-overflow",
+            "responsive-grid",
+            "keyboard-submit",
+            "echo",
+            "storage-reload",
+            "no-page-errors"
+          ]
+        }
+      ],
+      "version": "27.2",
+      "status": "pass"
+    }
+  ]
+}

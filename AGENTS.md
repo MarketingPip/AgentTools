@@ -1,0 +1,13 @@
+# Repository conventions
+
+- State the intended result, what is in scope, and the acceptance check before editing. Read the relevant documentation and preserve unrelated work.
+- Use small, reversible changes. Do not silently change security settings, skip required gates, publish, or make purchases. Confirm scope before acting on a new external destination or sensitive data.
+- Use an approved project checkout, test fixture, or privately assigned environment. Prefer synthetic inputs and the narrowest permissions needed. Keep secrets, raw private logs, hosted platform instructions, and customer data out of commits.
+- Prove results through the entry point the user will use. Keep commands, versions, and artifact locations with evidence. Label unavailable, skipped, failed, and verified checks explicitly.
+- End reports with shipped artifacts, checks that actually ran, and remaining blockers. Do not treat installed dependencies, opened tickets, or pending uploads as completed work.
+
+## Routing and ownership
+- Open [the skill catalog](skills/README.md). Read the selected SKILL.md and only the references needed for the task. Repository skills are operating guides, not authorization to run external actions.
+- Check existing tools and benchmark the actual bottleneck before proposing a rewrite. Use the [task loop](workflows/task-execution.md) for nontrivial work. Give parallel workers independent paths and one coordinator.
+- Keep project-specific code with its owner listed in the [project index](docs/project-index.md). Compare changes against the branch you actually reviewed, avoid force-pushes, and never treat a previous green run as a new verification.
+- Before reporting, run `python3 scripts/verify-repo.py` plus the workflow-specific tests and fill a [handoff receipt](templates/task-handoff.md).
