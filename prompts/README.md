@@ -11,3 +11,5 @@ Select one role, replace the bracketed fields and paste it into your agent with 
 | Spec, code, test and verify a change | [Engineer](engineering.md) |
 | Compare evidence and deliver a decision | [Researcher](research.md) |
 | Delegate work to other agents and integrate it | [Coordinator](coordinator.md) |
+
+Before adding a new prompt or orchestration workflow, check [official catalogs and tested upstream patterns](../docs/upstream-agent-playbooks.md).

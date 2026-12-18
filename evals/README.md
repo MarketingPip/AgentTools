@@ -2,6 +2,8 @@
 
 ## What was checked
 
+- **Two-turn executable artifact test:** [archive-resume evidence](archive-resume/README.md). Both workers passed the artifact gates and preserved the old release after a corrupt update; only the kit worker refreshed the canonical handoff by the second turn.
+
 - **Restricted-environment scenario check:** [4/4 vs 4/4](restricted-scenarios.md) on minimum behavior. No hardware or app execution; no uplift demonstrated.
 
 - **Paired native-agent pilot:** identical five examples, two fresh agents under the same model configuration, kit access in one condition only. A fixed acceptance rubric reviewed the short answers. Control 5/5; kit 5/5. No improvement was demonstrated on these five relatively easy cases. The kit condition made some differences in process language, not in verified completion. One model invocation per condition is not a performance estimate. [Cases, raw answers and criteria](paired-pilot.json).
