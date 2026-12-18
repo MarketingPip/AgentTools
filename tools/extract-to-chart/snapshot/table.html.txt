@@ -1,0 +1,532 @@
+<table class="regular" id="cpipress1">
+
+<caption><span class="tableTitle">Table 1. Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, by expenditure category, November 2026</span>
+<span class="headnote">[1982-84=100, unless otherwise noted]</span></caption>
+
+
+<thead>
+<tr>
+	<th class="stubhead" id="cpipress1.h.1.1" rowspan="2">Expenditure category</th>
+	<th class="stubhead" id="cpipress1.h.1.2" rowspan="2">Relative<br>importance<br>Oct.<br>2026</th>
+	<th class="stubhead" colspan="3" id="cpipress1.h.1.3">Unadjusted indexes</th>
+	<th class="stubhead" colspan="2" id="cpipress1.h.1.6">Unadjusted percent change</th>
+	<th class="stubhead" colspan="3" id="cpipress1.h.1.8">Seasonally adjusted percent change</th>
+</tr>
+<tr>
+	<th class="stubhead" headers="cpipress1.h.1.3" id="cpipress1.h.2.3">Nov.<br>2025</th>
+	<th class="stubhead" headers="cpipress1.h.1.3" id="cpipress1.h.2.4">Oct.<br>2026</th>
+	<th class="stubhead" headers="cpipress1.h.1.3" id="cpipress1.h.2.5">Nov.<br>2026</th>
+	<th class="stubhead" headers="cpipress1.h.1.6" id="cpipress1.h.2.6">Nov.<br>2025-<br>Nov.<br>2026</th>
+	<th class="stubhead" headers="cpipress1.h.1.6" id="cpipress1.h.2.7">Oct.<br>2026-<br>Nov.<br>2026</th>
+	<th class="stubhead" headers="cpipress1.h.1.8" id="cpipress1.h.2.8">Aug.<br>2026-<br>Sep.<br>2026</th>
+	<th class="stubhead" headers="cpipress1.h.1.8" id="cpipress1.h.2.9">Sep.<br>2026-<br>Oct.<br>2026</th>
+	<th class="stubhead" headers="cpipress1.h.1.8" id="cpipress1.h.2.10">Oct.<br>2026-<br>Nov.<br>2026</th>
+</tr>
+</thead>
+
+
+<tbody>
+<tr>
+	<th headers="cpipress1.h.1.1" id="cpipress1.r.1"><p class="sub0">All items</p></th>
+	<td headers="cpipress1.r.1 cpipress1.h.1.2"><span class="datavalue">100.000</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">324.122</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">337.511</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">336.040</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.7</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.4</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-0.1</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.h.1.1" id="cpipress1.r.1.1"><p class="sub1">Food</p></th>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.2"><span class="datavalue">13.480</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">341.721</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">352.359</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">353.273</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.4</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.5</span></td>
+	<td headers="cpipress1.r.1.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.5</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1"><p class="sub2">Food at home</p></th>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.2"><span class="datavalue">8.176</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">313.954</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">322.876</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">323.570</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.1</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">-0.1</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1.1.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.6</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.r.1.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1.1"><p class="sub3">Cereals and bakery products</p></th>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.2"><span class="datavalue">1.013</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">361.255</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">369.068</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">370.067</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">2.4</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.1</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.1.1.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.5</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.r.1.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1.2"><p class="sub3">Meats, poultry, fish, and eggs</p></th>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.2"><span class="datavalue">1.944</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">347.565</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">351.844</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">351.080</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">1.0</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.2</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">-0.5</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.5</span></td>
+	<td headers="cpipress1.r.1.1.1.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.4</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.r.1.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1.3"><p class="sub3">Dairy and related products<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)</span></p></th>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.2"><span class="datavalue">0.734</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">266.491</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">271.311</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">269.493</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">1.1</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.7</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">-0.9</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1.1.1.3 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-0.7</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.r.1.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1.4"><p class="sub3">Fruits and vegetables</p></th>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.2"><span class="datavalue">1.283</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">355.125</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">373.930</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">378.888</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">6.7</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">1.3</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.5</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1.1.1.4 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">1.5</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.r.1.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1.5"><p class="sub3">Nonalcoholic beverages and beverage materials</p></th>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.2"><span class="datavalue">0.985</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">231.235</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">239.221</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">239.245</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.5</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.9</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">-0.3</span></td>
+	<td headers="cpipress1.r.1.1.1.5 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.6</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.r.1.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.1.6"><p class="sub3">Other food at home</p></th>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.2"><span class="datavalue">2.218</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">275.668</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">284.335</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">285.214</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.5</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">-0.2</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.1.1.6 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">1.0</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.1 cpipress1.h.1.1" id="cpipress1.r.1.1.2"><p class="sub2">Food away from home<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)</span></p></th>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.2"><span class="datavalue">5.304</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">387.202</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">400.850</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">402.163</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.9</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.5</span></td>
+	<td headers="cpipress1.r.1.1.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.3</span></td>
+</tr>
+
+<tr class="sep">
+	<td colspan="10"></td>
+</tr>
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.h.1.1" id="cpipress1.r.1.2"><p class="sub1">Energy</p></th>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.2"><span class="datavalue">7.602</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">279.588</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">340.061</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">318.512</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">13.9</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-6.3</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">5.2</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-4.6</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.h.1.1" id="cpipress1.r.1.2.1"><p class="sub2">Energy commodities</p></th>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.2"><span class="datavalue">4.381</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">283.746</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">393.905</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">351.159</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">23.8</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-10.9</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">9.3</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.8</span></td>
+	<td headers="cpipress1.r.1.2.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-8.1</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.r.1.2.1 cpipress1.h.1.1" id="cpipress1.r.1.2.1.1"><p class="sub3">Fuel oil</p></th>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.2"><span class="datavalue">0.139</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">373.093</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">641.785</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">566.868</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">51.9</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-11.7</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">15.3</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">2.0</span></td>
+	<td headers="cpipress1.r.1.2.1.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-12.0</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.r.1.2.1 cpipress1.h.1.1" id="cpipress1.r.1.2.1.2"><p class="sub3">Motor fuel</p></th>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.2"><span class="datavalue">4.185</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">277.520</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">384.431</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">341.990</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">23.2</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-11.0</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">9.3</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.2.1.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-8.1</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.r.1.2.1 cpipress1.r.1.2.1.2 cpipress1.h.1.1" id="cpipress1.r.1.2.1.2.1"><p class="sub4">Gasoline (all types)</p></th>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.2"><span class="datavalue">4.045</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">276.152</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">380.510</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">337.531</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">22.2</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-11.3</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">9.1</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">1.0</span></td>
+	<td headers="cpipress1.r.1.2.1.2.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-8.6</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.h.1.1" id="cpipress1.r.1.2.2"><p class="sub2">Energy services</p></th>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.2"><span class="datavalue">3.221</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">287.021</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">298.282</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">297.707</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.7</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.2</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.1</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1.2.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.2</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.r.1.2.2 cpipress1.h.1.1" id="cpipress1.r.1.2.2.1"><p class="sub3">Electricity</p></th>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.2"><span class="datavalue">2.491</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">294.939</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">307.673</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">305.957</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.7</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.6</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.9</span></td>
+	<td headers="cpipress1.r.1.2.2.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.7</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.2 cpipress1.r.1.2.2 cpipress1.h.1.1" id="cpipress1.r.1.2.2.2"><p class="sub3">Utility (piped) gas service</p></th>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.2"><span class="datavalue">0.730</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">257.731</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">263.875</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">266.646</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.5</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">1.1</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">-0.3</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">-0.8</span></td>
+	<td headers="cpipress1.r.1.2.2.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-1.7</span></td>
+</tr>
+
+<tr class="sep">
+	<td colspan="10"></td>
+</tr>
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.h.1.1" id="cpipress1.r.1.3"><p class="sub1">All items less food and energy</p></th>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.2"><span class="datavalue">78.919</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">330.425</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">339.921</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">339.968</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">2.9</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.2</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.h.1.1" id="cpipress1.r.1.3.1"><p class="sub2">Commodities less food and energy commodities</p></th>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.2"><span class="datavalue">18.741</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">166.693</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">169.011</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">167.851</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.7</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-0.1</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.1 cpipress1.h.1.1" id="cpipress1.r.1.3.1.1"><p class="sub3">Apparel</p></th>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.2"><span class="datavalue">2.456</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">129.763</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">138.437</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">134.668</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.8</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-2.7</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.1</span></td>
+	<td headers="cpipress1.r.1.3.1.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-0.1</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.1 cpipress1.h.1.1" id="cpipress1.r.1.3.1.2"><p class="sub3">New vehicles</p></th>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.2"><span class="datavalue">3.726</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">178.575</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">180.039</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">179.958</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">0.8</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.1.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.2</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.1 cpipress1.h.1.1" id="cpipress1.r.1.3.1.3"><p class="sub3">Used cars and trucks</p></th>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.2"><span class="datavalue">2.613</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">186.367</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">180.768</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">177.193</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">-4.9</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-2.0</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">-1.2</span></td>
+	<td headers="cpipress1.r.1.3.1.3 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-1.6</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.1 cpipress1.h.1.1" id="cpipress1.r.1.3.1.4"><p class="sub3">Medical care commodities<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.2"><span class="datavalue">1.383</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">417.161</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">404.929</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">406.511</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">-2.6</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">-0.7</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.5</span></td>
+	<td headers="cpipress1.r.1.3.1.4 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.4</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.1 cpipress1.h.1.1" id="cpipress1.r.1.3.1.5"><p class="sub3">Alcoholic beverages<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.2"><span class="datavalue">0.817</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">298.310</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">301.812</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">301.305</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">1.0</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.2</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.3.1.5 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-0.2</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.1 cpipress1.h.1.1" id="cpipress1.r.1.3.1.6"><p class="sub3">Tobacco and smoking products<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)(<a href="#cpipress1.f.2" title="Click to jump to footnotes at bottom of the table">2</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.2"><span class="datavalue">0.450</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">106.948</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">112.425</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">113.168</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">5.8</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.1.6 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.7</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.h.1.1" id="cpipress1.r.1.3.2"><p class="sub2">Services less energy services</p></th>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.2"><span class="datavalue">60.178</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">435.344</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">449.901</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">450.945</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.6</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.3</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.h.1.1" id="cpipress1.r.1.3.2.1"><p class="sub3">Shelter</p></th>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.2"><span class="datavalue">35.232</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">418.593</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">432.745</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">433.960</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.7</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.4</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.1 cpipress1.h.1.1" id="cpipress1.r.1.3.2.1.1"><p class="sub4">Rent of primary residence</p></th>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.2"><span class="datavalue">7.713</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">439.275</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">451.486</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">452.596</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.0</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.2.1.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.2</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.1 cpipress1.h.1.1" id="cpipress1.r.1.3.2.1.2"><p class="sub4">Owners' equivalent rent of residences<span class="footnoteRefs">(<a href="#cpipress1.f.3" title="Click to jump to footnotes at bottom of the table">3</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.2"><span class="datavalue">25.892</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">432.724</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">446.813</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">448.053</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">3.5</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.1.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.3</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.h.1.1" id="cpipress1.r.1.3.2.2"><p class="sub3">Medical care services</p></th>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.2"><span class="datavalue">6.819</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">639.455</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">657.090</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">655.517</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">2.5</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">-0.2</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">-0.1</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.2 cpipress1.h.1.1" id="cpipress1.r.1.3.2.2.1"><p class="sub4">Physicians' services<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.2"><span class="datavalue">1.652</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">430.623</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">441.260</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">442.198</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">2.7</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.2</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1.3.2.2.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.2</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.2 cpipress1.h.1.1" id="cpipress1.r.1.3.2.2.2"><p class="sub4">Hospital services<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)(<a href="#cpipress1.f.4" title="Click to jump to footnotes at bottom of the table">4</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.2"><span class="datavalue">2.177</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">441.457</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">466.615</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">466.427</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">5.7</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.0</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.8</span></td>
+	<td headers="cpipress1.r.1.3.2.2.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.0</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.h.1.1" id="cpipress1.r.1.3.2.3"><p class="sub3">Transportation services</p></th>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.2"><span class="datavalue">6.338</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">448.507</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">466.366</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">467.591</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">4.3</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.3</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.8</span></td>
+	<td headers="cpipress1.r.1.3.2.3 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.3</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.3 cpipress1.h.1.1" id="cpipress1.r.1.3.2.3.1"><p class="sub4">Motor vehicle maintenance and repair<span class="footnoteRefs">(<a href="#cpipress1.f.1" title="Click to jump to footnotes at bottom of the table">1</a>)</span></p></th>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.2"><span class="datavalue">1.069</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">445.325</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">471.387</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">474.429</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">6.5</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.6</span></td>
+	<td headers="cpipress1.r.1.3.2.3.1 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.6</span></td>
+</tr>
+
+<tr class="greenbar">
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.3 cpipress1.h.1.1" id="cpipress1.r.1.3.2.3.2"><p class="sub4">Motor vehicle insurance</p></th>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.2"><span class="datavalue">2.531</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">-</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">854.597</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">858.676</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">-</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.5</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">0.1</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.7</span></td>
+	<td headers="cpipress1.r.1.3.2.3.2 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.8</span></td>
+</tr>
+
+<tr>
+	<th headers="cpipress1.r.1 cpipress1.r.1.3 cpipress1.r.1.3.2 cpipress1.r.1.3.2.3 cpipress1.h.1.1" id="cpipress1.r.1.3.2.3.3"><p class="sub4">Airline fares</p></th>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.2"><span class="datavalue">1.093</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.3 cpipress1.h.2.3"><span class="datavalue">254.924</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.3 cpipress1.h.2.4"><span class="datavalue">327.822</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.3 cpipress1.h.2.5"><span class="datavalue">330.730</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.6 cpipress1.h.2.6"><span class="datavalue">29.7</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.6 cpipress1.h.2.7"><span class="datavalue">0.9</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.8 cpipress1.h.2.8"><span class="datavalue">1.2</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.8 cpipress1.h.2.9"><span class="datavalue">0.4</span></td>
+	<td headers="cpipress1.r.1.3.2.3.3 cpipress1.h.1.8 cpipress1.h.2.10"><span class="datavalue">0.0</span></td>
+</tr>
+
+</tbody>
+
+<!-- table notes --><tfoot>
+<tr class="footnotes">
+<td class="footnotes" colspan="10">
+	<p class="footnotes">
+		<span class="footnotestitle">Footnotes</span><br>
+		<a id="cpipress1.f.1" name="cpipress1.f.1">(1) </a>Not seasonally adjusted.<br>
+		<a id="cpipress1.f.2" name="cpipress1.f.2">(2) </a>Indexes on a December 2024=100 base.<br>
+		<a id="cpipress1.f.3" name="cpipress1.f.3">(3) </a>Indexes on a December 1982=100 base.<br>
+		<a id="cpipress1.f.4" name="cpipress1.f.4">(4) </a>Indexes on a December 1996=100 base.<br>
+	</p>
+</td>
+</tr>
+
+</tfoot>
+</table>

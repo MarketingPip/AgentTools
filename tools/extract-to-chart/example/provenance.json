@@ -1,0 +1,11 @@
+{
+  "source_hint": "https://www.bls.gov/news.release/cpi.t01.htm",
+  "mode": "saved input; no network during render",
+  "input_sha256": "c5682aa0562aac8d6c0a3eeb8ec06cd719551b34f25bde3a38c0d4b80f57edca",
+  "period": "Nov 2025 \u2013 Nov 2026",
+  "column_id": "cpipress1.h.2.6",
+  "artifacts_sha256": {
+    "series.csv": "170de3cbc7977b717948c5783ca159065505c012cbf1488e4db2b8da0d4b2452",
+    "chart.png": "ceded7f19262047d5c473196d3a21b64f9733d773a2ece7ed6fe0f02647c4e23"
+  }
+}

@@ -13,6 +13,7 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [bounded-task-loop](skills/bounded-task-loop/SKILL.md) | Use a finite Ralph-style loop with visible state and a completion gate. |
 | [work-coordinator](skills/work-coordinator/SKILL.md) | Assign and integrate independent work across any job. |
 | [writing-workbench](skills/writing-workbench/SKILL.md) | Produce reviewed, usable writing for a real audience. |
+| [extract-to-chart](skills/extract-to-chart/SKILL.md) | Extract authorized public or saved structured data and produce a verified chart. |
 | [source-research-workflow](skills/source-research-workflow/SKILL.md) | Produce an auditable fact check or source ledger. |
 | [reasoning-checks](skills/reasoning-checks/SKILL.md) | Decide whether to use tools; verify consequential decisions and assumptions. |
 
