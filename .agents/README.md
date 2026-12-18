@@ -15,10 +15,12 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [writing-workbench](skills/writing-workbench/SKILL.md) | Produce reviewed, usable writing for a real audience. |
 | [extract-to-chart](skills/extract-to-chart/SKILL.md) | Extract authorized public or saved structured data and produce a verified chart. |
 | [source-research-workflow](skills/source-research-workflow/SKILL.md) | Produce an auditable fact check or source ledger. |
+| [health-recall-evidence](skills/health-recall-evidence/SKILL.md) | Verify Canadian product recall notices by exact public identifiers. |
+| [finance-data-evidence](skills/finance-data-evidence/SKILL.md) | Verify and normalize observed Bank of Canada USD/CAD data. |
 | [reasoning-checks](skills/reasoning-checks/SKILL.md) | Decide whether to use tools; verify consequential decisions and assumptions. |
 
 The project follows the [Agent Skills format](https://agentskills.io/specification) and [Codex project skill layout](https://developers.openai.com/codex/skills/). For a maintained external skill, start with [the upstream catalog](../docs/upstream-skills.md).
 
 ## Validation
 
-The project lists 12 packages. A fresh native Codex `skills/list` returned all 12 enabled with zero skill errors; see [the current receipt](../docs/native-skills.md). The earlier reference-validator and malformed fixture results covered an older package set. Discovery proves registration, not useful behavior; run the skill’s executable examples separately.
+The prior 12-package baseline is documented in [the VM receipt](../docs/native-skills.md). The new health and finance packages have independent domain tests in [the evaluation index](../evals/README.md). The earlier reference-validator and malformed fixture results covered an older package set. Discovery proves registration, not useful behavior; run the skill’s executable examples separately.

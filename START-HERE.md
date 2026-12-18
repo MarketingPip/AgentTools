@@ -14,6 +14,8 @@ Use the [copy-ready agent prompt](RUN-ANY-TASK.md) when handing this kit to any 
 | Video, motion and audio | [Studio](guides/studio.md) | Editable assets, a rendered clip, and visual/audio QC |
 | Coding, Python, JavaScript, games, web data | [Build and test](guides/build-and-test.md) | Behavior spec, verified change, and rerun command |
 | Extract public or saved web data and chart it | [Extract-to-Chart](.agents/skills/extract-to-chart/SKILL.md) | Source-linked data, checked units and chart, reproducible trace |
+| Canadian product recall evidence | [Recall checker](.agents/skills/health-recall-evidence/SKILL.md) | Exact notice and lot status; unknown stays unknown, not a safety determination |
+| Bank of Canada USD/CAD data | [Finance data evidence](.agents/skills/finance-data-evidence/SKILL.md) | Dated, source-linked official rate and correct units, not financial advice |
 | Browser and device testing | [Device QA](.agents/skills/coding-agent-device-qa/SKILL.md) | A result on the right engine/OS, not just a screenshot |
 | Writing, research and operations | [Writing and research](guides/writing-and-research.md) | The usable document/decision, its sources, and the right audience |
 | Coordinating agents | [Delegation and loops](guides/orchestration.md) | Scoped tasks, integrated output, independent proof |
