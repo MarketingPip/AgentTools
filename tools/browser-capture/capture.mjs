@@ -19,7 +19,9 @@ const fixture=resolve(here,config.fixture);const rel=relative(here,fixture);
 assert.ok(rel&&!isAbsolute(rel)&&rel!=='..'&&!rel.startsWith('../')&&fixture.endsWith('.html'),'fixture must be local to template');
 for(const n of [config.viewport.width,config.viewport.height])assert.ok(Number.isInteger(n)&&n>=320&&n<=1920);
 for(const n of [config.openingHoldMs,config.scroll.durationMs,config.click.settleMs])assert.ok(Number.isInteger(n)&&n>=0&&n<=15000);
-assert.ok(config.click.expectedText);
+for(const key of ['target','evidenceRegion','expectedText']){
+ assert.ok(typeof config.click[key]==='string'&&config.click[key].trim(),`click.${key} is required`);
+}
 await mkdir(output,{recursive:true});
 for(const n of names){try{await access(resolve(output,n));throw Error('refusing to overwrite '+n)}catch(e){if(e.code!=='ENOENT')throw e}}
 const localUrl=pathToFileURL(fixture).href;
@@ -43,8 +45,12 @@ try {
   assert.ok(await page.evaluate(()=>scrollY)>0,'scroll must move');
   const button=page.locator(config.click.target);const box=await button.boundingBox();assert.ok(box,'click target missing');
   await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:18});
+  const region=page.locator(config.click.evidenceRegion);
+  assert.equal(await region.count(),1,'evidence region must identify one attached element before click');
+  assert.equal(await region.isVisible(),false,'evidence region must be hidden before click');
   await button.click();
-  await page.getByText(config.click.expectedText,{exact:true}).waitFor({state:'visible',timeout:5000});
+  await region.waitFor({state:'visible',timeout:5000});
+  await region.getByText(config.click.expectedText,{exact:true}).waitFor({state:'visible',timeout:5000});
   await page.screenshot({path:resolve(output,config.evidenceStill)});
   await page.waitForTimeout(config.click.settleMs);
   assert.deepEqual(pageErrors,[]);assert.deepEqual(requests,[]);
@@ -56,7 +62,7 @@ try {
  const probe=JSON.parse(ff.stdout);const stream=probe.streams[0];
  assert.equal(stream.width,config.viewport.width);assert.equal(stream.height,config.viewport.height);
  assert.ok(Number(probe.format.duration)>=3&&Number(probe.format.duration)<=65,'capture duration unexpectedly short or long');
- const receipt={type:'actual Playwright recording of a synthetic local HTML fixture; not archival footage',browser:b.version(),viewport:config.viewport,opened:config.fixture,captured:[config.openingStill,config.evidenceStill,config.videoName],verified:{scrolled:true,clicked:true,visibleText:config.click.expectedText,externalRequestCount:requests.length,pageErrors,probe}};
+ const receipt={type:'actual Playwright recording of a synthetic local HTML fixture; not archival footage',browser:b.version(),viewport:config.viewport,opened:config.fixture,captured:[config.openingStill,config.evidenceStill,config.videoName],verified:{scrolled:true,clicked:true,evidenceRegion:config.click.evidenceRegion,hiddenBeforeClick:true,visibleAfterClick:true,visibleText:config.click.expectedText,externalRequestCount:requests.length,pageErrors,probe}};
  await writeFile(resolve(output,'capture-receipt.json'),JSON.stringify(receipt,null,2)+'\n',{flag:'wx'});
  console.log(JSON.stringify(receipt,null,2));
 }finally{await b.close()}
