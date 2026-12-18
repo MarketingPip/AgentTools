@@ -21,4 +21,4 @@ The project follows the [Agent Skills format](https://agentskills.io/specificati
 
 ## Validation
 
-All nine project packages passed the official Agent Skills `skills-ref validate` implementation and Codex skill-creator's `quick_validate.py`. A malformed folder/name fixture was rejected by the reference validator. Run either validator on new packages and run the skill's executable examples separately; schema validity does not prove useful behavior.
+The project lists 12 packages. A fresh native Codex `skills/list` returned all 12 enabled with zero skill errors; see [the current receipt](../docs/native-skills.md). The earlier reference-validator and malformed fixture results covered an older package set. Discovery proves registration, not useful behavior; run the skill’s executable examples separately.

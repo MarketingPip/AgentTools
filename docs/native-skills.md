@@ -1,19 +1,14 @@
-# Native skills versus portable packages
+# VM skill inventory and Codex discovery
 
-This VM exposes these preinstalled Codex entry points: create-statusline, imagegen, openai-docs, review-agent, skill-creator, and skill-installer. They are host-provided capabilities; the built-in entry points are not part of AgentTools and should not be overwritten. Use the [Codex product documentation](https://developers.openai.com/codex/skills/) and [public skill catalog](https://github.com/openai/skills) to find public distributions. Some hosted operations need their original tool or an independently configured substitute.
+Verified on 2026-12-18 with Codex CLI 0.172.0-alpha.2. In an isolated writable Codex home using a checkout whose 12 skill files hash-matched [AgentTools main](https://github.com/MarketingPip/AgentTools/commit/ea908ff648c47e7e7a14d22dd92853c0075eb220), native app-server `skills/list` returned all 12 project skills enabled (scope `repo`) and six system skills enabled, with zero skill errors. Discovery did not invoke a model or install any global packages.
 
-| Native capability | Portable equivalent |
+| What | Status on the inspected VM |
 | --- | --- |
-| Image generation and editing | Supported image API or licensed local image generator, plus our studio source/pose workflow |
-| Documentation and discovery | Official product APIs and reference docs |
-| Skill authoring/install | [Agent Skills spec and reference validator](https://agentskills.io/specification), plus your agent's supported project installer |
-| Code review | Existing project diff review, tests and a documented reviewer; no copy of hosted agent configuration needed |
-| Browser and files | Playwright or an approved browser interface, plus normal local worktree and artifact permissions |
+| AgentTools project skills | 12 actual package entry points, listed in [the project catalog](../.agents/README.md). Open the AgentTools checkout as the Codex project. |
+| Codex system skills | `create-statusline`, `imagegen`, `openai-docs`, `review-agent`, `skill-creator`, `skill-installer`. All six returned by native discovery. The platform owns these installations; this repo inventories the names without copying private or managed host files. |
+| Other host-bundled document capabilities | Documents, PDF, presentations and spreadsheets were present on the VM. The native app-server skill list did not return them; do not count them as six system or 12 project skills. |
+| User-installed Codex skill roots | No registration found in the standard user and remote-skill roots inspected. That does not rule out a package inside another project, home, VM, or plugin. |
+| Wakaru | A local source checkout includes `skills/wakaru/SKILL.md`; [Apache-2.0 upstream, pinned revision](https://github.com/pionxzh/wakaru/tree/98f54d9032c33712dacbbc23383fe92a2b0811a6/skills/wakaru). Not confirmed as globally installed in Codex. |
+| LeanREA | An earlier receipt recorded a project-only OpenCode installation. Its original project directory was not found in the paths checked on this turn. The prior inventory records the [MIT upstream revision](https://github.com/aicodeking/leanrea/tree/09ba4aa0217f82cd880f855a60b877f59f39b22b). This is not a current Codex installation. |
 
-AgentTools' custom skill folders are discoverable when Codex opens the repository. This was tested using the native app-server skills listing, not inferred from GitHub. A different VM or working directory needs its own authorized checkout/install. Only user-owned portable artifacts and public interfaces belong in this repo, not internal runtime configuration or credentials.
-
-**Native discovery receipt:** Codex 0.172.0-alpha.2 app-server skills/list detected all ten AgentTools packages with the project checkout as its working directory after this update. This check did not invoke a model or install a global package.
-
-## Make the project skills visible in Codex
-
-Open the AgentTools checkout as the Codex project (launch Codex from the repo root in the terminal, or open that folder in the desktop UI). Use its skills picker or explicitly invoke `$source-research-workflow`. The project-native catalog is [the .agents index](../.agents/README.md); `skills/source-research/` is a human-readable redirect, not the Codex discovery path. A browser viewing GitHub alone does not install a skill. If your runner does not auto-discover this layout, open [the skill](../.agents/skills/source-research-workflow/SKILL.md) directly or copy the full package into a user-approved project skill directory supported by that runner. For this VM, the validation checked native discovery with AgentTools as the project, not a global install or access to private platform instructions.
+A browser view of GitHub does not install a skill. Follow the [official skill guide](https://learn.chatgpt.com/docs/build-skills) or use the runner's supported project-level discovery. Preserve public upstream links, exact revisions and license notices where appropriate; don't copy managed host configuration, internal instructions, credentials or private state. Check [delivery status](delivery-ledger.md) separately from skill discovery.
