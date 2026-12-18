@@ -3,7 +3,7 @@
   "viewport": { "width": 1280, "height": 720 },
   "openingHoldMs": 1300,
   "scroll": { "target": "#records", "durationMs": 1550 },
-  "click": { "target": "#open", "expectedText": "SAMPLE-042", "settleMs": 2400 },
+  "click": { "target": "#open", "evidenceRegion": "#evidence", "expectedText": "SAMPLE-042", "settleMs": 2400 },
   "openingStill": "01-opening.png",
   "evidenceStill": "02-evidence.png",
   "videoName": "local-browser-walkthrough.webm"
