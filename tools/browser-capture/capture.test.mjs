@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
-import {access,copyFile,mkdtemp,readFile,rm,writeFile} from 'node:fs/promises';
+import {access,copyFile,mkdir,mkdtemp,readFile,rm,symlink,writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -68,5 +68,37 @@ test('capture requires click to reveal the scoped evidence in real Chromium',asy
   assert.equal(result.status,1,log(result));
   assert.match(result.stderr,/waiting for locator\('#evidence'\)\.getByText\('SAMPLE-042', \{ exact: true \}\) to be visible/);
   await assert.rejects(access(join(out,'capture-receipt.json')),{code:'ENOENT'});
+ });
+});
+
+test('capture refuses missing or unauthorized fixture paths before writing output',async t=>{
+ const scratch=await mkdtemp(join(tmpdir(),'browser-capture-path-test-'));
+ t.after(()=>rm(scratch,{recursive:true,force:true}));
+ const example=join(scratch,'example');
+ await mkdir(example);
+ await copyFile(join(here,'capture.mjs'),join(example,'capture.mjs'));
+ const spec=JSON.parse(await readFile(join(here,'shots.json'),'utf8'));
+ const sibling=join(scratch,'sibling.html');
+ await writeFile(sibling,'<!doctype html><title>Synthetic sibling fixture</title>');
+ await mkdir(join(example,'directory.html'));
+ async function expectRefusal(name,fixture){
+  const shot=name+'.json';
+  await writeFile(join(example,shot),JSON.stringify({...spec,fixture}));
+  const out=join(scratch,name+'-out');
+  const result=run(process.execPath,[join(example,'capture.mjs'),shot,out]);
+  assert.equal(result.status,1,log(result));
+  assert.match(result.stderr,/fixture must be an existing regular \.html file inside the template directory/);
+  await assert.rejects(access(out),{code:'ENOENT'});
+ }
+ await t.test('sibling synthetic HTML is not in the example directory',()=>expectRefusal('sibling',sibling));
+ await t.test('directory with HTML suffix is not a file',()=>expectRefusal('directory','directory.html'));
+ await t.test('missing HTML path fails closed',()=>expectRefusal('missing','missing.html'));
+ await t.test('link resolving to a synthetic sibling is outside the example directory',async st=>{
+  try{await symlink(sibling,join(example,'alias.html'),'file')}
+  catch(e){
+   if(process.platform==='win32'&&['EPERM','EACCES'].includes(e.code)){st.skip('file symlinks not enabled on this host');return}
+   throw e;
+  }
+  await expectRefusal('alias','alias.html');
  });
 });
