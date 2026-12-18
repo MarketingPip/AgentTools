@@ -1,0 +1,6 @@
+# Reuse the dragon-chase workflows
+
+- **Exact still motion:** The existing offline Canvas clip masked waterfall, wing/chest and cape, then composited independent particles. It returned to the exact opening still in canvas; actors did not travel or take new footfalls. The MP4 is a preview, not the pixel oracle.
+- **Articulated chase:** Four pose images per character were reused across the 87-frame replay. Image generation supplied poses, Canvas handled placement, layering and motion, and Chromium/FFmpeg captured and encoded. Use the released HTML's canonical clean background plate, not the alternate loose plate. Keep pose art, clean plate, masks, layer order and saved proof together; treat a new ImageGen output as a new asset, not an exact replay.
+- **Real game sprites:** The [Tibia sprite skill](https://github.com/MarketingPip/tibia-tools/blob/main/.agents/skills/tibia-sprite-workflow/SKILL.md) tracks look direction, pivot, client version, atlas cells and independent effects. Don't interpolate pixel sprites into blur or name a side-view shot a four-direction replay.
+- **Editor route:** [Remotion's maintained skills](https://github.com/remotion-dev/skills) for React timelines, captions and repeatable rendering; Blender for mesh/rig work; FFmpeg for final encode. Use this skill for the layer and verification decisions regardless of renderer.

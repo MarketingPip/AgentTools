@@ -12,7 +12,10 @@ export ANDROID_ADB_SERVER_PORT=${ANDROID_ADB_SERVER_PORT:-5037}
 export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
 api=${QA_ANDROID_API:-34}
 case "$api" in 28|34) ;; *) echo "Supported profiles: API 28 and 34" >&2; exit 2;; esac
+variant=${QA_ANDROID_VARIANT:-default}
+case "$variant" in default) ;; aosp_atd) [[ "$api" == 34 ]] || { echo 'ATD profile requires API 34' >&2; exit 2; };; *) echo 'Unsupported Android image variant' >&2; exit 2;; esac
 name="QA_API$api"
+[[ "$variant" == default ]] || name="${name}_${variant}"
 port=${QA_ANDROID_PORT:-5560}
 if [[ ! "$port" =~ ^[0-9]{4,5}$ ]] || (( port < 5554 || port > 5682 || port % 2 )); then
   echo 'Choose an even emulator port between 5554 and 5682' >&2; exit 2
@@ -20,7 +23,7 @@ fi
 serial="emulator-$port"
 adb="$ANDROID_HOME/platform-tools/adb"
 emu="$ANDROID_HOME/emulator/emulator"
-img="$ANDROID_HOME/system-images/android-$api/default/x86_64"
+img="$ANDROID_HOME/system-images/android-$api/$variant/x86_64"
 case "${1:-}" in
   boot)
     python3 - "$port" <<'PYCHECK'
@@ -66,8 +69,8 @@ hw.mainKeys=no
 hw.sdCard=no
 hw.audioInput=no
 hw.audioOutput=no
-image.sysdir.1=system-images/android-$api/default/x86_64/
-tag.id=default
+image.sysdir.1=system-images/android-$api/$variant/x86_64/
+tag.id=$variant
 tag.display=Default
 E
     "$adb" start-server >/dev/null
@@ -80,8 +83,10 @@ E
       accel=off
       export ANDROID_I_WANT_MY_TCG=yes
     fi
-    gpu=${QA_ANDROID_GPU:-swiftshader}
-    case "$gpu" in swiftshader|auto|host) ;; *) echo 'GPU mode must be swiftshader, auto, or host' >&2; exit 2;; esac
+    gpu_default=swiftshader
+    [[ "$variant" != aosp_atd ]] || gpu_default=off
+    gpu=${QA_ANDROID_GPU:-$gpu_default}
+    case "$gpu" in swiftshader|auto|host|off) ;; *) echo 'GPU mode must be swiftshader, auto, host, or off' >&2; exit 2;; esac
     case "${QA_ANDROID_QUICK_BOOT:-off}" in
       off) snapshot=(-no-snapshot);;
       create) snapshot=(-no-snapshot-load);;

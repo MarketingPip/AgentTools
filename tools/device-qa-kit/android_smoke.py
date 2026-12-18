@@ -54,6 +54,13 @@ try:
     data["api"] = prop("ro.build.version.sdk")
     data["release"] = prop("ro.build.version.release")
     data["abi"] = prop("ro.product.cpu.abi")
+    if os.environ.get("QA_ANDROID_VARIANT") == "aosp_atd":
+        service = command("shell", "service", "check", "package", timeout=15).stdout.decode().strip()
+        if data["api"] != "34" or service != "Service package: found":
+            raise RuntimeError("ATD API 34 and live PackageManager required")
+        data["status"] = "passed"
+        data["scope"] = "ATD system boot and PackageManager only; no app instrumentation or screenshot"
+        raise SystemExit(0)
     result = command("shell", "pm", "list", "packages", "com.android.settings", timeout=15)
     if "package:com.android.settings" not in result.stdout.decode():
         raise RuntimeError("Android Settings package not available")

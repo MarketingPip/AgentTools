@@ -37,6 +37,17 @@ for p in skills:
           f"Missing skill name or trigger: {p.parent.name}")
     check(f"({p.parent.name}/SKILL.md)" in catalog, f"Unlisted skill: {p.parent.name}")
 
+project_skills=sorted((ROOT/".agents/skills").glob("*/SKILL.md"))
+check(len(project_skills)>=1,"No project-discoverable skills")
+index=(ROOT/".agents/README.md").read_text()
+for p in project_skills:
+    name=p.parent.name
+    check(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",name) and len(name)<=64,f"Invalid project skill name: {name}")
+    chunks=p.read_text().split("---",2)
+    check(len(chunks)==3 and not chunks[0].strip(),f"Missing project skill frontmatter: {name}")
+    check(re.search(r"(?m)^name: "+name+r"$",chunks[1]) and re.search(r"(?m)^description: .+",chunks[1]),f"Invalid project metadata: {name}")
+    check(f"(skills/{name}/SKILL.md)" in index,f"Unlisted project package: {name}")
+
 kit=ROOT/"tools/device-qa-kit"
 checksums=(kit/"SHA256SUMS").read_text().splitlines()
 for line in checksums:
@@ -55,10 +66,10 @@ for r in runs:
         p=kit/"browser/artifacts"/c["screenshot"]
         check(p.is_file() and p.read_bytes().startswith(b"\x89PNG\r\n\x1a\n"),f"Invalid PNG: {p.name}")
 
-for p in [*kit.glob("*.py"),Path(__file__)]:
+for p in [*kit.glob("*.py"),*list((ROOT/".agents/skills").rglob("*.py")),Path(__file__)]:
     ast.parse(p.read_text(),filename=str(p))
 for p in [*kit.glob("*.sh"),kit/"browser/run-local.sh"]:
     subprocess.run(["bash","-n",str(p)],check=True)
 
-print(f"PASS: {len(skills)} cataloged skills, {len(docs)} Markdown files, {len(checksums)} kit checksums, 6 browser screenshots, and shell/Python syntax.")
+print(f"PASS: {len(skills)} reference entries, {len(project_skills)} project-discoverable skills, {len(docs)} Markdown files, {len(checksums)} kit checksums, 6 browser screenshots, and shell/Python syntax.")
 print("This verifies the committed baseline; it does not rerun Android or browser engines.")

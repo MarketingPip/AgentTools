@@ -1,0 +1,26 @@
+{
+  "fps": 12,
+  "frames": 25,
+  "plate": "clean-plate.png",
+  "layers": [
+    {
+      "id": "actor",
+      "z": 10,
+      "anchor": [32, 48],
+      "poses": {"idle": "actor-idle.png", "stride": "actor-stride.png"},
+      "keys": [
+        {"frame": 0, "x": 100, "y": 180, "pose": "idle", "opacity": 0},
+        {"frame": 4, "x": 100, "y": 180, "pose": "idle", "opacity": 255},
+        {"frame": 12, "x": 180, "y": 180, "pose": "stride", "opacity": 255},
+        {"frame": 24, "x": 230, "y": 180, "pose": "idle", "opacity": 0}
+      ]
+    },
+    {
+      "id": "foreground",
+      "z": 20,
+      "anchor": [0, 0],
+      "poses": {"static": "foreground.png"},
+      "keys": [{"frame": 0, "x": 150, "y": 80, "pose": "static"}]
+    }
+  ]
+}

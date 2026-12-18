@@ -5,7 +5,7 @@ A private toolbox for agents working on MarketingPip projects. It contains reusa
 ## Start here
 
 1. Read [AGENTS.md](AGENTS.md) for the repository rules.
-2. Pick the closest skill in the [skill catalog](skills/README.md).
+2. Pick a [discoverable skill](.agents/README.md) or consult the [reference catalog](skills/README.md).
 3. Follow the linked workflow, run the acceptance checks, and record what actually passed with the [handoff template](templates/task-handoff.md).
 4. Run `python3 scripts/verify-repo.py` before handing off a repository change.
 
@@ -13,6 +13,7 @@ A private toolbox for agents working on MarketingPip projects. It contains reusa
 | --- | --- |
 | Browser, Android, or Muse host preflight | [Device and browser QA kit](tools/device-qa-kit/README.md) |
 | A task loop with retry and stop rules | [Task execution workflow](workflows/task-execution.md) |
+| Tested studio, TDD and browser skills | [Project skill packages](.agents/README.md) |
 | How to select, write, and test skills | [Skill lifecycle](workflows/skill-lifecycle.md) |
 | Research or backup evidence | [Verification and evidence](workflows/verification.md) |
 | Evidence video renderer and editable examples | [Evidence Cut](tools/evidence-cut/README.md) |

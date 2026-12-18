@@ -28,3 +28,14 @@ Run `./verify.sh` after provisioning both lanes to run them together and get a s
 On a preflighted KVM worker, set `QA_ANDROID_REQUIRE_KVM=1` to fail fast rather than silently running the slow CPU fallback. Use `QA_ANDROID_GPU=auto` or `host` only on a verified graphics host; otherwise keep the default SwiftShader. `QA_ANDROID_QUICK_BOOT=create` permits a clean shutdown to save a Quick Boot state without loading an existing one. After independently confirming that a clean snapshot exists, `QA_ANDROID_QUICK_BOOT=reuse` attempts to load it without replacing it. Check the log for actual snapshot restoration; a cold fallback is not a warm result. The default is snapshot-free. Use synthetic data only. These KVM and snapshot settings were not benchmarked on the no-KVM cloud host. See the [runner strategy](../../docs/device-runner-strategy.md).
 
 New smoke reports record seconds from emulator launch to ADB ready, full boot, and Settings ready, plus screenshot capture time. Historical evidence files are retained as produced.
+
+### Phone-free, low-overhead Android lane
+
+For app instrumentation that does not require hardware-rendered screenshots, Android's [Automated Test Device](https://developer.android.com/studio/test/managed-devices#use-atd) strips unrelated apps/services and disables hardware rendering. Start with the existing host or a KVM runner, and pin the test image:
+
+```sh
+QA_ANDROID_VARIANT=aosp_atd ./install-android.sh
+QA_ANDROID_VARIANT=aosp_atd ./android-verify.sh
+```
+
+The API 34 ATD check requires actual ADB boot completion and a live PackageManager. It does not open Settings or claim app instrumentation has run. Use the full AVD for screenshots/rendering, and a separate virtual runner when local host policy or timing prevents useful execution. No physical phone is required for these two lanes.
