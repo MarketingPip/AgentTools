@@ -1,0 +1,14 @@
+# AgentTools evaluation log
+
+## What was checked
+
+- **Paired native-agent pilot:** identical five examples, two fresh agents under the same model configuration, kit access in one condition only. A fixed acceptance rubric reviewed the short answers. Control 5/5; kit 5/5. No improvement was demonstrated on these five relatively easy cases. The kit condition made some differences in process language, not in verified completion. One model invocation per condition is not a performance estimate. [Cases, raw answers and criteria](paired-pilot.json).
+- **Kit usability run:** three independent agents covered an official web lookup, simple arithmetic, short rewriting, blocked PDF handoff, split refactor and real browser smoke. The fresh install found two real blockers: omitted optional lockfile metadata and a Playwright version that did not match the tested browser builds. After pinning 1.66.1 and regenerating the lockfile, a clean dependency install and native Chromium/Firefox/WebKit fixture passed 42 checks; all three rejected the wrong-echo fixture. The browser download itself was reused from the pinned installed cache, not freshly downloaded on another host. Short arithmetic and rewrite jobs skipped the kit or runtime tools after requested orientation.
+- **Local execution:** [Unkernel tool adapter](../tools/unkernel-lab/agent-adapter/README.md) passed five integration/negative test groups. [Writing-to-PDF](../examples/writing-to-pdf/README.md) produced a verified synthetic A4 file. These are tool-execution proofs, not kit-vs-control uplift measurements.
+- **Local LLM as judge:** not run. No existing local server or model was located in the checked paths of this VM. Observable behavior was graded against direct criteria, not by model preference.
+
+## Next evaluation protocol
+
+Freeze the same model/version, task text, tool access, attempt/token budget and artifact checks. Randomize and blind the condition labels for evaluators. Add hard held-out tasks from writing to true PDF, a failed export, conflicting sources, real browser work, unavailable device/authorization and trivial no-kit questions. Run repeated trials in baseline, kit and kit-with-tool-feedback conditions. Report verified completion, false claims of completion, unnecessary action count, latency/cost and regressions. Use automatic assertions where meaningful. A local language model can judge editorial quality once calibrated on known counterexamples; keep deterministic artifact tests authoritative. Avoid claiming broad gains from one small batch.
+
+Recount the paired rubric labels with python3 evals/summarize.py from repo root. Use the [blinded local-judge prompt](local-judge.md) for subjective future pairs after calibrating the reviewer. Prefer a grade from the final artifact or a deterministic check.

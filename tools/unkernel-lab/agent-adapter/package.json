@@ -1,0 +1,9 @@
+{
+  "name": "agenttools-unkernel-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.20" },
+  "scripts": { "test": "node --test test.mjs", "demo": "node demo.mjs" },
+  "dependencies": { "unkernel": "0.3.0-261211-8c60aa6" }
+}

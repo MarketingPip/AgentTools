@@ -22,7 +22,6 @@ Edit `project.json` to change the five durations (integer seconds), headline, co
 - **15–21 · Disclosure:** [PGR Acta 18, p. 6, §III.3.1](https://stastdgv2portfgr032.blob.core.windows.net/transparencia/AccesoalaInformacion/Actas2008/Acta_18.pdf#page=6). Rasterized at 190 dpi. Crop box 178,1140 to 1460,1329. The majority proposed not answering whether the requested file existed, citing protected preliminary-investigation information. This is not a finding about the underlying allegation or the final court outcome.
 - **21–25 · End card:** Editorial summary; no additional claim.
 
-[Full shot map and change protocol](https://chatgpt.com/space/page_d8eb183f860081918bc5a7f6dcd73901). Source PDFs were retrieved for this cut; the hashes below identify those exact versions. The template includes only the necessary crops, not the full PDFs. Recheck rights, translations, unresolved facts, and redactions before publication.
 
 ## Source SHA-256
     Acta 16 PDF: c0ef96d288911df5561b36a14861f6f3836d3bfb9fe3258fe3360c29199751ca
@@ -37,4 +36,4 @@ Use the no-real-records example as a clean starting point:
 python render.py --project examples/synthetic.json --out template-preview.mp4
 ```
 
-Edit the location label, camera center, visual captions, timings, and callouts in JSON. Use an approved real crop when a shot changes from an illustrative card to evidence. Keep the altered photo or frame and the source that supports it separate. The standard project remains the original San Lázaro example. Its [rendered preview in Library](https://chatgpt.com/library?file_id=libfile_fde3_f-87c1abf9c31881918c336d108cab95be_2d92767b3c5081919e702bdf8d1401bd&account_id=personal) may require the owner's account; the project can be rendered directly from this repo.
+Edit the location label, camera center, visual captions, timings, and callouts in JSON. Use an approved real crop when a shot changes from an illustrative card to evidence. Keep the altered photo or frame and the source that supports it separate. The standard project remains the original San Lázaro example. Render it from the included source and assets.

@@ -13,6 +13,7 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [work-coordinator](skills/work-coordinator/SKILL.md) | Assign and integrate independent work across any job. |
 | [writing-workbench](skills/writing-workbench/SKILL.md) | Produce reviewed, usable writing for a real audience. |
 | [source-research-workflow](skills/source-research-workflow/SKILL.md) | Produce an auditable fact check or source ledger. |
+| [reasoning-checks](skills/reasoning-checks/SKILL.md) | Decide whether to use tools; verify consequential decisions and assumptions. |
 
 The project follows the [Agent Skills format](https://agentskills.io/specification) and [Codex project skill layout](https://developers.openai.com/codex/skills/). For a maintained external skill, start with [the upstream catalog](../docs/upstream-skills.md).
 

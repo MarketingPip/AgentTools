@@ -11,3 +11,7 @@
 | Iterative agent execution | [Ralph technique](https://ghuntley.com/ralph/) | A finite loop, visible constraints, and a completion gate. |
 
 These are routing references, not vendored instructions or authorization to install plugins. Review a pinned release, its license, and side effects before adding it to a project. Prefer one canon for each skill.
+
+Start with [download and setup](../SETUP.md), then check the [capability comparison](upstream-evaluation.md), [native skills inventory](native-skills.md) and [research on better workflows without training](frozen-weight-agents.md).
+
+Use the [discovery workflow](find-skills.md) for new domains. Search the [skills.sh directory](https://skills.sh/) and review the upstream repo/revision before adding anything. A missing local skill does not make a task unsupported.

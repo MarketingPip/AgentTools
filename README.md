@@ -3,6 +3,7 @@
 A private toolbox for agents working on MarketingPip projects. It contains reusable procedures, local test tools, and evidence from known runs. Product code stays in its own repository.
 
 ## Start here
+[Download and setup](SETUP.md) · [Copy-ready role prompts](prompts/README.md) · [Native skills](docs/native-skills.md) · [Evaluation](evals/README.md).
 Point any agent at [START-HERE.md](START-HERE.md) for the task-based handbook.
 
 1. Read [AGENTS.md](AGENTS.md) for the repository rules.
@@ -16,6 +17,7 @@ Point any agent at [START-HERE.md](START-HERE.md) for the task-based handbook.
 | A task loop with retry and stop rules | [Task execution workflow](workflows/task-execution.md) |
 | Tested studio, TDD and browser skills | [Project skill packages](.agents/README.md) |
 | How to select, write, and test skills | [Skill lifecycle](workflows/skill-lifecycle.md) |
+| Find skills beyond this repo (skills.sh, official libraries, fallback) | [Skill discovery](docs/find-skills.md) |
 | Research or backup evidence | [Verification and evidence](workflows/verification.md) |
 | Evidence video renderer and editable examples | [Evidence Cut](tools/evidence-cut/README.md) |
 | Browser-WASM and hardware QA options | [Unkernel evaluation](docs/research/unkernel.md) |
