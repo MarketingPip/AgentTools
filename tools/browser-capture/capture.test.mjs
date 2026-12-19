@@ -102,3 +102,16 @@ test('capture refuses missing or unauthorized fixture paths before writing outpu
   await expectRefusal('alias','alias.html');
  });
 });
+
+test('a missing local browser leaves no new output directory or recording receipt',async t=>{
+ const scratch=await mkdtemp(join(tmpdir(),'browser-capture-no-engine-'));
+ t.after(()=>rm(scratch,{recursive:true,force:true}));
+ const emptyCache=join(scratch,'empty-browser-cache'),output=join(scratch,'recording');
+ await mkdir(emptyCache);
+ const result=spawnSync(process.execPath,[join(here,'capture.mjs'),'shots.json',output],{
+  env:{...env,PLAYWRIGHT_BROWSERS_PATH:emptyCache},encoding:'utf8',timeout:15_000
+ });
+ assert.equal(result.status,1,log(result));
+ assert.match(result.stderr,/Executable doesn't exist/);
+ await assert.rejects(access(output),{code:'ENOENT'});
+});
