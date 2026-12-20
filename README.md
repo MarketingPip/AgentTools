@@ -1,5 +1,7 @@
 # AgentTools
 
+[Worked tasks](examples/operator.md) · [Agent and swarm prompts](prompts/agent-patterns.md) · [Paired evaluations](evals/operator/README.md)
+
 A private toolbox for agents working on MarketingPip projects. It contains reusable procedures, local test tools, and evidence from known runs. Product code stays in its own repository.
 
 ## Start here
@@ -24,5 +26,7 @@ Give any agent the [copy-ready task prompt](RUN-ANY-TASK.md), even offline. Use 
 | Evidence video renderer and editable examples | [Evidence Cut](tools/evidence-cut/README.md) |
 | Browser-WASM and hardware QA options | [Unkernel evaluation](docs/research/unkernel.md) |
 | Project-specific reusable work | [Project index](docs/project-index.md) |
+
+Host migration: [native capability adapters](docs/host-skill-adapters.md), `python3 scripts/inventory-capabilities.py --json`, and `python3 scripts/audit-agent-skills.py`.
 
 Keep credentials, private runtime instructions, raw customer material, and vendor images out of Git.

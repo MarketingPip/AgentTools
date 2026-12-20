@@ -1,0 +1,6 @@
+{"event": "selected", "guide_sha256": "08307452db8684a06deb6ba1f9158b72dcaf65e1356c39e8e18bd63d384a311d", "job": "brief", "reason": "The requested A4 file needs a renderer and a read-back check.", "skill": "document-export"}
+{"available_mib": 4981, "event": "preflight", "job": "brief", "minimum_mib": 4}
+{"argv": ["python", "-B", "scripts/export.py", "assets/brief.md", "@out/brief.pdf"], "cwd": ".agents/skills/document-export", "entry_sha256": "10b66574095174478b0838d5ff04c91c402522c23e90618573878af33b11dc2e", "event": "start", "job": "brief"}
+{"code": 0, "elapsed_ms": 1586, "event": "exit", "job": "brief", "stdout_sha256": "191d71f38b87af4a691c07e2b3a9478feb01a415d9ec93db3b4786bbe8b23745"}
+{"bytes": 2331, "event": "artifact", "job": "brief", "path": "brief.pdf", "sha256": "9b3eddf31786187e25ff1e97a9d3b1bf94097e1025ce6202455ae4fe507cf5ee"}
+{"event": "passed", "job": "brief", "scope": "PDF exporter checks"}

@@ -1,5 +1,7 @@
 # AgentTools evaluation log
 
+[Worked tasks](../examples/operator.md) · [Agent and swarm prompts](../prompts/agent-patterns.md) · [Paired evaluations](../evals/operator/README.md)
+
 ## What was checked
 
 - **Frozen local route probe:** [4/10 baseline vs 7/10 kit policy](route-trace/README.md) on ten authored prompts. Labels only, no task completion measured. See the [existing-framework and dataset plan](upstream-eval-plan.md) before building more harness infrastructure.

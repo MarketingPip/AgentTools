@@ -1,5 +1,7 @@
 # Start here: a handbook for agents doing real work
 
+[Worked tasks](examples/operator.md) · [Agent and swarm prompts](prompts/agent-patterns.md) · [Paired evaluations](evals/operator/README.md)
+
 This handbook is for any agent, not just Codex or coding. Open the section matching the requested result. In Codex, this repository also exposes the packages under `.agents/skills/`. Other Agent Skills-compatible agents can load a whole package, and any agent can read its SKILL.md directly.
 
 Use the [copy-ready agent prompt](RUN-ANY-TASK.md) when handing this kit to any agent. Check the [capability playbook](workflows/capability-routing.md) before assuming a shell, network, storage or permission. Start with [SETUP](SETUP.md) for downloads and permissions or copy a [role prompt](prompts/README.md). For arithmetic, a one-line rewrite, or another straightforward task, skip unnecessary skills and tools. A saved draft with no PDF means export is blocked, not complete.

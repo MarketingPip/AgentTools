@@ -18,6 +18,13 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [health-recall-evidence](skills/health-recall-evidence/SKILL.md) | Verify Canadian product recall notices by exact public identifiers. |
 | [finance-data-evidence](skills/finance-data-evidence/SKILL.md) | Verify and normalize observed Bank of Canada USD/CAD data. |
 | [reasoning-checks](skills/reasoning-checks/SKILL.md) | Decide whether to use tools; verify consequential decisions and assumptions. |
+| [capability-inventory](skills/capability-inventory/SKILL.md) | Discover host capabilities and distinguish presence from verified execution. |
+| [skill-portability-audit](skills/skill-portability-audit/SKILL.md) | Audit portable skill metadata, references and runtime evidence. |
+| [agent-operator](skills/agent-operator/SKILL.md) | Decide when to answer directly, act, verify, retry or hand off. |
+| [web-table-chart](skills/web-table-chart/SKILL.md) | Python · Extract saved HTML into CSV and SVG offline. |
+| [table-to-office](skills/table-to-office/SKILL.md) | Office · Generate editable XLSX and PPTX charts. |
+| [document-export](skills/document-export/SKILL.md) | Writing · Export a checked PDF or printable HTML. |
+| [dossier-video](skills/dossier-video/SKILL.md) | Video · Turn documented claims into narrated footage. |
 
 The project follows the [Agent Skills format](https://agentskills.io/specification) and [Codex project skill layout](https://developers.openai.com/codex/skills/). For a maintained external skill, start with [the upstream catalog](../docs/upstream-skills.md).
 

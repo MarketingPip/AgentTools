@@ -1,0 +1,10 @@
+{
+  "source": "https://www.bls.gov/news.release/cpi.t01.htm",
+  "publisher": "U.S. Bureau of Labor Statistics, CPI Table 1",
+  "title": "US consumer price changes",
+  "table": "cpipress1",
+  "group": "Unadjusted percent change",
+  "period": "Nov. 2025- Nov. 2026",
+  "suffix": "%",
+  "rows": ["All items", "Food", "Energy", "All items less food and energy", "Used cars and trucks"]
+}

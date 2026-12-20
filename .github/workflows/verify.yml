@@ -16,3 +16,18 @@ jobs:
       - run: python3 -B -m unittest discover -s evals/health-recall-evidence -p 'test_*.py'
       - run: python3 -B -m unittest discover -s evals/finance-data-evidence -p 'test_*.py'
       - run: python3 -B -m unittest discover -s evals/artifact-release -p 'test_*.py'
+
+      - run: python3 -B -m unittest discover -s tests -p 'test_portable_skills.py'
+      - run: python3 scripts/audit-agent-skills.py
+      - run: python3 -B -m unittest discover -s evals/operator
+      - run: python3 evals/operator/check_charts.py
+      - run: python3 -I -S .agents/skills/web-table-chart/scripts/test_chart.py
+      - run: python3 -B .agents/skills/document-export/scripts/test_export.py
+      - run: node examples/bowling/test.mjs
+      - run: python3 -B .agents/skills/dossier-video/scripts/test_render.py
+      - run: |
+          python3 scripts/pack-offline.py "$RUNNER_TEMP/offline.zip" web-table-chart document-export table-to-office dossier-video
+          python3 -m zipfile -e "$RUNNER_TEMP/offline.zip" "$RUNNER_TEMP/offline"
+          cd "$RUNNER_TEMP/offline"
+          python3 -I -S .agents/skills/web-table-chart/scripts/chart.py replay
+          cmp replay/series.csv .agents/skills/web-table-chart/example/series.csv

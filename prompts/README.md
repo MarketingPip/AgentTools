@@ -1,5 +1,7 @@
 # Copy-ready prompts
 
+[Worked tasks](../examples/operator.md) · [Agent and swarm prompts](../prompts/agent-patterns.md) · [Paired evaluations](../evals/operator/README.md)
+
 Select one role, replace the bracketed fields and paste it into your agent with the relevant files. These are user-owned task briefs, not platform configuration. The [setup guide](../SETUP.md) gives non-Codex agents the same file and tool entry points.
 
 | Task | Prompt |

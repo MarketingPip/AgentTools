@@ -1,0 +1,24 @@
+{
+  "question": "What links Berners-Lee and Cailliau in the early proposals for the Web?",
+  "cutoff": "1990-11-12",
+  "alternative": "Being copied on a memo alone would be weak evidence of authorship.",
+  "search": "Opened both W3C transcriptions by URL. Compared the editorial note, bylines, date fields, sender list and abstract. The CERN retrospective was unavailable and is excluded.",
+  "limits": "These two primary documents share an author. Neither establishes how the writers split the work. The dates below refer to the records. The HTML publication dates are unknown.",
+  "sources": {
+    "A": {
+      "url": "https://www.w3.org/History/1989/proposal.html",
+      "locator": "W3C archive / editorial note, byline and summary",
+      "record": "Tim Berners-Lee, Information Management, March 1989. Recirculated in May 1990."
+    },
+    "B": {
+      "url": "https://www.w3.org/Proposal.html",
+      "locator": "W3C archive / sender list, date and title page",
+      "record": "T. Berners-Lee and R. Cailliau, WorldWideWeb project proposal, 12 November 1990."
+    }
+  },
+  "shots": [
+    {"source":"A", "label":"March 1989", "title":"A single byline", "kind":"record", "speech":"Tim Berners-Lee proposed linking information across CERN. His name alone appears on the first proposal."},
+    {"source":"B", "label":"12 November 1990", "title":"Two names on the Web", "kind":"record", "speech":"The World Wide Web proposal lists Berners-Lee and Cailliau together. Both appear as senders, and both get author credit."},
+    {"source":"B", "label":"Evidence boundary", "title":"Who wrote which part?", "kind":"inference", "speech":"The byline documents joint authorship. It leaves one question open. How did the two writers divide the work?"}
+  ]
+}
