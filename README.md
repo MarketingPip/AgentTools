@@ -26,6 +26,8 @@ python3 -I -S .agents/skills/skill-discovery/scripts/find.py "ticket triage" --l
 
 The index covers 1,169 public skill paths across 13 repositories. Inspect a match before using it. The [six-package bundle](examples/outputs/discovery-kit.zip) contains the index and examples, not the upstream packages it points to. See [evaluation limits](evals/README.md) before comparing runs.
 
+[Public data → verified chart](examples/public-data-chart/README.md) · [Connector and capability playbook](docs/connector-research.md) · [Universal evaluation plan](evals/universal-plan.md)
+
 ## Explore the kit
 
 | Looking for | Go here |
@@ -45,3 +47,5 @@ The index covers 1,169 public skill paths across 13 repositories. Inspect a matc
 Host migration: [native capability adapters](docs/host-skill-adapters.md), `python3 scripts/inventory-capabilities.py --json`, and `python3 scripts/audit-agent-skills.py`.
 
 Keep credentials, private runtime instructions, raw customer material, and vendor images out of Git.
+
+[MIT license for owned material](LICENSE) · [Third-party notices and release scope](THIRD-PARTY-NOTICES.md)

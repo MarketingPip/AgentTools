@@ -12,6 +12,8 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - run: python3 scripts/verify-repo.py
       - run: python3 -B -m unittest discover -s tests -p 'test_adoption_contract.py'
+      - run: python3 -B -m unittest discover -s tests -p 'test_connector_routing.py'
+      - run: python3 -B -m unittest discover -s tests -p 'test_public_chart_oracle.py'
       - run: node --check tools/device-qa-kit/browser/smoke.mjs
       - run: python3 evals/research-dossier/score.py --kit evals/research-dossier/runs/refined1/ledger.json evals/research-dossier/runs/refined2/ledger.json --require-kit-all
       - run: python3 -B -m unittest discover -s evals/health-recall-evidence -p 'test_*.py'
@@ -23,6 +25,14 @@ jobs:
       - run: python3 -B -m unittest discover -s evals/operator
       - run: python3 evals/operator/check_charts.py
       - run: python3 -I -S .agents/skills/web-table-chart/scripts/test_chart.py
+      - run: |
+          python3 -I -S .agents/skills/web-table-chart/scripts/chart.py "$RUNNER_TEMP/cpi-worked-example"
+          python3 -I -S examples/public-data-chart/check.py "$RUNNER_TEMP/cpi-worked-example"
+          printf 'wrong-result\n' >> "$RUNNER_TEMP/cpi-worked-example/series.csv"
+          if python3 -I -S examples/public-data-chart/check.py "$RUNNER_TEMP/cpi-worked-example"; then
+            echo "CPI oracle accepted altered rows" >&2
+            exit 1
+          fi
       - run: python3 -B .agents/skills/document-export/scripts/test_export.py
       - run: node examples/bowling/test.mjs
       - run: python3 -B .agents/skills/dossier-video/scripts/test_render.py

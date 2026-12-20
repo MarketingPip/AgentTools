@@ -21,3 +21,7 @@ A shared skills repo should **describe how to discover host-native capabilities*
 5. Preserve only nonsecret, non-identifying evidence. Name untested capabilities as untested.
 
 Generate a local capability snapshot with `python3 scripts/inventory-capabilities.py --json`; review `templates/capability-inventory.md`. Host-native discovery must be captured separately because an offline script cannot inspect authorized app sessions.
+
+## Supported discovery, not body export
+
+One executor-side metadata probe discovered `imagegen`, `openai-docs`, `skill-creator` and `skill-installer`; none was invoked in that inventory. The [older native receipt](native-skills.md) used another discovery context and is not a contradiction or a current inventory. Link [public Codex skills documentation](https://developers.openai.com/codex/skills/), [Agent Skills](https://agentskills.io/specification) and [public OpenAI skill packages](https://github.com/openai/skills) where they apply. Review provenance and licenses before copying anything. Independently author equivalents for private host functions, then test them through the intended host's supported interfaces. See the [connector and capability plan](connector-research.md).
