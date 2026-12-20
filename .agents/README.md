@@ -19,6 +19,9 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [finance-data-evidence](skills/finance-data-evidence/SKILL.md) | Verify and normalize observed Bank of Canada USD/CAD data. |
 | [reasoning-checks](skills/reasoning-checks/SKILL.md) | Decide whether to use tools; verify consequential decisions and assumptions. |
 
+| [capability-inventory](skills/capability-inventory/SKILL.md) | Discover host capabilities and distinguish presence from verified execution. |
+| [skill-portability-audit](skills/skill-portability-audit/SKILL.md) | Audit portable skill metadata, references and runtime evidence. |
+
 The project follows the [Agent Skills format](https://agentskills.io/specification) and [Codex project skill layout](https://developers.openai.com/codex/skills/). For a maintained external skill, start with [the upstream catalog](../docs/upstream-skills.md).
 
 ## Validation
