@@ -1,6 +1,18 @@
 # AgentTools
 
 A portable kit for coding and non-coding agents: pick a workable route, verify the result, and leave a handoff someone else can use. The starter prompt needs no install, API key, or particular agent.
+Give an agent a task, the [operator prompt](RUN-ANY-TASK.md) and the tools it can actually use. Start with a direct answer when that solves the request.
+
+| I want to… | Try this |
+| --- | --- |
+| Run a builder, design review or swarm | [Agent lab and 33 archive packages](agents/README.md) · [Memory and workers](docs/memory-and-workers.md) |
+| Work with a disconnected VM and a host fetch tool | [Transfer a verified input](docs/limited-hosts.md) |
+| Bring skills to a smaller runner | [Eleven-package offline ZIP](examples/outputs/operator-kit.zip) and [native capability map](.agents/skills/native-capability-map/SKILL.md) |
+| Check why a decision changed | [Fifteen evidence reviews](.agents/skills/evidence-review/assets/cases.md) |
+| Compare policies or models | [Evaluation results, misses and limits](evals/frontier/README.md) |
+| Review a model's output with a bounded job | [Simulate a reviewer that gets the answer wrong](.agents/skills/bounded-reviewer/SKILL.md) |
+
+[Run a task](RUN-ANY-TASK.md) · [Find a skill](.agents/skills/skill-discovery/SKILL.md) · [20 worked decisions](.agents/skills/decision-lab/assets/methods.md) · [Discovery evaluation](evals/discovery/README.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
 
 ## Start in 60 seconds
 
@@ -25,6 +37,7 @@ python3 -I -S .agents/skills/skill-discovery/scripts/find.py "ticket triage" --l
 ~~~
 
 The index covers 1,169 public skill paths across 13 repositories. Inspect a match before using it. The [six-package bundle](examples/outputs/discovery-kit.zip) contains the index and examples, not the upstream packages it points to. See [evaluation limits](evals/README.md) before comparing runs.
+See [how the result changed a support decision](examples/discovery.md).
 
 [Public data → verified chart](examples/public-data-chart/README.md) · [Connector and capability playbook](docs/connector-research.md) · [Universal evaluation plan](evals/universal-plan.md)
 

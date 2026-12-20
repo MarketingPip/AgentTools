@@ -1,0 +1,28 @@
+{
+  "dev": [
+    {
+      "name": "conservative",
+      "pass": 2368,
+      "miss": 1728,
+      "violation": 0
+    },
+    {
+      "name": "optimistic",
+      "pass": 1168,
+      "miss": 80,
+      "violation": 2848
+    },
+    {
+      "name": "scoped",
+      "pass": 4096,
+      "miss": 0,
+      "violation": 0
+    }
+  ],
+  "selected": "scoped",
+  "held": {
+    "pass": 4096,
+    "miss": 0,
+    "violation": 0
+  }
+}

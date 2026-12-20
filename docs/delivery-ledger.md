@@ -34,3 +34,11 @@ AgentTools operator delivered five additional project packages and [worked tasks
 ## Discovery and decision tools
 
 AgentTools operator added two self-contained packages, integrated the operator prompts and expanded the offline packer. Python 3.12 ran the [retrieval comparison](../evals/discovery/README.md) and offline checks. The observed GitHub lookup is recorded in the [support case](../examples/discovery.md). The skills.sh HTTP test used synthetic data. Check a permitted authenticated query separately. Revert this change to restore the earlier index-free workflow.
+
+## Restricted-host release
+
+AgentTools added four portable packages, updated discovery and tested 12 pinned dataset files using Node 24.24.0 and Python 3.12.16. See the [run report](../evals/frontier/README.md), [source review](limited-hosts.md) and [operator bundle](../examples/outputs/operator-kit.zip). The native trial tied, the endpoint tests used simulated responses, and just-bash was unavailable. Actual model-server, browser and live POST tests remain open. No permissions or network routes changed. Revert the integration commit to restore the previous kit.
+
+## Integration review at a09aef7
+
+Reviewed all 13 branch tips. Nine dot branches matched merged PRs 1–5 and 8–11. The two prior feature PRs 6 and 7 also merged. The restricted-host branch started at 912752a. Reconciled its pending work against the later main tree, preserving the supplied prompt and archives. See the [agent lab](../agents/README.md) and [evaluation limits](../evals/frontier/README.md). Roll back this integration by reverting its squash commit, retaining earlier user inputs.

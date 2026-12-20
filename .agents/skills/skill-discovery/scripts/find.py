@@ -153,9 +153,9 @@ def skills_sh(query, limit):
 
 
 def refresh(repo):
-    if repo not in json.loads(INDEX.read_text()):
-        raise ValueError("choose a bundled repository")
-    tree = request("https://api.github.com/repos/"+repo+"/git/trees/main?recursive=1")
+    if not valid_path(repo) or repo.count("/") != 1:
+        raise ValueError("use owner/repository")
+    tree = request("https://api.github.com/repos/"+repo+"/git/trees/HEAD?recursive=1")
     if tree["truncated"] is not False:
         raise ValueError("incomplete tree")
     paths = [item["path"] for item in tree["tree"]
@@ -165,6 +165,19 @@ def refresh(repo):
     return list(upstream(repo,tree["sha"],paths))
 
 
+def directory(query,limit):
+    snapshot = json.loads((HOME/"assets/openclaw.json").read_text())
+    matches = []
+    for path in snapshot["categories"]:
+        name = Path(path).stem
+        overlap = terms(query) & terms(name)
+        if overlap and valid_path(path):
+            matches.append(dict(category=name,matched=sorted(overlap),
+                                url="https://github.com/{}/blob/{}/{}".format(
+                                    snapshot["repo"],snapshot["sha"],path)))
+    return sorted(matches,key=lambda r:(-len(r["matched"]),r["category"]))[:limit]
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("query")
@@ -172,9 +185,26 @@ def main():
     p.add_argument("--index",type=Path,default=INDEX)
     p.add_argument("--skills-sh",action="store_true",help="send only public search terms to skills.sh")
     p.add_argument("--github",metavar="OWNER/REPO",help="check one upstream tree live")
+    p.add_argument("--openclaw",action="store_true",help="list matching offline VoltAgent categories")
+    p.add_argument("--archives",action="store_true",help="include supplied packages in a full checkout")
     args = p.parse_args()
+    if args.openclaw:
+        matches = directory(args.query,args.limit)
+        print(json.dumps(dict(directories=matches,review="Category links only. Review each publisher and package."), indent=2))
+        return int(not matches)
     rows = list(candidates(args.index))
     errors, live = {}, {}
+    if args.archives:
+        catalog = HOME.parents[2]/"agents/packages.json"
+        if not catalog.is_file():
+            p.error("archive search needs the full AgentTools checkout")
+        for entry in json.loads(catalog.read_text(encoding="utf8")):
+            key = entry["id"]
+            if not re.fullmatch(r"(?:build|design)/[a-z0-9-]+",key):
+                p.error("unexpected package ID")
+            src, slug = key.split("/")
+            rows.append(dict(name=slug,source="archive/"+src,path=key+"/SKILL.md",
+                             inspect="python3 -I -S agents/packages.py "+key))
     if args.github:
         try:
             fresh = refresh(args.github)

@@ -1,0 +1,12 @@
+{"scenario":"valid","provider":"mock","agent":"reader","event":"route","skill":"fetch-workbench","reason":"Pinned offline input required"}
+{"scenario":"valid","provider":"mock","agent":"reader","event":"snapshot","ok":true,"bytes":21}
+{"scenario":"valid","provider":"mock","agent":"reader","event":"complete","iterations":2}
+{"scenario":"valid","provider":"mock","agent":"worker-0","event":"mapped","index":0}
+{"scenario":"valid","provider":"mock","agent":"worker-1","event":"mapped","index":1}
+{"scenario":"valid","provider":"mock","agent":"reviewer","event":"complete","iterations":1}
+{"scenario":"valid","status":"verified","total":10}
+{"scenario":"tampered","provider":"mock","agent":"reader","event":"route","skill":"fetch-workbench","reason":"Pinned offline input required"}
+{"scenario":"tampered","provider":"mock","agent":"reader","event":"snapshot","ok":false}
+{"scenario":"tampered","provider":"mock","agent":"reader","event":"complete","iterations":2}
+{"scenario":"tampered","provider":"mock","agent":"reader","event":"blocked","reason":"Input verification failed"}
+{"scenario":"tampered","status":"blocked"}

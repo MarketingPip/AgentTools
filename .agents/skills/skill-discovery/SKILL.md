@@ -18,7 +18,7 @@ python3 -I -S scripts/find.py "remotion subtitles" --github remotion-dev/skills
 python3 -I -S scripts/find.py "campaign plan" --skills-sh
 ~~~
 
-The last two requests are optional. Check network authorization first. GitHub refreshes one bundled repository tree in memory and searches locally. The [skills.sh API](https://skills.sh/docs/api) uses VERCEL_OIDC_TOKEN and receives the search terms. Send generic public keywords only. Never put secrets in queries. Results from skills.sh are unpinned leads. Resolve the exact commit and package before use. Exit 0 means candidates, 1 no match, 2 invalid request or incomplete live lookup. Check errors even if there are cached matches. Respect throttling and denied requests.
+The last two requests are optional. Check network authorization first. GitHub refreshes one public OWNER/REPO tree at HEAD in memory and searches locally. The [skills.sh API](https://skills.sh/docs/api) uses VERCEL_OIDC_TOKEN and receives the search terms. Send generic public keywords only. Never put secrets in queries. Results from skills.sh are unpinned leads. Resolve the exact commit and package before use. Exit 0 means candidates, 1 no match, 2 invalid request or incomplete live lookup. Check errors even if there are cached matches. Respect throttling and denied requests.
 
 No shell? Use the host skill list, [skills.sh](https://skills.sh/), [GitHub Awesome Copilot](https://github.com/github/awesome-copilot), [OpenAI](https://github.com/openai/skills), [Anthropic](https://github.com/anthropics/skills) or [knowledge work plugins](https://github.com/anthropics/knowledge-work-plugins). With the Vercel CLI package already reviewed and installed, use `skills find "ticket triage"`. Running npx can download code. With no network, read the supplied files or work directly. A path alone cannot supply a missing skill offline.
 
@@ -32,3 +32,9 @@ No shell? Use the host skill list, [skills.sh](https://skills.sh/), [GitHub Awes
 ## Coverage
 
 The [finder](scripts/find.py) ranks tokens from names, selected aliases, project tags and path context. Scores are relative, not probabilities. Only a few explicit output formats are filtered. Search for a capability such as “ticket triage” rather than pasting the customer message. The snapshot contains paths, including variants, nested files and duplicates. It does not bundle upstream instruction text. English keywords work best. For an organization-maintained index use --index with the same repository, sha and paths structure.
+
+## OpenClaw directory
+
+Use `python3 -I -S scripts/find.py "video" --openclaw` to search [30 pinned VoltAgent category names](assets/openclaw.json) offline. A link identifies a category only. When permitted, check that page, locate the original publisher in [ClawHub](https://clawhub.ai/), inspect the actual source revision and check the active OpenClaw session's skill eligibility and precedence. A curated listing has no execution rights. Use a disposable fixture before relying on it.
+
+With the full checkout add `--archives` to include the supplied build and design packages. Run the returned inspection command from the repository root. Use the project staging procedure in the agent lab only after review. The portable ZIP omits these inputs.

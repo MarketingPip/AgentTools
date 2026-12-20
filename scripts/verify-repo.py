@@ -20,7 +20,9 @@ for name in ["README.md", "AGENTS.md", "skills/README.md", "templates/task-hando
 docs=[p for p in ROOT.rglob("*.md") if ".git" not in p.relative_to(ROOT).parts
       and not any(x in p.relative_to(ROOT).parts for x in ("node_modules",".browsers","run-results"))]
 for p in docs:
-    for raw in re.findall(r"\]\(([^ )]+)\)", p.read_text(encoding="utf-8")):
+    # Backtick code examples can contain literal Markdown syntax.
+    markup = re.sub(r"(?<!`)`([^`\n]+)`(?!`)", "", p.read_text(encoding="utf-8"))
+    for raw in re.findall(r"\]\(([^ )]+)\)", markup):
         if "://" in raw or raw.startswith(("mailto:", "#")):
             continue
         target=unquote(raw.split("#",1)[0])

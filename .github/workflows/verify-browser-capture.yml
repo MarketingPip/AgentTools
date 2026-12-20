@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - '.github/workflows/verify-browser-capture.yml'
+      - 'agents/build/**'
+      - 'agents/design/**'
       - 'tools/browser-capture/**'
       - 'tools/device-qa-kit/browser/package*.json'
 permissions:
@@ -24,6 +26,10 @@ jobs:
       - name: Install matched Chromium
         working-directory: tools/device-qa-kit/browser
         run: npx --no-install playwright install --with-deps chromium
+      - name: Exercise the builder and design examples offline
+        run: |
+          python3 -I -S agents/build/replay.py "$RUNNER_TEMP/build-browser-proof"
+          node agents/design/browser.mjs
       - name: Install media validation tools
         run: |
           if ! command -v ffmpeg || ! command -v ffprobe; then
