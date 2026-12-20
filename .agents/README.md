@@ -4,6 +4,7 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 
 | Skill | Job |
 | --- | --- |
+| [connector-routing](skills/connector-routing/SKILL.md) | Choose a verified, permitted connector, documented public read or equivalent fixture. |
 | [skill-discovery](skills/skill-discovery/SKILL.md) | Search local packages, pinned public paths, skills.sh and GitHub. |
 | [decision-lab](skills/decision-lab/SKILL.md) | Challenge explanations and compare feasible choices under uncertainty. |
 | [game-studio-qa](skills/game-studio-qa/SKILL.md) | Build and verify a playable slice, with actual input and negative controls. |
