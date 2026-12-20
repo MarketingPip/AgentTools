@@ -9,3 +9,5 @@ description: Improve a decision or nontrivial task using explicit assumptions, a
 4. Report the answer or artifact, concise rationale, assumptions that change the outcome, and verification. Avoid private thought traces. Show calculations or replicable evidence when useful. Stop at an approval boundary, a genuine blocker, or an exhausted budget.
 
 For evidence see the [frozen-weight workflow research](https://github.com/MarketingPip/AgentTools/blob/main/docs/frozen-weight-agents.md).
+
+For hard choices use [decision-lab](../decision-lab/SKILL.md). For missing capabilities use [skill discovery](../skill-discovery/SKILL.md).

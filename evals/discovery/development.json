@@ -1,0 +1,510 @@
+{
+  "scored": 62,
+  "original_top1": 8,
+  "original_top5": 9,
+  "gained": 28,
+  "lost": 0,
+  "top1": 26,
+  "top5": 37,
+  "items": [
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "cowork-plugin-management/skills/cowork-plugin-customizer/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "finance/skills/financial-statements/SKILL.md",
+      "query_sha256": "1c2ccffdb7edbd8bb4b494ec8cac3fc572594ec547b7a28d5e491fffa00fcaf2",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "partner-built/apollo/skills/enrich-lead/SKILL.md",
+      "query_sha256": "da8aa973702ab567c9b0d081991586ba0f3b36f24e3f3b5f6965df08d6c6422b",
+      "before": null,
+      "rank": 5
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "partner-built/zoom-plugin/skills/meeting-sdk/windows/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/synthesize-research/SKILL.md",
+      "query_sha256": "a66c27b1519be91941a45a653f41c24cbdb7cf06a8a4353cc08bc11e0d61c7b6",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "sales/skills/win-loss-review/SKILL.md",
+      "query_sha256": "910a0fd3ae7855cccd6048823b58e682f87f02104fd3e7156e4a8fab44b03e07",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/academy-guide/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/canvas-design/SKILL.md",
+      "query_sha256": "6c2b2ddc4bbbc4a7625a261394bcc5388f75ef3a1f0b202ce28f29083a5d46b9",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/doc-coauthoring/SKILL.md",
+      "query_sha256": "fca7da42bc424b225fc1ef03bbe0c9c50ac2f055f6d4b85e2a259f6962150195",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/internal-comms/SKILL.md",
+      "query_sha256": "37e1cb76210f89f8892cd12bb039e03bb695d17071aa2860cc645ea696d985cd",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/pptx/SKILL.md",
+      "query_sha256": "d35354f771eef02b6dcef3d3c978840602cb303a6595c7b699ded8802eccb0d5",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/theme-factory/SKILL.md",
+      "query_sha256": "733aaec77e85696f1806bd607268d0c4382842586f09ce22a9e6be0224ba9867",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/agents-sdk/SKILL.md",
+      "query_sha256": "0682b87011e773a742598ba4309f10b9f55f142b60b32695f50d1be7a561e302",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/cloudflare-app-bootstrap/SKILL.md",
+      "query_sha256": "c859e906fabaa31da9cde66d07082efe01b1eec6103b33eef08e2f90cc0119d6",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/cloudflare/SKILL.md",
+      "query_sha256": "15096610b3775109e218c8c4a6ae7640cf11468ef77323dc18f9e492df4d7a78",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/gateway-workers/SKILL.md",
+      "query_sha256": "0f123c2133840641e45595dbc9b74130f63306e2f2c36aadac9da5632f3d3366",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/sandbox-migrate-to-next/SKILL.md",
+      "query_sha256": "391ed410f419350747a30506997a8ad24f6d62f1f0fda4cfa0721d5002e485fc",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/web-perf/SKILL.md",
+      "query_sha256": "d2f85431ed03fe14430487b7a08dfc5c413d9e70dceec1910587d222cad030c5",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "expo/skills",
+      "path": "plugins/expo-experiments/skills/expo-mascot/SKILL.md",
+      "query_sha256": "96187d17023a596da31c395d284d72c489c8133f58611bd6d4b67f4e57faad38",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/eas-observe/SKILL.md",
+      "query_sha256": "9c0c35660f205f12dda7f408d246eb510b5e2aae81da466feecb5fd6143227bc",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/eas-workflows/SKILL.md",
+      "query_sha256": "973f879d273e952dfc1177b75e56edcf3fde38ad93c83703b11600180ef9a951",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-data-fetching/SKILL.md",
+      "query_sha256": "9863fcfa93474888ef7b05ec1df3a7c3d3287f6a3af140da0bb0555856d36570",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-examples/SKILL.md",
+      "query_sha256": "5d1d954f249a7116ce1099e2a38e791a54fcc2c35b83c0a0cd56657da594c02a",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-project-structure/SKILL.md",
+      "query_sha256": "fc3c50bc48f4bf0c8073ecb39561bceb7171b5cfdd4452fb23b80b7d75ac8f56",
+      "before": null,
+      "rank": 2
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "path": ".github/skills/agentic-workflows/SKILL.md",
+      "query_sha256": "9569a3b4d6aae1f93896559fc0a1aaaf772c4adb8cdcd570c357d01b46cf761a",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "path": "skills/chrome-devtools/SKILL.md",
+      "query_sha256": "c56d18c922de405855761151fe1b1e8f05620bd72050db07f8701b3b5112c9b5",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "path": "skills/draw-io-diagram-generator/SKILL.md",
+      "query_sha256": "77e9082714401adaf7425c420c50a48fa1642361c80d8f288df6a83dc2f38204",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "path": "skills/java-diagnostics/SKILL.md",
+      "query_sha256": "e0e3fe36bba2b1e1ff3407493316bd3e768c70d73d1dc7790ca5c238f2db0d15",
+      "before": null,
+      "rank": 4
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "path": "skills/playwright-generate-test/SKILL.md",
+      "query_sha256": "53a66863c6b02346c4f88933ffff858dbef6bd18bb47fac0a985bc984518115c",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "path": "skills/rhino3d-scripts/SKILL.md",
+      "query_sha256": "2bcb9343bfdd1f8bf94debf2d8243e79b3ea2aeb559a3795420239c850659576",
+      "before": null,
+      "rank": 2
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-build/skills/react-components/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-build/skills/react-vite-dashboard/SKILL.md",
+      "query_sha256": "2bcfd1a430f56d3cd434164946553edd908971084a057a7ac7da88ef972445f9",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-build/skills/shadcn-ui/SKILL.md",
+      "query_sha256": "77355d99271fffa3f1f78cf6ec923949ac2dfa3f2b52874da0aeda77fad67767",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-design/skills/generate-design/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "google-labs-code/stitch-skills",
+      "path": "plugins/stitch-design/skills/upload-to-stitch/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "huggingface/skills",
+      "path": "mcp-skills/ptc/hf-share-trace/SKILL.md",
+      "query_sha256": "db30170eda03722741c3dbd77478e67b30b1feee7975b8ce7077071124981111",
+      "before": null,
+      "rank": 2
+    },
+    {
+      "repo": "huggingface/skills",
+      "path": "mcp-skills/review/ptc/hf-sandbox/SKILL.md",
+      "query_sha256": "53930a012e5e9f38495a2855696c6180f82983fa29edc71362659af7e80afae8",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "huggingface/skills",
+      "path": "skills/hf-cloud-aws-context-discovery/SKILL.md",
+      "query_sha256": "2e8a6683f762dd2aa03f29250945533e09d2fbff8f36e03b94f5fc6d3fd97f1e",
+      "before": null,
+      "rank": 2
+    },
+    {
+      "repo": "huggingface/skills",
+      "path": "skills/hf-cloud-sagemaker-iam-preflight/SKILL.md",
+      "query_sha256": "aac1dd014d15214859912d7468234a287cf901b2b04c054aeecd9e823188671e",
+      "before": null,
+      "rank": 5
+    },
+    {
+      "repo": "huggingface/skills",
+      "path": "skills/hf-mem/SKILL.md",
+      "query_sha256": "77a5ecc3bdfa39e7051981268ed877c192dbddce5e67603a0c14d5d5a446a334",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-papers/SKILL.md",
+      "query_sha256": "9a0a68ccca77d5dfd150c7fe2ed86872c93ae020238daad3100bfccfb6cc0027",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/aks-skills/skills/aks-cost-optimization/SKILL.md",
+      "query_sha256": "d6124ddac2e306583a31aff5dc86dbd1c68b4520948f8f82792d72996d3fe731",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-botservice-dotnet/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-java/skills/azure-monitor-ingestion-java/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-python/skills/azure-servicebus-py/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-sdk-typescript/skills/azure-storage-file-share-ts/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "microsoft/skills",
+      "path": ".github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
+      "query_sha256": "0789b2c3b0786189536766d294abc38e7618b5bc9f32d44eb9d8305bfc378ea6",
+      "before": 1,
+      "rank": 1
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/brainstorming/SKILL.md",
+      "query_sha256": "cd6457a8d2fe948f3f1d44816a7a09c482c966e018c2284981b935f6c9353332",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/dispatching-parallel-agents/SKILL.md",
+      "query_sha256": "58c3d7daf63aa225f7c39d97b258487ca425f33f0fabd685ffd9b295b258f2d7",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/finishing-a-development-branch/SKILL.md",
+      "query_sha256": "5cdafdab15c083eb7db031adb3e27144b736d40fd47b5ca19cf19d3204d616c2",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/requesting-code-review/SKILL.md",
+      "query_sha256": "7228f586f5a9343c3bee73a843f83b7200774209d72ddea8123d84f781af5b36",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/systematic-debugging/SKILL.md",
+      "query_sha256": "85a3b44aa0155ba715551fb9a04c1bcc4b40837679fcd372d718c00d0825d4c5",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "obra/superpowers",
+      "path": "skills/using-git-worktrees/SKILL.md",
+      "query_sha256": "ef758a0e9f9e9d351bad70aefb2521bcec06c597cab09a8ab32007e7a8315e78",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/aspnet-core/SKILL.md",
+      "query_sha256": "fa252f7db7d308d0d027f0c9df403b632a5132c01d2697a730f8a94313e6a47c",
+      "before": null,
+      "rank": 3
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma-create-design-system-rules/SKILL.md",
+      "query_sha256": "c87df2c1400b19297116b0dafdc3dd0791daab8a4b2615aa5a615fc19c3008b2",
+      "before": 1,
+      "rank": 2
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/figma/SKILL.md",
+      "query_sha256": "45945647b4eafd2a479884d2bda1b7ad4b4799ccf07a297c53abd2fc047b7120",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/migrate-to-codex/SKILL.md",
+      "query_sha256": "e53d6f4ac29a0856c452bc57838e6a7630bf9ef60605ab73b13bd6cd6ec17694",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/openai-docs/SKILL.md",
+      "query_sha256": "fcb00cbc868b0d220ba451251285f77348259b1310d47786356b3ac563ab4217",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/sentry/SKILL.md",
+      "query_sha256": "2994e3d137c4c62c57ae9c7f6e5605d5b7735369803535108436e9db8fce9655",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-best-practices/SKILL.md",
+      "query_sha256": "447c9a1729af4f41a8566ce999e79af4c15683e908766dfe36dd0489a8452f9f",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-create/SKILL.md",
+      "query_sha256": "ada79badf685489116cd72a8c7d0b9f3025afcecc0d3ea59e160778da1c7d93b",
+      "before": 3,
+      "rank": 4
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-elements/SKILL.md",
+      "query_sha256": "7eb67151e18753ad36c4e67ae04bac8eeae0121ff91d65e7b86ae622c99fbf1e",
+      "before": null,
+      "rank": 2
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-license/SKILL.md",
+      "query_sha256": "47f4822650ac8fdf294b5bd82b0082ff6d354156cb659ce7141020669d108963",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-markup/SKILL.md",
+      "query_sha256": "02dda36b07de11ec577d83d30fe95057d346e8959a1aea947bf44cbdc4c2cf34",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "path": "skills/remotion-render/SKILL.md",
+      "query_sha256": "67a3b5fe9b4c959d986f91b1f245c2f5e551ec8613f6629ec6367cad274a159c",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/composition-patterns/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/deploy-to-vercel/SKILL.md",
+      "query_sha256": "9bac185e77c053f5f2274728340d582e7fe7284bbea72e3687930e11c82bcbe1",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-best-practices/SKILL.md",
+      "query_sha256": "a2837588b92b44d8531e53470d9c25515798bea7a602255daf9f7f7d80181aee",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-native-skills/SKILL.md",
+      "skip": "short or multiline"
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-view-transitions/SKILL.md",
+      "query_sha256": "080193eedaada72c875cf24e1e1fc746ebff4fe7e141c1b78ccb404a69c8160a",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/vercel-cli-with-tokens/SKILL.md",
+      "query_sha256": "1c82f75a1d39c918188a6467cadea6034ac546161d426ddbec57d23fe0727ac2",
+      "before": null,
+      "rank": 1
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "path": ".vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
+      "query_sha256": "11ccf9bdefef2ee4c7fa1c9b3875bcab906457d2f5437b226aa95c2e1d14eda9",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "path": ".vc/automations/workflows/triage/skills/triage/SKILL.md",
+      "query_sha256": "be04448c718e8bc2a82ff3395229a367fb45e23580c03dd9ee3bd634e752ef78",
+      "before": null,
+      "rank": null
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "path": "skills/find-skills/SKILL.md",
+      "query_sha256": "087b3b13d2ab9a9ee359984e16526f12dabbb6afaf8f00f9b1bbb2e2eb8a1b87",
+      "before": null,
+      "rank": null
+    }
+  ]
+}

@@ -25,3 +25,5 @@
 Freeze the same model/version, task text, tool access, attempt/token budget and artifact checks. Randomize and blind the condition labels for evaluators. Add hard held-out tasks from writing to true PDF, a failed export, conflicting sources, real browser work, unavailable device/authorization and trivial no-kit questions. Run repeated trials in baseline, kit and kit-with-tool-feedback conditions. Report verified completion, false claims of completion, unnecessary action count, latency/cost and regressions. Use automatic assertions where meaningful. A local language model can judge editorial quality once calibrated on known counterexamples; keep deterministic artifact tests authoritative. Avoid claiming broad gains from one small batch.
 
 Recount the paired rubric labels with python3 evals/summarize.py from repo root. Use the [blinded local-judge prompt](local-judge.md) for subjective future pairs after calibrating the reviewer. Prefer a grade from the final artifact or a deterministic check.
+
+[Skill retrieval tests, decision tools and REA comparison](discovery/README.md)

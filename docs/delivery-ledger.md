@@ -30,3 +30,7 @@ Keep installed third-party packages, project skills, host-provided capabilities 
 ## Portable workflow handoff · PR 6
 
 AgentTools operator delivered five additional project packages and [worked tasks](../examples/operator.md). Python 3.12 and Node 24 ran the repository checks, the chart, PDF, video, spreadsheet, slide and game logic fixtures. The [paired trial](../evals/operator/README.md) tied on routes and math. No local model inference ran here. A stub verified the paired request harness. The expanded ZIP replayed the offline graph and a one-byte payload limit rejected packaging. The Three.js scene ran with simulated input. Follow the [browser checklist](../examples/bowling/README.md) for WebGL, inspect editable charts in Office and review voice pronunciation before publication. Revert the integration commit to restore the prior PR contents.
+
+## Discovery and decision tools
+
+AgentTools operator added two self-contained packages, integrated the operator prompts and expanded the offline packer. Python 3.12 ran the [retrieval comparison](../evals/discovery/README.md) and offline checks. The observed GitHub lookup is recorded in the [support case](../examples/discovery.md). The skills.sh HTTP test used synthetic data. Check a permitted authenticated query separately. Revert this change to restore the earlier index-free workflow.
