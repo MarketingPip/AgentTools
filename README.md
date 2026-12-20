@@ -1,27 +1,32 @@
 # AgentTools
 
-[Run a task](RUN-ANY-TASK.md) · [Find a skill](.agents/skills/skill-discovery/SKILL.md) · [20 worked decisions](.agents/skills/decision-lab/assets/methods.md) · [Discovery evaluation](evals/discovery/README.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
+A portable kit for coding and non-coding agents: pick a workable route, verify the result, and leave a handoff someone else can use. The starter prompt needs no install, API key, or particular agent.
 
-If the job needs a capability the current agent lacks, search by the missing operation. The offline index covers 1,169 public SKILL.md paths in 13 repositories. Inspect a match before use. Already have a proven route? Use it directly.
+## Start in 60 seconds
+
+1. Open [Run any task](RUN-ANY-TASK.md) and paste it into your agent with the task, allowed actions, and what counts as done. With no browsing, paste from a local copy.
+2. If the task needs a skill, choose one from the [package index](.agents/README.md). Use the host's discovery mechanism or read the complete package from the checkout.
+3. Run the smallest acceptance check that can fail. Put the observed result and anything unverified in the [handoff template](templates/task-handoff.md).
+
+[Setup and verification](SETUP.md) · [Packaging contract](docs/skill-packaging.md) · [Worked tasks](examples/operator.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
+
+## What the tests show
+
+| Check | Measured result |
+| --- | --- |
+| [Skill discovery](evals/discovery/README.md) | Top-five hits rose from **8/80 to 51/80** on held-out skill paths. Publishers overlap between splits; this measures retrieval, not task success. |
+| [Paired operator smoke test](evals/operator/README.md) | Both arms got **24/24** routing and **24/24** arithmetic; both generated a passing chart. **No accuracy lift** in this test. |
+| [Archive recovery](evals/archive-resume/README.md) | Both arms preserved the previous release through a corrupt update; only the kit arm refreshed the canonical handoff in that run. |
+
+To try offline search from the checkout:
 
 ~~~sh
 python3 -I -S .agents/skills/skill-discovery/scripts/find.py "ticket triage" --limit 3
 ~~~
 
-See [how the result changed a support decision](examples/discovery.md). The bundle contains six packages, their examples and the public path index. Upstream packages and runtime dependencies are separate.
+The index covers 1,169 public skill paths across 13 repositories. Inspect a match before using it. The [six-package bundle](examples/outputs/discovery-kit.zip) contains the index and examples, not the upstream packages it points to. See [evaluation limits](evals/README.md) before comparing runs.
 
-[Worked tasks](examples/operator.md) · [Agent and swarm prompts](prompts/agent-patterns.md) · [Paired evaluations](evals/operator/README.md)
-
-A private toolbox for agents working on MarketingPip projects. It contains reusable procedures, local test tools, and evidence from known runs. Product code stays in its own repository.
-
-## Start here
-[Download and setup](SETUP.md) · [Copy-ready role prompts](prompts/README.md) · [Native skills](docs/native-skills.md) · [Evaluation](evals/README.md).
-Give any agent the [copy-ready task prompt](RUN-ANY-TASK.md), even offline. Use the [task handbook](START-HERE.md) for domain routes or [capability playbook](workflows/capability-routing.md) when the environment is restricted.
-
-1. Read [AGENTS.md](AGENTS.md) for the repository rules.
-2. Pick a [discoverable skill](.agents/README.md) or consult the [reference catalog](skills/README.md).
-3. Follow the linked workflow, run the acceptance checks, and record what actually passed with the [handoff template](templates/task-handoff.md).
-4. Run `python3 scripts/verify-repo.py` before handing off a repository change.
+## Explore the kit
 
 | Looking for | Go here |
 | --- | --- |

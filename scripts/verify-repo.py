@@ -2,6 +2,7 @@
 """Verify repository structure and locally committed synthetic evidence."""
 import ast
 import hashlib
+import runpy
 import json
 import re
 import subprocess
@@ -26,6 +27,12 @@ for p in docs:
         dest=(p.parent/target).resolve()
         check(dest.is_relative_to(ROOT) and dest.exists(), f"{p.relative_to(ROOT)}: broken or out-of-repo link {raw}")
 
+check_examples=runpy.run_path(str(ROOT/"scripts/example-link-policy.py"))["example_violations"]
+violations=check_examples(ROOT/"examples")
+check(not violations, "Examples must use repo fixtures, not conversation links: "
+      + ", ".join(map(str, violations)))
+
+
 catalog=(ROOT/"skills/README.md").read_text()
 skills=sorted((ROOT/"skills").glob("*/SKILL.md"))
 check(len(skills)>=1, "No skills")
@@ -47,6 +54,17 @@ for p in project_skills:
     check(len(chunks)==3 and not chunks[0].strip(),f"Missing project skill frontmatter: {name}")
     check(re.search(r"(?m)^name: "+name+r"$",chunks[1]) and re.search(r"(?m)^description: .+",chunks[1]),f"Invalid project metadata: {name}")
     check(f"(skills/{name}/SKILL.md)" in index,f"Unlisted project package: {name}")
+
+project_names=[p.parent.name for p in project_skills]
+reference_names=[p.parent.name for p in skills]
+check(not (set(project_names) & set(reference_names)), "Package names overlap legacy references")
+check(project_names==sorted(re.findall(r"\]\(skills/([a-z0-9-]+)/SKILL\.md\)",index)),
+      "Canonical package index must list each package exactly once")
+check(reference_names==sorted(re.findall(r"\]\(([a-z0-9-]+)/SKILL\.md\)",catalog)),
+      "Legacy reference index must list each guide exactly once")
+packable=runpy.run_path(str(ROOT/"scripts/pack-offline.py"))["PACKAGES"]
+check(bool(packable) and len(set(packable))==len(packable) and set(packable)<=set(project_names),
+      "Offline package list must contain only distinct canonical project packages")
 
 kit=ROOT/"tools/device-qa-kit"
 checksums=(kit/"SHA256SUMS").read_text().splitlines()

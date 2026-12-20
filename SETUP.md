@@ -2,7 +2,7 @@
 
 No installer is required to use [the copy-ready operator prompt](RUN-ANY-TASK.md) from a pasted or cached copy. Only set up the tools your task requires; see [offline and restricted routes](workflows/capability-routing.md).
 
-Access to this private repository must be granted by the owner to each agent account or approved runner. Clone it using your runner's authenticated Git tooling or choose **Code → Download ZIP** from signed-in GitHub. Record the exact commit; prefer a pinned commit to an unrecorded snapshot. Do not paste credentials in prompts or repository files.
+Clone the repository or choose **Code → Download ZIP**. Record the exact commit. Use only approved runners and inputs you are allowed to share. Do not paste credentials in prompts or repository files.
 
 ~~~sh
 git clone https://github.com/MarketingPip/AgentTools.git
@@ -16,7 +16,7 @@ On Windows, use [WSL](https://learn.microsoft.com/windows/wsl/install) for Bash 
 | Need | Download and setup | Verify |
 | --- | --- | --- |
 | A prompt only | [Copy-ready role briefs](prompts/README.md); no runtime needed | Fill in outcome, inputs, permission and acceptance fields |
-| A reusable skill | Copy a whole folder from [the skill index](.agents/README.md). Follow your agent's supported discovery path. [Codex](https://developers.openai.com/codex/skills/) uses project .agents/skills; other agents can read SKILL.md directly | Discover the package and run the relevant example; don't assume global install |
+| A reusable skill | Start with [the package index](.agents/README.md) and [packaging contract](docs/skill-packaging.md). Keep the complete checkout for packages with repo-relative dependencies | Discover the package and run the relevant example; don't assume global install |
 | Browser QA | [Node](https://nodejs.org/en/download) and the locked [Playwright kit](tools/device-qa-kit/browser/README.md); install matching browser builds and required Linux libraries from the [official guide](https://playwright.dev/docs/browsers) | Positive and deliberate negative local fixture; viewport is not a native device |
 | Android | [Android SDK tools](https://developer.android.com/tools) via our [pinned installer](tools/device-qa-kit/README.md); choose full emulator or ATD | ADB, boot-complete and the lane-specific check; no local KVM means no accelerated pass |
 | Motion and film | [Python](https://www.python.org/downloads/), [FFmpeg](https://ffmpeg.org/download.html) and renderer lock/requirements: [Evidence Cut](tools/evidence-cut/README.md) or [layered animation](.agents/skills/still-to-animation/SKILL.md) | Decode and inspect the sample; match frames, dimensions, layers and expected output |
