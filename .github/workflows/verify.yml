@@ -37,3 +37,7 @@ jobs:
           cd "$RUNNER_TEMP/discovery"
           python3 -I -S .agents/skills/skill-discovery/scripts/find.py 'ticket triage' --limit 1
           python3 -I -S .agents/skills/decision-lab/scripts/decide.py .agents/skills/decision-lab/assets/plans.json
+      - run: |
+          for name in decision-lab skill-discovery web-table-chart document-export table-to-office dossier-video; do
+            diff -r -x __pycache__ ".agents/skills/$name" "$RUNNER_TEMP/discovery/.agents/skills/$name"
+          done
