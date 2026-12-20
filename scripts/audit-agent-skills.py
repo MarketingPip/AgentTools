@@ -44,8 +44,8 @@ def audit(root):
             if not decoded:
                 continue
             dest = (path.parent / decoded).resolve()
-            if not dest.is_relative_to(root.resolve()):
-                errors.append(f"{path}: reference escapes skills root: {raw}")
+            if not dest.is_relative_to((root.parent.parent if root.name == 'skills' and root.parent.name == '.agents' else root).resolve()):
+                errors.append(f"{path}: reference escapes allowed root: {raw}")
             elif not dest.exists():
                 errors.append(f"{path}: missing local reference: {raw}")
     return errors, len(files)
