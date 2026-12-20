@@ -42,3 +42,9 @@ AgentTools added four portable packages, updated discovery and tested 12 pinned 
 ## Integration review at a09aef7
 
 Reviewed all 13 branch tips. Nine dot branches matched merged PRs 1–5 and 8–11. The two prior feature PRs 6 and 7 also merged. The restricted-host branch started at 912752a. Reconciled its pending work against the later main tree, preserving the supplied prompt and archives. See the [agent lab](../agents/README.md) and [evaluation limits](../evals/frontier/README.md). Roll back this integration by reverting its squash commit, retaining earlier user inputs.
+
+## Version checks and browser evidence, 2026-12-20
+
+Reviewed from main 1d1ad91. Compare the published claim with official documentation, test new and pinned targets separately, replay the game in Chromium and keep the legacy offline entry intact. Two isolated prompts use the same new lighthouse task. Score exact core and addon pins against the registry observation and verify runtime separately. Record failures as well as passes.
+
+AgentTools operator handoff — [Research and independent outputs](../evals/freshness/README.md). Only the guided output matched the observed release. Both scenes and the new module game passed [Chromium CI](https://github.com/MarketingPip/AgentTools/actions/runs/50629812153). Node 24.24.0 ran the frozen checks and scoring tests. The modern entry assertion rejected the original classic script before the import map was added. Python repository verification passed. Live sources were read through a web client. The command-line network adapter used simulated HTTP tests. No frozen-model or population effect established. Revert the integration commit to remove the new lane without changing r160.

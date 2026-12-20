@@ -6,6 +6,10 @@
 - Prove results through the entry point the user will use. Keep commands, versions, and artifact locations with evidence. Label unavailable, skipped, failed, and verified checks explicitly.
 - End reports with shipped artifacts, checks that actually ran, and remaining blockers. Do not treat installed dependencies, opened tickets, or pending uploads as completed work.
 
+## Session start
+
+Check whether success depends on a changing fact or API. Skip lookup for stable tasks. Respect explicit versions and existing locks unless an upgrade is in scope. For new unpinned Three.js work, before coding [check npm](https://registry.npmjs.org/three/latest) and [read the official guide](https://threejs.org/docs/llms.txt). Pin core and addons together, report the actual version and test the result. Offline, label cached evidence and leave current status unverified. See [worked checks](evals/freshness/README.md).
+
 ## Research evidence
 
 - For a dossier, use the [native research skill](.agents/skills/source-research-workflow/SKILL.md). Record the records examined, claim-specific locators, event versus publication dates and independent provenance before reporting.
