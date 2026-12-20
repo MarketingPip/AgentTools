@@ -31,3 +31,9 @@ jobs:
           cd "$RUNNER_TEMP/offline"
           python3 -I -S .agents/skills/web-table-chart/scripts/chart.py replay
           cmp replay/series.csv .agents/skills/web-table-chart/example/series.csv
+      - run: python3 -B evals/discovery/check.py
+      - run: |
+          python3 -m zipfile -e examples/outputs/discovery-kit.zip "$RUNNER_TEMP/discovery"
+          cd "$RUNNER_TEMP/discovery"
+          python3 -I -S .agents/skills/skill-discovery/scripts/find.py 'ticket triage' --limit 1
+          python3 -I -S .agents/skills/decision-lab/scripts/decide.py .agents/skills/decision-lab/assets/plans.json

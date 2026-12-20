@@ -1,5 +1,15 @@
 # Start here: a handbook for agents doing real work
 
+[Run a task](RUN-ANY-TASK.md) · [Find a skill](.agents/skills/skill-discovery/SKILL.md) · [20 worked decisions](.agents/skills/decision-lab/assets/methods.md) · [Discovery evaluation](evals/discovery/README.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
+
+If the job needs a capability the current agent lacks, search by the missing operation. The offline index covers 1,169 public SKILL.md paths in 13 repositories. Inspect a match before use. Already have a proven route? Use it directly.
+
+~~~sh
+python3 -I -S .agents/skills/skill-discovery/scripts/find.py "ticket triage" --limit 3
+~~~
+
+See [how the result changed a support decision](examples/discovery.md). The bundle contains six packages, their examples and the public path index. Upstream packages and runtime dependencies are separate.
+
 [Worked tasks](examples/operator.md) · [Agent and swarm prompts](prompts/agent-patterns.md) · [Paired evaluations](evals/operator/README.md)
 
 This handbook is for any agent, not just Codex or coding. Open the section matching the requested result. In Codex, this repository also exposes the packages under `.agents/skills/`. Other Agent Skills-compatible agents can load a whole package, and any agent can read its SKILL.md directly.

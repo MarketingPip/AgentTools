@@ -4,6 +4,8 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 
 | Skill | Job |
 | --- | --- |
+| [skill-discovery](skills/skill-discovery/SKILL.md) | Search local packages, pinned public paths, skills.sh and GitHub. |
+| [decision-lab](skills/decision-lab/SKILL.md) | Challenge explanations and compare feasible choices under uncertainty. |
 | [game-studio-qa](skills/game-studio-qa/SKILL.md) | Build and verify a playable slice, with actual input and negative controls. |
 | [production-studio](skills/production-studio/SKILL.md) | Plan, assemble, verify and archive a production with editable sources. |
 | [still-to-animation](skills/still-to-animation/SKILL.md) | Turn approved images or sprite poses into layered animation. |

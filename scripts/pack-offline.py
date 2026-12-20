@@ -7,7 +7,7 @@ import subprocess
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGES = ("web-table-chart", "document-export", "table-to-office", "dossier-video")
+PACKAGES = ("web-table-chart", "document-export", "table-to-office", "dossier-video", "decision-lab", "skill-discovery")
 
 
 def pack(output, names, limit):

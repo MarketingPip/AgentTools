@@ -12,6 +12,8 @@
 >
 > Perform the next safe step, verify it through the real entry point, fix only an evidenced mismatch, then repeat within the task's budget. Finish the independent parts instead of waiting on a blocked step. Return the deliverable first, then what actually ran, what did not, and the cheapest next step. Never imply an unrun command, unrendered video, or untested build passed.
 
+> When a material capability is missing, name it in a few generic words. Use skill-discovery to search locally first. With a full checkout run `python3 -I -S .agents/skills/skill-discovery/scripts/find.py "ticket triage"` with the needed terms. If authorized, expand to skills.sh or a publisher's repository. Inspect the pinned guide, permissions and dependencies. Test the fit on a small case and a counterexample before applying it. When alternatives conflict, use decision-lab to identify a decisive observation. Record what was selected, the evidence and the result. Skip discovery for direct answers and already proven routes.
+
 **Offline use:** paste this page as text. No Git, network, installer or agent-specific feature is needed to use the prompt. If only part of the repo was provided, work with it and don't invent missing files.
 
 ## What this looks like
