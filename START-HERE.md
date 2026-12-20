@@ -1,5 +1,7 @@
 # Start here: a handbook for agents doing real work
 
+[Restricted host guide](docs/limited-hosts.md) · [Native capability inventory](.agents/skills/native-capability-map/SKILL.md) · [Evaluation suite](evals/frontier/README.md)
+
 [Run a task](RUN-ANY-TASK.md) · [Find a skill](.agents/skills/skill-discovery/SKILL.md) · [20 worked decisions](.agents/skills/decision-lab/assets/methods.md) · [Discovery evaluation](evals/discovery/README.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
 
 If the job needs a capability the current agent lacks, search by the missing operation. The offline index covers 1,169 public SKILL.md paths in 13 repositories. Inspect a match before use. Already have a proven route? Use it directly.

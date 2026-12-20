@@ -5,6 +5,11 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | Skill | Job |
 | --- | --- |
 | [connector-routing](skills/connector-routing/SKILL.md) | Choose a verified, permitted connector, documented public read or equivalent fixture. |
+| [task-memory](skills/task-memory/SKILL.md) | Recall, correct and expire sourced project facts offline. |
+| [native-capability-map](skills/native-capability-map/SKILL.md) | Check the active host and select a portable fallback. |
+| [fetch-workbench](skills/fetch-workbench/SKILL.md) | Verify pinned inputs across an approved fetch and storage boundary. |
+| [bounded-reviewer](skills/bounded-reviewer/SKILL.md) | Calibrate one approved model review with a local answer check. |
+| [evidence-review](skills/evidence-review/SKILL.md) | Test claims against receipts and decide whether to revise, retry or stop. |
 | [skill-discovery](skills/skill-discovery/SKILL.md) | Search local packages, pinned public paths, skills.sh and GitHub. |
 | [decision-lab](skills/decision-lab/SKILL.md) | Challenge explanations and compare feasible choices under uncertainty. |
 | [game-studio-qa](skills/game-studio-qa/SKILL.md) | Build and verify a playable slice, with actual input and negative controls. |

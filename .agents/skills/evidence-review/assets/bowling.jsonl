@@ -1,0 +1,5 @@
+{"event": "selected", "guide_sha256": "948b65ac5b47f1b1ae10f2a89cd57331a963a43e61ceeab41aae568736e652a9", "job": "bowling", "reason": "Run deterministic scoring first. Browser play needs a separate check.", "skill": "game-studio-qa"}
+{"available_mib": 8, "event": "preflight", "job": "bowling", "minimum_mib": 1}
+{"argv": ["node", "examples/bowling/test.mjs"], "cwd": ".", "entry_sha256": "4fc4a188a69c4afde2cfa326073ecfbd009187e751e376dfba3871a417a6f977", "event": "start", "job": "bowling"}
+{"code": 0, "elapsed_ms": 423, "event": "exit", "job": "bowling", "stdout_sha256": "9b699ed4b1f06e37b34743d95a7e99025c8cdab86bd30d5fce81c008638ab276"}
+{"event": "passed", "job": "bowling", "scope": "rules only"}

@@ -1,5 +1,7 @@
 # VM skill inventory and Codex discovery
 
+[Restricted host guide](../docs/limited-hosts.md) · [Native capability inventory](../.agents/skills/native-capability-map/SKILL.md) · [Evaluation suite](../evals/frontier/README.md)
+
 Verified on 2026-12-18 with Codex CLI 0.172.0-alpha.2. In an isolated writable Codex home using a checkout whose 12 skill files hash-matched [AgentTools main](https://github.com/MarketingPip/AgentTools/commit/ea908ff648c47e7e7a14d22dd92853c0075eb220), native app-server `skills/list` returned all 12 project skills enabled (scope `repo`) and six system skills enabled, with zero skill errors. Discovery did not invoke a model or install any global packages.
 
 | What | Status on the inspected VM |

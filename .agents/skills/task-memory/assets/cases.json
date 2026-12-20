@@ -1,0 +1,27 @@
+{
+  "facts": {
+    "pdf": "A4 brief export needs ReportLab and PyMuPDF.",
+    "browser": "Browser WebGL acceptance needs a rendered bowling lane.",
+    "research": "Compare proposal bylines before crediting joint authorship.",
+    "score": "Bowling rules include mirrored aims and unique pin IDs.",
+    "video": "Combine narration with video and check audio timestamps.",
+    "review": "Check browser acceptance and review video output before release.",
+    "chart": "Chart CPI values as signed changes with stable row IDs.",
+    "pr": "Review changes and check release before merging.",
+    "design": "Review brief for layout and export slides.",
+    "repair": "Check output and review changes before release."
+  },
+  "cases": [
+    ["writing", "Which packages do I need for A4 brief export?", "pdf"],
+    ["qa", "How do I check browser acceptance for WebGL?", "browser"],
+    ["research", "Which proposal bylines show authorship?", "research"],
+    ["coding", "How do I check bowling pin IDs?", "score"],
+    ["media", "Check video output for audio timestamps", "video"],
+    ["data", "How should I review CPI changes before release?", "chart"],
+    ["coding", "Review changes before merging", "pr"],
+    ["design", "Check brief layout before export", "design"],
+    ["media", "Review video output before release", "review"],
+    ["qa", "Check output and review changes before release", "repair"],
+    ["writing", "What libraries make printable documents?", "pdf"]
+  ]
+}

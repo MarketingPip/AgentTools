@@ -1,5 +1,7 @@
 # AgentTools evaluation log
 
+[Restricted host guide](../docs/limited-hosts.md) · [Native capability inventory](../.agents/skills/native-capability-map/SKILL.md) · [Evaluation suite](../evals/frontier/README.md)
+
 [Worked tasks](../examples/operator.md) · [Agent and swarm prompts](../prompts/agent-patterns.md) · [Paired evaluations](../evals/operator/README.md)
 
 ## What was checked

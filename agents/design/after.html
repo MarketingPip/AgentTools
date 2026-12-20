@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'">
+<title>Check your email address | Reading room</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; color: #162b36; background: #f5f3ee; font: 1rem/1.55 system-ui, sans-serif }
+main { max-width: 32rem; margin: 8vh auto; padding: 1.5rem; overflow-wrap: anywhere }
+h1 { font: bold 2rem/1.15 Georgia, serif; margin: 1rem 0 }
+header { color: #075745; font-weight: bold; border-bottom: 2px solid; padding-bottom: .65rem }
+label { display: block; font-weight: bold; margin: 1.5rem 0 .35rem }
+input, button { font: inherit; min-height: 3rem; padding: .65rem .85rem; border-radius: .35rem }
+input { display: block; width: 100%; background: white; border: 2px solid #52636c; color: inherit }
+input[aria-invalid=true] { border-color: #972c18 }
+#problem { color: #972c18; margin: .5rem 0 1rem }
+button { border: 0; background: #075745; color: white; font-weight: bold; cursor: pointer }
+:focus-visible { outline: 3px solid #1f54bd; outline-offset: 4px }
+</style>
+<main>
+  <header>Reading room</header>
+  <h1>Check your email address</h1>
+  <p>Wednesday 7 April · Desk 6</p>
+  <p>Your selection is still here. No booking was made.</p>
+  <form novalidate>
+    <label for="address">Email address (required)</label>
+    <input id="address" type="email" autocomplete="email" required value="sam.example.org"
+           aria-invalid="true" aria-describedby="problem">
+    <p id="problem">Include an @ sign, as in sam@example.org.</p>
+    <button type="submit">Check email address</button>
+    <p role="status"></p>
+  </form>
+  <small>Practice form. Nothing is sent or reserved.</small>
+</main>
+<script>
+const field = document.querySelector('input');
+const error = document.querySelector('#problem');
+const statusLine = document.querySelector('[role=status]');
+function resetFeedback() {
+  field.removeAttribute('aria-invalid');
+  field.removeAttribute('aria-describedby');
+  error.textContent = '';
+  statusLine.textContent = '';
+}
+field.addEventListener('input', resetFeedback);
+document.querySelector('form').addEventListener('submit', event => {
+  event.preventDefault();
+  resetFeedback();
+  if (!field.validity.valid) {
+    field.setAttribute('aria-invalid', 'true');
+    field.setAttribute('aria-describedby', 'problem');
+    error.textContent = field.validity.valueMissing ? 'Enter your email address.' :
+      'Enter an email address such as sam@example.org.';
+    field.focus();
+    statusLine.textContent = 'Please correct the email address.';
+    return;
+  }
+  statusLine.textContent = 'The format looks right. No booking was made.';
+});
+</script>
+</html>

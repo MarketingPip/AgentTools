@@ -1,0 +1,25 @@
+{
+  "before": {
+    "selection": true,
+    "input_preserved": true,
+    "visible_label": false,
+    "required": false,
+    "email_semantics": false,
+    "linked_fix": false,
+    "action": false,
+    "status": false,
+    "scope": false
+  },
+  "after": {
+    "selection": true,
+    "input_preserved": true,
+    "visible_label": true,
+    "required": true,
+    "email_semantics": true,
+    "linked_fix": true,
+    "action": true,
+    "status": true,
+    "scope": true
+  },
+  "mutations_detected": 9
+}

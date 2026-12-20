@@ -1,0 +1,4 @@
+{"event":"selected","skill":"bounded-reviewer","reason":"Test a reviewer against a known incorrect sum before relying on it."}
+{"event":"request","transport":"in-memory","url":"http://127.0.0.1:11434/api/chat","method":"POST","model":"qwen2.5:0.5b","job":"sum-bad"}
+{"event":"graded","job":"sum-bad","sum":42,"verdict":"fail","review":{"sum":41,"verdict":"pass"},"reviewerCorrect":false}
+{"event":"stop","reason":"One job consumed. Retain oracle verdict."}
