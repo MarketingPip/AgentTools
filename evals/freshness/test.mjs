@@ -55,3 +55,26 @@ test('modern example resolves locally and legacy stays separate',()=>{
   assert.doesNotMatch(modern,/src="three.min.js"/);
   assert.match(modern,/import\('three'\)/);
 });
+
+import {compare} from './paired.mjs';
+test('score the observed release separately from functionality',()=>{
+  const data = JSON.parse(read('observations.json'));
+  for (const row of data.runs)
+    assert.equal(row.target,score(read(row.artifact))?'pass':'fail');
+  const result=compare(data);
+  assert.equal(result.target.guidedWins,1);
+  assert.equal(result.functional.bothPass,1);
+  assert.equal(result.both.guidedWins,1);
+});
+
+test('non-code trial retains blocked, reversed and incomplete outcomes',()=>{
+  const data = {cohort:'bulletin',tasks:['venue'],runs:[
+    {task:'venue',arm:'plain',target:'pass',functional:'pass',artifact:'original.pdf'},
+    {task:'venue',arm:'guided',target:'fail',functional:'blocked',artifact:'print-failure.txt'}
+  ]};
+  assert.equal(compare(data).target.plainWins,1);
+  assert.equal(compare(data).both.blockedPairs,1);
+  assert.throws(()=>compare({...data,runs:[data.runs[0]]}),/two runs/);
+  assert.throws(()=>compare({...data,runs:[data.runs[0],data.runs[0]]}),/duplicate/);
+  assert.throws(()=>compare({...data,tasks:['different']}),/undeclared/);
+});

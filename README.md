@@ -6,6 +6,7 @@ Give an agent a task, the [operator prompt](RUN-ANY-TASK.md) and the tools it ca
 | I want to… | Try this |
 | --- | --- |
 | Run a builder, design review or swarm | [Agent lab and 33 archive packages](agents/README.md) · [Memory and workers](docs/memory-and-workers.md) |
+| Check a changing API before building | [Paired agent experiment and research](evals/freshness/README.md) · [Three.js bowling](examples/bowling/README.md) |
 | Work with a disconnected VM and a host fetch tool | [Transfer a verified input](docs/limited-hosts.md) |
 | Bring skills to a smaller runner | [Eleven-package offline ZIP](examples/outputs/operator-kit.zip) and [native capability map](.agents/skills/native-capability-map/SKILL.md) |
 | Check why a decision changed | [Fifteen evidence reviews](.agents/skills/evidence-review/assets/cases.md) |
