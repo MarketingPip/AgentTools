@@ -1,6 +1,6 @@
 # Agent-discoverable skills
 
-Open this repository in Codex and invoke a focused skill by name (for example, `$still-to-animation`). For other Agent Skills-compatible runners, use their normal discovery mechanism, or copy one complete folder into the project's skill location instead of copying only SKILL.md. The older [catalog](../skills/README.md) is reference material; the skills below are project-discoverable.
+Open this repository in Codex and invoke a focused skill by name (for example, `$still-to-animation`). This is the canonical package index. Other agents can use their supported discovery mechanism or read the package directly from a full checkout. Check the [packaging contract](../docs/skill-packaging.md) before copying folders out. The older [catalog](../skills/README.md) is reference material, not an installation source.
 
 | Skill | Job |
 | --- | --- |

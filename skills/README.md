@@ -1,6 +1,6 @@
-# Skill catalog
+# Reference guides
 
-Open the linked SKILL.md when the trigger matches. Do not load every skill for every task.
+These are legacy reference guides, not installable packages. Their paths remain stable for existing links. Use the [canonical package index](../.agents/README.md) and [packaging contract](../docs/skill-packaging.md) for discovery and installation.
 
 | Skill | When to use | Proof |
 | --- | --- | --- |
