@@ -25,4 +25,6 @@ Give any agent the [copy-ready task prompt](RUN-ANY-TASK.md), even offline. Use 
 | Browser-WASM and hardware QA options | [Unkernel evaluation](docs/research/unkernel.md) |
 | Project-specific reusable work | [Project index](docs/project-index.md) |
 
+Host migration: [native capability adapters](docs/host-skill-adapters.md), `python3 scripts/inventory-capabilities.py --json`, and `python3 scripts/audit-agent-skills.py`.
+
 Keep credentials, private runtime instructions, raw customer material, and vendor images out of Git.
