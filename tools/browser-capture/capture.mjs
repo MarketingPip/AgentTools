@@ -33,12 +33,12 @@ for(const key of ['target','evidenceRegion','expectedText']){
  assert.ok(typeof config.click[key]==='string'&&config.click[key].trim(),`click.${key} is required`);
 }
 const {chromium}=require('playwright');
-await mkdir(output,{recursive:true});
 for(const n of names){try{await access(resolve(output,n));throw Error('refusing to overwrite '+n)}catch(e){if(e.code!=='ENOENT')throw e}}
 const localUrl=pathToFileURL(fixture).href;
 const requests=[], pageErrors=[];
 const b=await chromium.launch({headless:true});
 try {
+ await mkdir(output,{recursive:true});
  const context=await b.newContext({offline:true,viewport:config.viewport,recordVideo:{dir:output,size:config.viewport}});
  const page=await context.newPage();const video=page.video();
  page.on('pageerror',e=>pageErrors.push(e.message));
