@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - '.github/workflows/verify-browser-capture.yml'
+      - 'examples/bowling/**'
+      - 'evals/freshness/**'
       - 'agents/build/**'
       - 'agents/design/**'
       - 'tools/browser-capture/**'
@@ -30,6 +32,11 @@ jobs:
         run: |
           python3 -I -S agents/build/replay.py "$RUNNER_TEMP/build-browser-proof"
           node agents/design/browser.mjs
+      - name: Render both trial arms and exercise Three.js bowling
+        run: |
+          npm ci --prefix examples/bowling --ignore-scripts --no-audit --no-fund
+          npm install --prefix "$RUNNER_TEMP/plain" --ignore-scripts --no-audit --no-fund --no-save three@0.170.0
+          node evals/freshness/browser.mjs "$RUNNER_TEMP/plain"
       - name: Install media validation tools
         run: |
           if ! command -v ffmpeg || ! command -v ffprobe; then

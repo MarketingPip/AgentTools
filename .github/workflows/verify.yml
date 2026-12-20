@@ -41,6 +41,8 @@ jobs:
           fi
       - run: python3 -B .agents/skills/document-export/scripts/test_export.py
       - run: node examples/bowling/test.mjs
+      - run: node evals/freshness/check.mjs
+      - run: node --test evals/freshness/test.mjs
       - run: python3 -B .agents/skills/dossier-video/scripts/test_render.py
       - run: |
           python3 scripts/pack-offline.py "$RUNNER_TEMP/offline.zip" web-table-chart document-export table-to-office dossier-video
