@@ -26,3 +26,7 @@ Snapshot: 2026-12-18. This is the cross-project index, not a replacement for eac
 [Verified consolidated editor release](https://github.com/MarketingPip/ot-world-studio/pull/9) is on main; intermediate PRs #1–#8 are closed. [Current editor review and proof](https://github.com/MarketingPip/ot-world-studio/blob/aade758a342c19bede45fb94b22ca4e87940ac3a/docs/visual/README.md).
 
 Keep installed third-party packages, project skills, host-provided capabilities and private runtime files separate. If a VM-scoped installation can no longer be located, record its pinned origin and status rather than reporting it as still installed or copying private host state.
+
+## Portable workflow handoff · PR 6
+
+AgentTools operator delivered five additional project packages and [worked tasks](../examples/operator.md). Python 3.12 and Node 24 ran the repository checks, the chart, PDF, video, spreadsheet, slide and game logic fixtures. The [paired trial](../evals/operator/README.md) tied on routes and math. No local model inference ran here. A stub verified the paired request harness. The expanded ZIP replayed the offline graph and a one-byte payload limit rejected packaging. The Three.js scene ran with simulated input. Follow the [browser checklist](../examples/bowling/README.md) for WebGL, inspect editable charts in Office and review voice pronunciation before publication. Revert the integration commit to restore the prior PR contents.
