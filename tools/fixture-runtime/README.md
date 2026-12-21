@@ -10,3 +10,5 @@ An in-process Node fixture engine for verifying policies before building a large
 - **Scope remains small:** no parser accepting arbitrary user-supplied JS objects at a trust boundary, remote permissions, process isolation, multi-artifact atomicity, durable restart or filesystem locking. Add those as separate verified mechanisms, not implied by the fixture class name.
 
 Run `node --test tools/fixture-runtime/runtime.test.mjs`.
+
+For read-only checks on explicitly typed table snapshots, see the separate [typed relation fixture](../typed-relations/README.md). Relational PASS does not establish task success or grant mutation permission.
