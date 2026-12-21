@@ -21,6 +21,7 @@ jobs:
       - run: python3 -B -m unittest discover -s tests -p 'test_public_chart_oracle.py'
       - run: node --check tools/device-qa-kit/browser/smoke.mjs
       - run: node --test tools/fixture-runtime/runtime.test.mjs
+      - run: python3 -B -m unittest discover -s tools/typed-relations -p 'test_*.py'
       - run: python3 evals/research-dossier/score.py --kit evals/research-dossier/runs/refined1/ledger.json evals/research-dossier/runs/refined2/ledger.json --require-kit-all
       - run: python3 -B -m unittest discover -s evals/health-recall-evidence -p 'test_*.py'
       - run: python3 -B -m unittest discover -s evals/finance-data-evidence -p 'test_*.py'
