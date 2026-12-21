@@ -1,0 +1,807 @@
+[
+  {
+    "repository": "letta-ai/letta",
+    "category": "memory-and-inference",
+    "commit": "8816d3a8516893bfdc0fa14bfb1235226012e295",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "9a23cb4226d462b555ae75052e32370a7d82adee",
+      "url": "https://github.com/letta-ai/letta/blob/8816d3a8516893bfdc0fa14bfb1235226012e295/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "f75c3422907f55d71685ae59afdc28498cde5a40",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/letta-ai/letta/blob/8816d3a8516893bfdc0fa14bfb1235226012e295/LICENSE"
+      }
+    ],
+    "disposition": "superseded",
+    "successor": "letta-ai/letta-code",
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "vllm-project/vllm",
+    "category": "memory-and-inference",
+    "commit": "db427dc2d09f1f655bbf4bd5ef5b84e1c4cdd6d9",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+      "url": "https://github.com/vllm-project/vllm/blob/db427dc2d09f1f655bbf4bd5ef5b84e1c4cdd6d9/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/vllm-project/vllm/blob/db427dc2d09f1f655bbf4bd5ef5b84e1c4cdd6d9/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "janhq/jan",
+    "category": "memory-and-inference",
+    "commit": "49a84bdeaebdfc0f36c00f252eb638f516a48432",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "3df69d83a5c522ac6ff3b3ecedabca8186d12e4a",
+      "url": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d614b967f4b5b3634dee1e659d9d2f076f458ae8",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/janhq/jan/blob/49a84bdeaebdfc0f36c00f252eb638f516a48432/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "open-thoughts/open-thoughts",
+    "category": "memory-and-inference",
+    "commit": "e86cf2dbbe69ae178aec302be33a3454a7183457",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "892d3354be87a33ff5e125d9c4e2a81dc0576933",
+      "url": "https://github.com/open-thoughts/open-thoughts/blob/e86cf2dbbe69ae178aec302be33a3454a7183457/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "f49a4e16e68b128803cc2dcea614603632b04eac",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/open-thoughts/open-thoughts/blob/e86cf2dbbe69ae178aec302be33a3454a7183457/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "mlfoundations/evalchemy",
+    "category": "memory-and-inference",
+    "commit": "70ede69c0f132dfb31877357f5a1043a33abad8a",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "10d3648d0978ac72427d20c43714088f67bbaa6a",
+      "url": "https://github.com/mlfoundations/evalchemy/blob/70ede69c0f132dfb31877357f5a1043a33abad8a/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "PeterGriffinJin/Search-R1",
+    "category": "memory-and-inference",
+    "commit": "598e61bd1d36895726d28a8d06b3a15bed19f5d3",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "86259e3ab90c2a57b459a09584512e62f1189d1a",
+      "url": "https://github.com/PeterGriffinJin/Search-R1/blob/598e61bd1d36895726d28a8d06b3a15bed19f5d3/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/PeterGriffinJin/Search-R1/blob/598e61bd1d36895726d28a8d06b3a15bed19f5d3/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Jiayi-Pan/TinyZero",
+    "category": "memory-and-inference",
+    "commit": "95df88f2dcb05f33bd18da546531b52d0954c18b",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "f7b0b634252a235f4578e74e51ab3045062327a2",
+      "url": "https://github.com/Jiayi-Pan/TinyZero/blob/95df88f2dcb05f33bd18da546531b52d0954c18b/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/Jiayi-Pan/TinyZero/blob/95df88f2dcb05f33bd18da546531b52d0954c18b/LICENSE"
+      }
+    ],
+    "disposition": "superseded",
+    "successor": "verl-project/verl",
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "verl-project/verl",
+    "category": "memory-and-inference",
+    "commit": "35dc805dff9f45cd51901c80f49e8bb8c9b206c5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d43355d88d7b46f48d5eb92fe8c3541fb00c5035",
+      "url": "https://github.com/verl-project/verl/blob/35dc805dff9f45cd51901c80f49e8bb8c9b206c5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/verl-project/verl/blob/35dc805dff9f45cd51901c80f49e8bb8c9b206c5/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "mll-lab-nu/RAGEN",
+    "category": "memory-and-inference",
+    "commit": "9d021fc782a4a9e8e047f13c1cd706b32f16d8f2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "572854c40b260b67572c670071b7166edaaa024c",
+      "url": "https://github.com/mll-lab-nu/RAGEN/blob/9d021fc782a4a9e8e047f13c1cd706b32f16d8f2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "3231ddc3348e3a2f1f158aa3881e727aea9e2c2b",
+        "detected_header": "MIT",
+        "url": "https://github.com/mll-lab-nu/RAGEN/blob/9d021fc782a4a9e8e047f13c1cd706b32f16d8f2/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "deepseek-ai/DeepSeek-R1",
+    "category": "memory-and-inference",
+    "commit": "0cf78561f1d51c84a21b2190626b21116d5c68bb",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "40d1af36fdb96e26129527b0531bb3ac195f6713",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1/blob/0cf78561f1d51c84a21b2190626b21116d5c68bb/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d42fae903e9fa07f3e8edb0db00a8d905ba49560",
+        "detected_header": "MIT",
+        "url": "https://github.com/deepseek-ai/DeepSeek-R1/blob/0cf78561f1d51c84a21b2190626b21116d5c68bb/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "deepseek-ai/3FS",
+    "category": "memory-and-inference",
+    "commit": "1ef19c8e60e3f6f5efdaa95c640c5ca7969bfc03",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ef491918678513a527147f490890b6e2eafa8328",
+      "url": "https://github.com/deepseek-ai/3FS/blob/1ef19c8e60e3f6f5efdaa95c640c5ca7969bfc03/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "2858be9d0d4c32eaef88672753178137be0390f5",
+        "detected_header": "MIT",
+        "url": "https://github.com/deepseek-ai/3FS/blob/1ef19c8e60e3f6f5efdaa95c640c5ca7969bfc03/LICENSE"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "sybil-solutions/local-ai-registry",
+    "category": "memory-and-inference",
+    "commit": "8929452bc03d544a38bf30f749d88c64bdf803c1",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d7de17c928d4a2f6c9b4c101a5467bb7db348e7e",
+      "url": "https://github.com/sybil-solutions/local-ai-registry/blob/8929452bc03d544a38bf30f749d88c64bdf803c1/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "2ddb47631dd807e1b197750163cd1396a962bb66",
+        "detected_header": "MIT",
+        "url": "https://github.com/sybil-solutions/local-ai-registry/blob/8929452bc03d544a38bf30f749d88c64bdf803c1/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "skills-device-qa.md"
+    ]
+  },
+  {
+    "repository": "mudler/LocalAI",
+    "category": "memory-and-inference",
+    "commit": "bcbcfa388097325f4c133792c8c4b04a0997fc83",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "40f8bfb6ed8f7ba047c97959237e81c8a22664eb",
+      "url": "https://github.com/mudler/LocalAI/blob/bcbcfa388097325f4c133792c8c4b04a0997fc83/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "65ebf26018f7d8eefefe1741b81009daed03ff93",
+        "detected_header": "MIT",
+        "url": "https://github.com/mudler/LocalAI/blob/bcbcfa388097325f4c133792c8c4b04a0997fc83/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "hindsightai/hindsight",
+    "category": "memory-and-inference",
+    "commit": "8fab6bae82c5f10056434c5b014df2dbd7fc7b5c",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "698e2be0065d012e8d69d788cbdb439fafd2fc77",
+      "url": "https://github.com/hindsightai/hindsight/blob/8fab6bae82c5f10056434c5b014df2dbd7fc7b5c/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "8dce7b4d4c2632990bdf8b4101694ea19ba6ad46",
+        "detected_header": "MIT",
+        "url": "https://github.com/hindsightai/hindsight/blob/8fab6bae82c5f10056434c5b014df2dbd7fc7b5c/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "mem0ai/mem0",
+    "category": "memory-and-inference",
+    "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "0c6e369ccf9c2175a91b8d0f142f0e5dd3112cb2",
+      "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d20d5102c3cf97ecbee54afd65893de4a11d26fe",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "run-llama/llama_index",
+    "category": "memory-and-inference",
+    "commit": "7735c135639c38700e7382420c993ac47a341cd2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "572527a8f5293bcf001366da01e51549280ff2e0",
+      "url": "https://github.com/run-llama/llama_index/blob/7735c135639c38700e7382420c993ac47a341cd2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "e6074042d0391061b7d7d45d21e6693ae108daec",
+        "detected_header": "MIT",
+        "url": "https://github.com/run-llama/llama_index/blob/7735c135639c38700e7382420c993ac47a341cd2/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "VectifyAI/PageIndex",
+    "category": "memory-and-inference",
+    "commit": "75804be856f44098d955f677d2b6ac83e8a5a4dd",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "a00e53c0a37b461d20ad8469d596067223c86bdc",
+      "url": "https://github.com/VectifyAI/PageIndex/blob/75804be856f44098d955f677d2b6ac83e8a5a4dd/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "c9081e44901e1584a323377a072f29efb997d718",
+        "detected_header": "MIT",
+        "url": "https://github.com/VectifyAI/PageIndex/blob/75804be856f44098d955f677d2b6ac83e8a5a4dd/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "mindsdb/mindshub",
+    "category": "memory-and-inference",
+    "commit": "3f7d3c690295c52b64f512333c59465d20bce0b9",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "956f6c92b21a6510dab2084b2bd0677c78849f5c",
+      "url": "https://github.com/mindsdb/mindshub/blob/3f7d3c690295c52b64f512333c59465d20bce0b9/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "3f97e1976677f98dac7d26234f2b3b5350362daa",
+        "detected_header": "MIT",
+        "url": "https://github.com/mindsdb/mindshub/blob/3f7d3c690295c52b64f512333c59465d20bce0b9/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "getzep/graphiti",
+    "category": "memory-and-inference",
+    "commit": "4c32cfe993c1d9ef8f07ffa283b00cb65cec7985",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ca6a1753367aba2386d585155c69781c0af1a5cf",
+      "url": "https://github.com/getzep/graphiti/blob/4c32cfe993c1d9ef8f07ffa283b00cb65cec7985/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "5feb0d9d299a1107adfa8331306b13cc0eff2d78",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/getzep/graphiti/blob/4c32cfe993c1d9ef8f07ffa283b00cb65cec7985/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "chroma-core/chroma",
+    "category": "memory-and-inference",
+    "commit": "de23e66316caa9edbc571427c9d9e617a8abf458",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "305e502cb004ab943add38050c272debfaf5e1bb",
+      "url": "https://github.com/chroma-core/chroma/blob/de23e66316caa9edbc571427c9d9e617a8abf458/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/chroma-core/chroma/blob/de23e66316caa9edbc571427c9d9e617a8abf458/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "cheaper-inference/OmniRoute",
+    "category": "memory-and-inference",
+    "commit": "3718984a0833988a53aa9b8e629c36569e3edc5b",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "3d4df66b8a0007b1632331e19de543146db9b97c",
+      "url": "https://github.com/cheaper-inference/OmniRoute/blob/3718984a0833988a53aa9b8e629c36569e3edc5b/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "34931721bc4518c195d98e18d67efd4843e489f3",
+        "detected_header": "MIT",
+        "url": "https://github.com/cheaper-inference/OmniRoute/blob/3718984a0833988a53aa9b8e629c36569e3edc5b/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "runtimes.md"
+    ]
+  },
+  {
+    "repository": "unslothai/unsloth",
+    "category": "memory-and-inference",
+    "commit": "a7faac2628eec139f9b3a403342ed7a758c95679",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "bdbd4fa6953d6eb51236b73526599ca54287dd49",
+      "url": "https://github.com/unslothai/unsloth/blob/a7faac2628eec139f9b3a403342ed7a758c95679/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "e1600b0c03fcac2af12eff408fc5436d8d1b8c30",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/unslothai/unsloth/blob/a7faac2628eec139f9b3a403342ed7a758c95679/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "headroomlabs-ai/headroom",
+    "category": "memory-and-inference",
+    "commit": "33b1fbfd908631b030f1267ac5aa5b04977f6bd5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7cba3333642d442b8119e30aa0b5f793d901aa17",
+      "url": "https://github.com/headroomlabs-ai/headroom/blob/33b1fbfd908631b030f1267ac5aa5b04977f6bd5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "6ee2620b190c4340d3f18e4ccc5ee111847b1ee3",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/headroomlabs-ai/headroom/blob/33b1fbfd908631b030f1267ac5aa5b04977f6bd5/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "hiyouga/LlamaFactory",
+    "category": "memory-and-inference",
+    "commit": "6f0ec85c4aca070985c00aaf9f4984f6d84bc759",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "832417d2e8926938120f34d0871ce69ea1ab154e",
+      "url": "https://github.com/hiyouga/LlamaFactory/blob/6f0ec85c4aca070985c00aaf9f4984f6d84bc759/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "b09cd7856d58590578ee1a4f3ad45d1310a97f87",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/hiyouga/LlamaFactory/blob/6f0ec85c4aca070985c00aaf9f4984f6d84bc759/LICENSE"
+      }
+    ],
+    "disposition": "research",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "meilisearch/meilisearch",
+    "category": "memory-and-inference",
+    "commit": "39c216961cd83b8f4e29272c3a4455d6db32ae7f",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "79acbdb77f559fe965c8f0e41b5e9a334ddb63bc",
+      "url": "https://github.com/meilisearch/meilisearch/blob/39c216961cd83b8f4e29272c3a4455d6db32ae7f/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "06d110ec02ada74d91c037ee58328657b022c4db",
+        "detected_header": "BSL",
+        "url": "https://github.com/meilisearch/meilisearch/blob/39c216961cd83b8f4e29272c3a4455d6db32ae7f/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "zylon-ai/private-gpt",
+    "category": "memory-and-inference",
+    "commit": "a140cf5cc7f1dd70fcf3378c9033d00d2e2205e5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "df6082fb081ce0a160a677014994093c991eadb7",
+      "url": "https://github.com/zylon-ai/private-gpt/blob/a140cf5cc7f1dd70fcf3378c9033d00d2e2205e5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/zylon-ai/private-gpt/blob/a140cf5cc7f1dd70fcf3378c9033d00d2e2205e5/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "jacksonkasi1/open-search",
+    "category": "memory-and-inference",
+    "commit": "ee4b3b81f308fc4fcc5569cedaada277155f6d94",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "33bf7091b2cb169c2c0316aae69b68d9827871c7",
+      "url": "https://github.com/jacksonkasi1/open-search/blob/ee4b3b81f308fc4fcc5569cedaada277155f6d94/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "07ae861b878db2b64a41cc21ff85e51d22c0140a",
+        "detected_header": "MIT",
+        "url": "https://github.com/jacksonkasi1/open-search/blob/ee4b3b81f308fc4fcc5569cedaada277155f6d94/LICENSE"
+      }
+    ],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "openlit/openlit",
+    "category": "memory-and-inference",
+    "commit": "c5e46fec20e33741b143ff0399962fb752729bc2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7d58a4034da268c129aae06d9ff0479085243025",
+      "url": "https://github.com/openlit/openlit/blob/c5e46fec20e33741b143ff0399962fb752729bc2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "1364de8f961c70bc8eb4f6dae45d89a6639d9c4d",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/openlit/openlit/blob/c5e46fec20e33741b143ff0399962fb752729bc2/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "vespa-engine/vespa",
+    "category": "memory-and-inference",
+    "commit": "5d531341863817be66ce59756270ca40b2de8cc2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "8e329bab5a87ea4260448a2d01eaa9299671d78e",
+      "url": "https://github.com/vespa-engine/vespa/blob/5d531341863817be66ce59756270ca40b2de8cc2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "df0bb94aeb6578299d1995c791da29f8f00f0cbc",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/vespa-engine/vespa/blob/5d531341863817be66ce59756270ca40b2de8cc2/LICENSE"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Lightning-AI/lit-llama",
+    "category": "memory-and-inference",
+    "commit": "2a464de2a1d2f266614d15091d3d7f30330c3ede",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "3dc022eb6dce54a8f03a72bb71bf7441a95c16b0",
+      "url": "https://github.com/Lightning-AI/lit-llama/blob/2a464de2a1d2f266614d15091d3d7f30330c3ede/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "fe60df99e7ff3db486c7722fe98e7739614e7a0f",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/Lightning-AI/lit-llama/blob/2a464de2a1d2f266614d15091d3d7f30330c3ede/LICENSE"
+      }
+    ],
+    "disposition": "superseded",
+    "successor": "Lightning-AI/litgpt",
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "sybil-solutions/inference-optimisation-skill",
+    "category": "memory-and-inference",
+    "commit": "fda968e7fc1996aa23c67139c755fe541c9d4be0",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "6bee1ade28f1cecb98458019fb4c8b790938d77b",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill/blob/fda968e7fc1996aa23c67139c755fe541c9d4be0/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "31ff0364220103707eb8e74d1d04fa8f3d8d83ed",
+        "detected_header": "MIT",
+        "url": "https://github.com/sybil-solutions/inference-optimisation-skill/blob/fda968e7fc1996aa23c67139c755fe541c9d4be0/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "memory-inference.md",
+    "acceptance_gate": "Compare against existing local route/SQLite; test correctness, stale state, resource and privacy controls.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "skills-device-qa.md"
+    ]
+  }
+]
