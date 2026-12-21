@@ -1,0 +1,4 @@
+Base AgentTools main 486c86c6c576b9ece4fbe80907f47c0914854d3b; candidate only, not merged.
+Pinned catalog 1dd424d66cb6e52defe51ad000e5717389ca0492; actual JSONL digest verified by script.
+Census deterministic rerun byte-equal; five positive/negative unit tests pass. New documentation links exist in staged candidate. No model or upstream artifact execution; no benchmark score.
+Public OpenAI inventory three API pages, 283 unique IDs, 138 archived, 33 forks. README/source pins in registry. No raw media, post text, source code, private prompts, or API keys included.
