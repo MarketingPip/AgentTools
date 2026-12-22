@@ -1,0 +1,808 @@
+[
+  {
+    "repository": "experientiallabs/experiential",
+    "category": "runtime",
+    "commit": "8f61f9d58f15182bbc3da4c84fc296ff937eaba8",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "9a4b7cdce86f17ec9c1121930ae96b5206ecfeed",
+      "url": "https://github.com/experientiallabs/experiential/blob/8f61f9d58f15182bbc3da4c84fc296ff937eaba8/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "9809be75c554a4741c4cf70424c82ff5edce3d42",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/experientiallabs/experiential/blob/8f61f9d58f15182bbc3da4c84fc296ff937eaba8/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "ultraworkers/claw-code",
+    "category": "runtime",
+    "commit": "7df0e10de7b20da681cbb35168be4dc9079ccb69",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "59393fe999cd3bc5d5abdc3ac2414c12c4dc3d3d",
+      "url": "https://github.com/ultraworkers/claw-code/blob/7df0e10de7b20da681cbb35168be4dc9079ccb69/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "28e6960dd9a2be209c308b49bc9a8973dbf4d60d",
+        "detected_header": "MIT",
+        "url": "https://github.com/ultraworkers/claw-code/blob/7df0e10de7b20da681cbb35168be4dc9079ccb69/LICENSE"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Th0rgal/open-ralph-wiggum",
+    "category": "runtime",
+    "commit": "23907795abd44be9cbcf264966bc435b92ab8fe4",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d85fe5c5d7dff4ca74e39f18ca323b9b48b7e672",
+      "url": "https://github.com/Th0rgal/open-ralph-wiggum/blob/23907795abd44be9cbcf264966bc435b92ab8fe4/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "8567454fe5fb10bb71045306aa524d53ce043a7d",
+        "detected_header": "MIT",
+        "url": "https://github.com/Th0rgal/open-ralph-wiggum/blob/23907795abd44be9cbcf264966bc435b92ab8fe4/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "croffasia/itsaplan",
+    "category": "runtime",
+    "commit": "1e601c04ec63cc02be76569ae63f3b4b892ee996",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "21a1017d8e4ee9ec33dddd6b1e0a8db51c690bf2",
+      "url": "https://github.com/croffasia/itsaplan/blob/1e601c04ec63cc02be76569ae63f3b4b892ee996/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+        "detected_header": "AGPL (version check)",
+        "url": "https://github.com/croffasia/itsaplan/blob/1e601c04ec63cc02be76569ae63f3b4b892ee996/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "seeARMS/keystone",
+    "category": "runtime",
+    "commit": "eda5569a828115ea1c5b0db85c9506f03ff38cbf",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "369b3a8fceec67ea0ff0dc297814c723b9c688cc",
+      "url": "https://github.com/seeARMS/keystone/blob/eda5569a828115ea1c5b0db85c9506f03ff38cbf/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/seeARMS/keystone/blob/eda5569a828115ea1c5b0db85c9506f03ff38cbf/LICENSE"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "remorses/stone-lang",
+    "category": "runtime",
+    "commit": "b938bce9c6c16d6610808cbad675bd67a4a04ec5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "8212e8b65b0188bca4bd9b36f5a8174effae254a",
+      "url": "https://github.com/remorses/stone-lang/blob/b938bce9c6c16d6610808cbad675bd67a4a04ec5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "def66ca19e949d2c2e75ee86761c0c067533395c",
+        "detected_header": "MIT",
+        "url": "https://github.com/remorses/stone-lang/blob/b938bce9c6c16d6610808cbad675bd67a4a04ec5/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "itsthecsguy/ratchet",
+    "category": "runtime",
+    "commit": "f05b5aa5669fb201fc725a502047415db9c5aec2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "fe703feafd49f9d5b1302ab075f92ab1caef73a7",
+      "url": "https://github.com/itsthecsguy/ratchet/blob/f05b5aa5669fb201fc725a502047415db9c5aec2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "e033e26656751db1d7eb27bd85a3aadedf510730",
+        "detected_header": "MIT",
+        "url": "https://github.com/itsthecsguy/ratchet/blob/f05b5aa5669fb201fc725a502047415db9c5aec2/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "tt-a1i/archify",
+    "category": "runtime",
+    "commit": "fdca69ddb12499a0f1c9264f1857a8410bf3df49",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "21b58de0c344598a8c4ea3ed3b9ae37f64d0d860",
+      "url": "https://github.com/tt-a1i/archify/blob/fdca69ddb12499a0f1c9264f1857a8410bf3df49/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/tt-a1i/archify/blob/fdca69ddb12499a0f1c9264f1857a8410bf3df49/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "ImLunaHey/project-standards",
+    "category": "runtime",
+    "commit": "6f9428f67c62a76548507391ab16c86bfe6c97f2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "b6be38dd98ab24c9f273a26a056656d2aef61f7c",
+      "url": "https://github.com/ImLunaHey/project-standards/blob/6f9428f67c62a76548507391ab16c86bfe6c97f2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "17feebb3af8b749dd6d67a010cd1a68593d44057",
+        "detected_header": "MIT",
+        "url": "https://github.com/ImLunaHey/project-standards/blob/6f9428f67c62a76548507391ab16c86bfe6c97f2/LICENSE"
+      }
+    ],
+    "disposition": "extract",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "interfere-inc/landmines",
+    "category": "runtime",
+    "commit": "abe23a5898f9823eebf57d63a323a5af8883e69b",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "a8f07438855c517ae5490b6a50ad0aa9a1b14f3a",
+      "url": "https://github.com/interfere-inc/landmines/blob/abe23a5898f9823eebf57d63a323a5af8883e69b/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "370e8815cea01fe5cc6d28d7799fa82f4fa25d1e",
+        "detected_header": "MIT",
+        "url": "https://github.com/interfere-inc/landmines/blob/abe23a5898f9823eebf57d63a323a5af8883e69b/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "openclaw/openclaw",
+    "category": "runtime",
+    "commit": "4facce3ad9be3b9d8016a9ddc647b51c3cfc90be",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "57d8e499baac401e73436b78905210bb743dcbf2",
+      "url": "https://github.com/openclaw/openclaw/blob/4facce3ad9be3b9d8016a9ddc647b51c3cfc90be/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "ed064819ab537575d0cad902f7e5af4a3488b1d0",
+        "detected_header": "MIT",
+        "url": "https://github.com/openclaw/openclaw/blob/4facce3ad9be3b9d8016a9ddc647b51c3cfc90be/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "axiomhq/gilfoyle",
+    "category": "runtime",
+    "commit": "dff5f3200087d52e683e8d72ff0c6da549497bb9",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "c62e8c936be17371982e3660519a72e20d6be71f",
+      "url": "https://github.com/axiomhq/gilfoyle/blob/dff5f3200087d52e683e8d72ff0c6da549497bb9/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/axiomhq/gilfoyle/blob/dff5f3200087d52e683e8d72ff0c6da549497bb9/LICENSE"
+      }
+    ],
+    "disposition": "superseded",
+    "successor": "axiomhq/skills",
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "code-yeongyu/oh-my-openagent",
+    "category": "runtime",
+    "commit": "712c53d40750979da3196d035bdfe1333ee2d3a7",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "a31a56fff53af368cbaf3190d94bf1a4436fc494",
+      "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/712c53d40750979da3196d035bdfe1333ee2d3a7/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "5982a8720a1cb87c26a36bb31d5019f119841769",
+        "detected_header": "Sustainable Use License",
+        "url": "https://github.com/code-yeongyu/oh-my-openagent/blob/712c53d40750979da3196d035bdfe1333ee2d3a7/LICENSE.md"
+      }
+    ],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "charmbracelet/crush",
+    "category": "runtime",
+    "commit": "6b6bdf829a8b287ba78b0b4fc7cc80c72f933583",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "eeda1073efb770658839e60e2d6272d6455f2e87",
+      "url": "https://github.com/charmbracelet/crush/blob/6b6bdf829a8b287ba78b0b4fc7cc80c72f933583/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "950d0d85cee17e533b53572b19ba34d689d42680",
+        "detected_header": "Other/custom; review manually",
+        "url": "https://github.com/charmbracelet/crush/blob/6b6bdf829a8b287ba78b0b4fc7cc80c72f933583/LICENSE.md"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "anomalyco/opencode",
+    "category": "runtime",
+    "commit": "c5c5665b3f2934305db71834c1d78933a5518acc",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "0184babab2f1daa14beeb0f15af1ca3c8534933e",
+      "url": "https://github.com/anomalyco/opencode/blob/c5c5665b3f2934305db71834c1d78933a5518acc/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "6439474beed8e0271df9862eff97ffd70ec2464c",
+        "detected_header": "MIT",
+        "url": "https://github.com/anomalyco/opencode/blob/c5c5665b3f2934305db71834c1d78933a5518acc/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "frankbria/ralph-claude-code",
+    "category": "runtime",
+    "commit": "89d7c81c2e316ef3f53edf211f10a0c1db85a141",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "584cb0ad3f3bfb4f1f5030268f4074fed5bc1414",
+      "url": "https://github.com/frankbria/ralph-claude-code/blob/89d7c81c2e316ef3f53edf211f10a0c1db85a141/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "2518fe768ec13d32555093c3916bb00fbdf97e4c",
+        "detected_header": "MIT",
+        "url": "https://github.com/frankbria/ralph-claude-code/blob/89d7c81c2e316ef3f53edf211f10a0c1db85a141/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Significant-Gravitas/AutoGPT",
+    "category": "runtime",
+    "commit": "4fe1e32e4814e7f5f0984c1188d273627c16398c",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "e1d86260740e00c5ef5fac96aa54cf39ddd62ca9",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "b75444a0b0ab429be2e070d104208b507c2294ac",
+        "detected_header": "Other/custom; review manually",
+        "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/4fe1e32e4814e7f5f0984c1188d273627c16398c/LICENSE"
+      }
+    ],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "cline/cline",
+    "category": "runtime",
+    "commit": "9989d14323e87ca176c90916100e9437751b9129",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "1b870599c7e12943b5a71b69c975744d61cbc25a",
+      "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "05ae14a377caf4df24e26edde0c4f7b22ef3ef30",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/cline/cline/blob/9989d14323e87ca176c90916100e9437751b9129/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "huggingface/smolagents",
+    "category": "runtime",
+    "commit": "50b4bec3b1aaf3bb01a2f524ee5a2d98b85e803b",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "1c6efdf89a60b23d8d8b78f2829c5b6f2eb8aa84",
+      "url": "https://github.com/huggingface/smolagents/blob/50b4bec3b1aaf3bb01a2f524ee5a2d98b85e803b/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/huggingface/smolagents/blob/50b4bec3b1aaf3bb01a2f524ee5a2d98b85e803b/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "crewAIInc/crewAI",
+    "category": "runtime",
+    "commit": "2bb1c263cc929d83139bf4935ed4142f838515e2",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7c049f36e74f8af344ff4c06b6450bc10c7934b2",
+      "url": "https://github.com/crewAIInc/crewAI/blob/2bb1c263cc929d83139bf4935ed4142f838515e2/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "a6ee25527ec07201e4373fcbf89f128f304a6f2e",
+        "detected_header": "MIT",
+        "url": "https://github.com/crewAIInc/crewAI/blob/2bb1c263cc929d83139bf4935ed4142f838515e2/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "microsoft/autogen",
+    "category": "runtime",
+    "commit": "8390985108cb1e3881f5f7297765758d8ad2540c",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "042b9df197a220ec7072a116d694cd497ec332ad",
+      "url": "https://github.com/microsoft/autogen/blob/8390985108cb1e3881f5f7297765758d8ad2540c/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "2f244ac814036ecd9ba9f69782e89ce6b1dca9eb",
+        "detected_header": "Other/custom; review manually",
+        "url": "https://github.com/microsoft/autogen/blob/8390985108cb1e3881f5f7297765758d8ad2540c/LICENSE"
+      }
+    ],
+    "disposition": "superseded",
+    "successor": "microsoft/agent-framework",
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "reworkd/AgentGPT",
+    "category": "runtime",
+    "commit": "18b073ab05b2902e1d052c3d2799786d8623b5e5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "48400093927ae0dd68ccb1b28a37baa8c9d7ac66",
+      "url": "https://github.com/reworkd/AgentGPT/blob/18b073ab05b2902e1d052c3d2799786d8623b5e5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "detected_header": "GPL (version check)",
+        "url": "https://github.com/reworkd/AgentGPT/blob/18b073ab05b2902e1d052c3d2799786d8623b5e5/LICENSE"
+      }
+    ],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "mastra-ai/mastra",
+    "category": "runtime",
+    "commit": "cb941f93e3a9a5017c34dc8912253c1c447600cc",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "e57da033f73c60381adefb7feec15dae917b8d22",
+      "url": "https://github.com/mastra-ai/mastra/blob/cb941f93e3a9a5017c34dc8912253c1c447600cc/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "e1b6e4b6455a882dbbf66ee0b13101ec584d5e63",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/mastra-ai/mastra/blob/cb941f93e3a9a5017c34dc8912253c1c447600cc/LICENSE.md"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "paperclipai/paperclip",
+    "category": "runtime",
+    "commit": "df2a224035e9bbfc900c7211747bb050c02fee83",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "c08be4a02ebc46fbd759f2c11d593db3decc24dc",
+      "url": "https://github.com/paperclipai/paperclip/blob/df2a224035e9bbfc900c7211747bb050c02fee83/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "a63594a5150d0ae00c3ddc36b61fa8f708c3ca8c",
+        "detected_header": "MIT",
+        "url": "https://github.com/paperclipai/paperclip/blob/df2a224035e9bbfc900c7211747bb050c02fee83/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "NousResearch/hermes-agent",
+    "category": "runtime",
+    "commit": "5ed9f859d02d6cf711a23576700905dc7d913ae4",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "31c3b57eaa05bc2944e0351dce9326e62451579d",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/5ed9f859d02d6cf711a23576700905dc7d913ae4/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "6dd14de3f2831fa3022aaa0ac8012d103cf18fd4",
+        "detected_header": "MIT",
+        "url": "https://github.com/NousResearch/hermes-agent/blob/5ed9f859d02d6cf711a23576700905dc7d913ae4/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "bytedance/deer-flow",
+    "category": "runtime",
+    "commit": "809b2cb1d219deaa5e65bbc6028aa5bd12c078a8",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d50e7e0fbf52bfd21257540de12c032f49c983b1",
+      "url": "https://github.com/bytedance/deer-flow/blob/809b2cb1d219deaa5e65bbc6028aa5bd12c078a8/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "9dc98a4a6b9b549447a4fc314e4cf50529c184c7",
+        "detected_header": "MIT",
+        "url": "https://github.com/bytedance/deer-flow/blob/809b2cb1d219deaa5e65bbc6028aa5bd12c078a8/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Fission-AI/OpenSpec",
+    "category": "runtime",
+    "commit": "b63cc4fb9a9c57b3685d2189113107eefca8ffcb",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "2b0de6a451eada6930a01a7f2cf63d863e5759db",
+      "url": "https://github.com/Fission-AI/OpenSpec/blob/b63cc4fb9a9c57b3685d2189113107eefca8ffcb/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "e1ae484c4b14624a2f25987236434960fa29feb1",
+        "detected_header": "MIT",
+        "url": "https://github.com/Fission-AI/OpenSpec/blob/b63cc4fb9a9c57b3685d2189113107eefca8ffcb/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "aaif-goose/goose",
+    "category": "runtime",
+    "commit": "d7dcf763dfddd8e2fe123320fcee593c555406e6",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "da9dbe3c1e021abdad0cdec9674e280b2ab851fe",
+      "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "c83043d4494071fbd93ef245a14e573c5a8280c4",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/aaif-goose/goose/blob/d7dcf763dfddd8e2fe123320fcee593c555406e6/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "herdrdev/herdr",
+    "category": "runtime",
+    "commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "55ea278919613ffcd4840c42f343c5fd2ed1aa02",
+      "url": "https://github.com/herdrdev/herdr/blob/fc0f99a5c54e40e60270c4f91c20ebaef03bb924/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/herdrdev/herdr/blob/fc0f99a5c54e40e60270c4f91c20ebaef03bb924/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "AntonOsika/gpt-engineer",
+    "category": "runtime",
+    "commit": "a90fcd543eedcc0ff2c34561bc0785d2ba83c47e",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "172210af7f9b558f627fc5ded267133317879f27",
+      "url": "https://github.com/AntonOsika/gpt-engineer/blob/a90fcd543eedcc0ff2c34561bc0785d2ba83c47e/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "a56867b9bdba937f0a9cb2656cc999d86aab2eaf",
+        "detected_header": "MIT",
+        "url": "https://github.com/AntonOsika/gpt-engineer/blob/a90fcd543eedcc0ff2c34561bc0785d2ba83c47e/LICENSE"
+      }
+    ],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "runtimes.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Tura-AI/tura",
+    "category": "runtime",
+    "commit": "643114da315a1903d8d9838e55929b4f4b38085e",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ee397994ae14841406c97f574b9a7b89ec258208",
+      "url": "https://github.com/Tura-AI/tura/blob/643114da315a1903d8d9838e55929b4f4b38085e/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "04c356645877b40dc23963b2ac7408d96669dc95",
+        "detected_header": "AGPL (version check)",
+        "url": "https://github.com/Tura-AI/tura/blob/643114da315a1903d8d9838e55929b4f4b38085e/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Run same bounded task in isolated workspace; test false completion, permissions and interruption.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  }
+]

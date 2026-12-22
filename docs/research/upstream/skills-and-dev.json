@@ -1,0 +1,1436 @@
+[
+  {
+    "repository": "boristane/agent-skills",
+    "category": "skills-and-dev",
+    "commit": "8aa14dd16a1340a6049e6d7cd58e2ed52333a550",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "85770ee3e21ffea820ef2ee52ed47864e4b4e6d7",
+      "url": "https://github.com/boristane/agent-skills/blob/8aa14dd16a1340a6049e6d7cd58e2ed52333a550/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "extract",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "caldoai/skills",
+    "category": "skills-and-dev",
+    "commit": "d5b68dace378219890d821adb3685538e2c69b04",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "91ab1e707bee65562257a1ab80538180f12a8a0c",
+      "url": "https://github.com/caldoai/skills/blob/d5b68dace378219890d821adb3685538e2c69b04/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "0f255b7e8b17e994384d1b981fc1a2d4a27d7bde",
+        "detected_header": "MIT",
+        "url": "https://github.com/caldoai/skills/blob/d5b68dace378219890d821adb3685538e2c69b04/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "vercel/turborepo",
+    "category": "skills-and-dev",
+    "commit": "13884ffb39702981b569c44873c57dec0fdf863c",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "733040134e3831771c188126e1100915d6bc4705",
+      "url": "https://github.com/vercel/turborepo/blob/13884ffb39702981b569c44873c57dec0fdf863c/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "71b5d4e341ba0b08e7dac6b4a4d1080698628627",
+        "detected_header": "MIT",
+        "url": "https://github.com/vercel/turborepo/blob/13884ffb39702981b569c44873c57dec0fdf863c/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "conorluddy/ios-simulator-skill",
+    "category": "skills-and-dev",
+    "commit": "86fb9ba90a438bd2ee7ab640165bd77da396d941",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "f9dff86bbee40c0a263c17d34dc795e5bf4dfd18",
+      "url": "https://github.com/conorluddy/ios-simulator-skill/blob/86fb9ba90a438bd2ee7ab640165bd77da396d941/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "33b83a8c796dcae2c62fdb5438cfee262cb518be",
+        "detected_header": "MIT",
+        "url": "https://github.com/conorluddy/ios-simulator-skill/blob/86fb9ba90a438bd2ee7ab640165bd77da396d941/LICENSE.md"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "rorkai/App-Store-Connect-CLI",
+    "category": "skills-and-dev",
+    "commit": "401f69e4ea92b0ebe953983303006754328c7846",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ff553285caa0d6367b5a4fdbb2d3c0225768cadb",
+      "url": "https://github.com/rorkai/App-Store-Connect-CLI/blob/401f69e4ea92b0ebe953983303006754328c7846/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "92da202cf880b3c2c90ae7e5518b3e864f88fe0a",
+        "detected_header": "MIT",
+        "url": "https://github.com/rorkai/App-Store-Connect-CLI/blob/401f69e4ea92b0ebe953983303006754328c7846/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "KeygraphHQ/shannon",
+    "category": "skills-and-dev",
+    "commit": "fe05615c7aff35bc208d776f2290fe5c92eba204",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "b3a5d0032c00f885560194bc687b64ab0f247908",
+      "url": "https://github.com/KeygraphHQ/shannon/blob/fe05615c7aff35bc208d776f2290fe5c92eba204/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+        "detected_header": "AGPL (version check)",
+        "url": "https://github.com/KeygraphHQ/shannon/blob/fe05615c7aff35bc208d776f2290fe5c92eba204/LICENSE"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "vercel-labs/portless",
+    "category": "skills-and-dev",
+    "commit": "419d7bceaf77f11766849f130387e57a0919ff8a",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "fa297e932954b3edee7d4cb78604cfc01d84e8cc",
+      "url": "https://github.com/vercel-labs/portless/blob/419d7bceaf77f11766849f130387e57a0919ff8a/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "8226d363f88a734e52cc79ead7a5588cc55e76f7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/vercel-labs/portless/blob/419d7bceaf77f11766849f130387e57a0919ff8a/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "jarrodwatts/claude-hud",
+    "category": "skills-and-dev",
+    "commit": "34bd955b6d42937ab6f34e3bee7c6b3deeade1a7",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7d9be6465f9541ce4c827cb0784a7784a863fd5c",
+      "url": "https://github.com/jarrodwatts/claude-hud/blob/34bd955b6d42937ab6f34e3bee7c6b3deeade1a7/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "7a0b1b9776599ace74a2a8bb6edab488ee660c35",
+        "detected_header": "MIT",
+        "url": "https://github.com/jarrodwatts/claude-hud/blob/34bd955b6d42937ab6f34e3bee7c6b3deeade1a7/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "modem-dev/hunk",
+    "category": "skills-and-dev",
+    "commit": "5547a0cf1f58da1cd053e2f8b461287ae07229a9",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "16cfb78b04c756443fbdc4340b890fd15d5bcb83",
+      "url": "https://github.com/modem-dev/hunk/blob/5547a0cf1f58da1cd053e2f8b461287ae07229a9/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "21f202055ba0338ff0413375928594a67bd1dd3d",
+        "detected_header": "MIT",
+        "url": "https://github.com/modem-dev/hunk/blob/5547a0cf1f58da1cd053e2f8b461287ae07229a9/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "antfu/skills-npm",
+    "category": "skills-and-dev",
+    "commit": "f1e79cdd19349032440a70377f50466038490042",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "9e4e5df83a5909fc9654d50e0aad94f81bcae93c",
+      "url": "https://github.com/antfu/skills-npm/blob/f1e79cdd19349032440a70377f50466038490042/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "29f64e0a93476a23cb4e5864696f673bf05caa43",
+        "detected_header": "MIT",
+        "url": "https://github.com/antfu/skills-npm/blob/f1e79cdd19349032440a70377f50466038490042/LICENSE.md"
+      }
+    ],
+    "disposition": "superseded",
+    "successor": "vercel-labs/skills (skills sync)",
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "getsentry/toolkit",
+    "category": "skills-and-dev",
+    "commit": "91310e2acf9181ca863b18be61e2645713f5c5a0",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "f057c3ffdad436642bbe75bdce09a50816f856a6",
+      "url": "https://github.com/getsentry/toolkit/blob/91310e2acf9181ca863b18be61e2645713f5c5a0/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "f97b1d1f628142b825c11675c5c33dd7a747f946",
+        "detected_header": "Other/custom; review manually",
+        "url": "https://github.com/getsentry/toolkit/blob/91310e2acf9181ca863b18be61e2645713f5c5a0/LICENSE.md"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "memory-inference.md"
+    ]
+  },
+  {
+    "repository": "schoero/eslint-plugin-better-tailwindcss",
+    "category": "skills-and-dev",
+    "commit": "491749335717f970825679b8792fae0afc50b193",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "dd1916b9a83ec1bc5bceca992b9c1e1727ed9284",
+      "url": "https://github.com/schoero/eslint-plugin-better-tailwindcss/blob/491749335717f970825679b8792fae0afc50b193/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "4e853eb0c436d7b19e7ab6f390351e735fd325a9",
+        "detected_header": "MIT",
+        "url": "https://github.com/schoero/eslint-plugin-better-tailwindcss/blob/491749335717f970825679b8792fae0afc50b193/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "stackblitz-labs/use-stick-to-bottom",
+    "category": "skills-and-dev",
+    "commit": "8d6a19a0ca6ab632830588073e6a29312a06a088",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7438ae563203500e7567a32737da2b439abad609",
+      "url": "https://github.com/stackblitz-labs/use-stick-to-bottom/blob/8d6a19a0ca6ab632830588073e6a29312a06a088/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.txt",
+        "blob_sha": "777757e5867403c7f4a325cf2488c90292d8413e",
+        "detected_header": "MIT",
+        "url": "https://github.com/stackblitz-labs/use-stick-to-bottom/blob/8d6a19a0ca6ab632830588073e6a29312a06a088/LICENSE.txt"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "stackblitz-labs/bolt.diy",
+    "category": "skills-and-dev",
+    "commit": "5b1f276f26c0f116c88833ecf9d36c54a7f1135d",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "74efa8c7ac69168920102bebdd673c1dc6548359",
+      "url": "https://github.com/stackblitz-labs/bolt.diy/blob/5b1f276f26c0f116c88833ecf9d36c54a7f1135d/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "8fb312e9478c0bef8df939141a58929480aefa0c",
+        "detected_header": "MIT",
+        "url": "https://github.com/stackblitz-labs/bolt.diy/blob/5b1f276f26c0f116c88833ecf9d36c54a7f1135d/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "The-PR-Agent/pr-agent",
+    "category": "skills-and-dev",
+    "commit": "b35091629675088037e0f8ee1b89d9761ef47162",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "6fc5253ad1a9f12a87007af9920430ef425bfad4",
+      "url": "https://github.com/The-PR-Agent/pr-agent/blob/b35091629675088037e0f8ee1b89d9761ef47162/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "43fff0c98b18eba319298a18dae01a57ba0eac97",
+        "detected_header": "MIT",
+        "url": "https://github.com/The-PR-Agent/pr-agent/blob/b35091629675088037e0f8ee1b89d9761ef47162/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "stackblitz/bolt.new",
+    "category": "skills-and-dev",
+    "commit": "eda10b121221b30825a4c16eec5da1fd3eb1eb99",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d3745298ffff7986c3af4f1636851d3e15d3f15a",
+      "url": "https://github.com/stackblitz/bolt.new/blob/eda10b121221b30825a4c16eec5da1fd3eb1eb99/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "79290241f979e4079f5fd7d6fdc9acac6614de2b",
+        "detected_header": "MIT",
+        "url": "https://github.com/stackblitz/bolt.new/blob/eda10b121221b30825a4c16eec5da1fd3eb1eb99/LICENSE"
+      }
+    ],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "punkpeye/awesome-mcp-servers",
+    "category": "skills-and-dev",
+    "commit": "b4ccec3f1ba09659fc6603605aa5fc3b5e168393",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "0c5a0a25b68280085cfbe05d8787bb59f03603ef",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers/blob/b4ccec3f1ba09659fc6603605aa5fc3b5e168393/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "7f5a6e30ea24860b1528cfb7a54cf777650fd46a",
+        "detected_header": "MIT",
+        "url": "https://github.com/punkpeye/awesome-mcp-servers/blob/b4ccec3f1ba09659fc6603605aa5fc3b5e168393/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "openai/codex-security",
+    "category": "skills-and-dev",
+    "commit": "d76490a81d68573e55c55fc5feedf20b9859fe94",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "89602b130836fd3a519ae38329dd86c636fa9888",
+      "url": "https://github.com/openai/codex-security/blob/d76490a81d68573e55c55fc5feedf20b9859fe94/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "4606e72e042564097e8780d66c1d4dcb611869bd",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/openai/codex-security/blob/d76490a81d68573e55c55fc5feedf20b9859fe94/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "openai.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "skills-device-qa.md"
+    ]
+  },
+  {
+    "repository": "dmtrKovalenko/fff",
+    "category": "skills-and-dev",
+    "commit": "3a8d621eaaa938c72724d9b9c280cf9bbb749c0b",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "84edd321db38846c6a5571f4bdfdb06c331e81ac",
+      "url": "https://github.com/dmtrKovalenko/fff/blob/3a8d621eaaa938c72724d9b9c280cf9bbb749c0b/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "ea495f0d6bc50611e60ed70a75fe9a8c6425eda6",
+        "detected_header": "MIT",
+        "url": "https://github.com/dmtrKovalenko/fff/blob/3a8d621eaaa938c72724d9b9c280cf9bbb749c0b/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "callstack/agent-device",
+    "category": "skills-and-dev",
+    "commit": "48d8f5808f0a6571f29d8ab6119303d22c573198",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "1a8e5d7906290b969635fe0654ad80f68a640bb2",
+      "url": "https://github.com/callstack/agent-device/blob/48d8f5808f0a6571f29d8ab6119303d22c573198/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "e339c7e96e4f372b7f80d7ed7a19570dfc4f336d",
+        "detected_header": "MIT",
+        "url": "https://github.com/callstack/agent-device/blob/48d8f5808f0a6571f29d8ab6119303d22c573198/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "zarazhangrui/codebase-to-course",
+    "category": "skills-and-dev",
+    "commit": "ff8837ecf8e9f6ce9874ffa42e42633394a52a00",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "acc3149ede81d164ba20b708a23cdd87e4285587",
+      "url": "https://github.com/zarazhangrui/codebase-to-course/blob/ff8837ecf8e9f6ce9874ffa42e42633394a52a00/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "Cloudflare-Studio/ask-bonk",
+    "category": "skills-and-dev",
+    "commit": "2c20fe37255d2e0e186fb0e16dd2c5704e4116cf",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7c3aef8851020c6b4bc66be92f849e135de55b77",
+      "url": "https://github.com/Cloudflare-Studio/ask-bonk/blob/2c20fe37255d2e0e186fb0e16dd2c5704e4116cf/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "1b5ec8b78e237b5c3b3d812a7c0a6589d0f7161d",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/Cloudflare-Studio/ask-bonk/blob/2c20fe37255d2e0e186fb0e16dd2c5704e4116cf/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "remorses/playwriter",
+    "category": "skills-and-dev",
+    "commit": "ee0c5d499489eb02d451717781b809117f9eb708",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "028e0f9a2573e8911ee0d27ff4056719d0b29b28",
+      "url": "https://github.com/remorses/playwriter/blob/ee0c5d499489eb02d451717781b809117f9eb708/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "703b8dea61d5989b8ee6460bd52dd1acd2033e57",
+        "detected_header": "MIT",
+        "url": "https://github.com/remorses/playwriter/blob/ee0c5d499489eb02d451717781b809117f9eb708/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "bundlewatch/bundlewatch",
+    "category": "skills-and-dev",
+    "commit": "d65e757b720adb353f1366df8092d07b1e887230",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "7b294613a797b36a756949b545ad0cef2ca73ae2",
+      "url": "https://github.com/bundlewatch/bundlewatch/blob/d65e757b720adb353f1366df8092d07b1e887230/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "f571fbebb6f6f1e1217d6085422328d4f9a32dc2",
+        "detected_header": "MIT",
+        "url": "https://github.com/bundlewatch/bundlewatch/blob/d65e757b720adb353f1366df8092d07b1e887230/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "usestrix/strix",
+    "category": "skills-and-dev",
+    "commit": "352d8da049f565b261fb0d9c90e52542358e51be",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "2cabdb1c9aa0f5d2c42955935f0bca0ed175dd5c",
+      "url": "https://github.com/usestrix/strix/blob/352d8da049f565b261fb0d9c90e52542358e51be/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "65c4e8f58a00552cc29f6bd1dcaf1c4ef10012b8",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/usestrix/strix/blob/352d8da049f565b261fb0d9c90e52542358e51be/LICENSE"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "dair-ai/Prompt-Engineering-Guide",
+    "category": "skills-and-dev",
+    "commit": "57673726396dd94acb23bdb1e67f27c78ee85a8e",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "87082c1cbe20bbd22d29ea272fc9efd3753f2e4b",
+      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/57673726396dd94acb23bdb1e67f27c78ee85a8e/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "be15de7dd296651704457a33bb03b80acd4b88de",
+        "detected_header": "MIT",
+        "url": "https://github.com/dair-ai/Prompt-Engineering-Guide/blob/57673726396dd94acb23bdb1e67f27c78ee85a8e/LICENSE.md"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "obsidianmd/obsidian-skills",
+    "category": "skills-and-dev",
+    "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "b959bae4bd7e4f07bec34d5dcbca7d55dadbba25",
+      "url": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "33d692ee84f4464f575f2d1e927f19cf1c8ccc57",
+        "detected_header": "MIT",
+        "url": "https://github.com/obsidianmd/obsidian-skills/blob/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "github/awesome-copilot",
+    "category": "skills-and-dev",
+    "commit": "ff621dadd3b03a0494ee6cc1ed6a51972288839f",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "bb88e1833565d6c6c8609ec2a53e16cbecffe6eb",
+      "url": "https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "89bc5e962c9944cdb050887062afdaaf89be504a",
+        "detected_header": "MIT",
+        "url": "https://github.com/github/awesome-copilot/blob/ff621dadd3b03a0494ee6cc1ed6a51972288839f/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "huggingface/agents-course",
+    "category": "skills-and-dev",
+    "commit": "cab39fb8dc2e9ea60fa356040c7e8f6e5bbd196a",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "540d14ac71b29b3ea5569371e21690fa0c4bb077",
+      "url": "https://github.com/huggingface/agents-course/blob/cab39fb8dc2e9ea60fa356040c7e8f6e5bbd196a/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/huggingface/agents-course/blob/cab39fb8dc2e9ea60fa356040c7e8f6e5bbd196a/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "obra/superpowers",
+    "category": "skills-and-dev",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "881663f720be7160e1502c790eab011796d3f278",
+      "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "detected_header": "MIT",
+        "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "affaan-m/ECC",
+    "category": "skills-and-dev",
+    "commit": "58749dcbb288910eafe63fe521fe4180beb05596",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "246acdd0307801e6c03a5d7201b7b63839675a43",
+      "url": "https://github.com/affaan-m/ECC/blob/58749dcbb288910eafe63fe521fe4180beb05596/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "b832b6f642312312367c07688dc7426db40a82ed",
+        "detected_header": "MIT",
+        "url": "https://github.com/affaan-m/ECC/blob/58749dcbb288910eafe63fe521fe4180beb05596/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "DietrichGebert/ponytail",
+    "category": "skills-and-dev",
+    "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "4df5632b4a071f1148c5967deb75a5d722584f5f",
+      "url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "715d483338cea4365f0d91a27799cf61226d6bcf",
+        "detected_header": "MIT",
+        "url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "category": "skills-and-dev",
+    "commit": "379cf5c88b5e7978040eb244b8e1ad684e4e63f6",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/379cf5c88b5e7978040eb244b8e1ad684e4e63f6/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "1e71cbf26660f31903807d099fe902c098fc7e4c",
+        "detected_header": "MIT",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/379cf5c88b5e7978040eb244b8e1ad684e4e63f6/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "f/prompts.chat",
+    "category": "skills-and-dev",
+    "commit": "0b5fb18b0302d9d49e22eb5b7c9ab071885bf468",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "11855baf750b0ec924fc3267ea9d6eb321a4bb40",
+      "url": "https://github.com/f/prompts.chat/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "0530e3c4f3f41ffa61250dd612510e9affa3d1c7",
+        "detected_header": "CC0-1.0",
+        "url": "https://github.com/f/prompts.chat/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "x1xhlol/system-prompts-and-models-of-ai-tools",
+    "category": "skills-and-dev",
+    "commit": "162db92f54d717d8ebd12292e155aeef32bb4b3c",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "0818aad79d047048f3be277623e876b1aa230cb0",
+      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/162db92f54d717d8ebd12292e155aeef32bb4b3c/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE.md",
+        "blob_sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+        "detected_header": "GPL (version check)",
+        "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools/blob/162db92f54d717d8ebd12292e155aeef32bb4b3c/LICENSE.md"
+      }
+    ],
+    "disposition": "defer",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "pbakaus/impeccable",
+    "category": "skills-and-dev",
+    "commit": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ac4dedf50913431ee412e0ded8a2aeda0d05c11c",
+      "url": "https://github.com/pbakaus/impeccable/blob/ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/pbakaus/impeccable/blob/ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "JuliusBrussee/caveman",
+    "category": "skills-and-dev",
+    "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "d4a620ab75fc1bb64e36695a7fc7c3b8109017b3",
+      "url": "https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/JuliusBrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/LICENSE"
+      }
+    ],
+    "disposition": "compare",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "shanraisshan/claude-code-best-practice",
+    "category": "skills-and-dev",
+    "commit": "f90361020893b281922f79a616341e61b5a95a04",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "8ef223194f80f56d6d46d6d003f410f13080d4a2",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice/blob/f90361020893b281922f79a616341e61b5a95a04/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "a618c28c1b7517ced276c5b509ae57ee7a58e612",
+        "detected_header": "MIT",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice/blob/f90361020893b281922f79a616341e61b5a95a04/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "danielmiessler/Fabric",
+    "category": "skills-and-dev",
+    "commit": "8947d27fd65d257326927e024b93c76dc42552ae",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ecd9dae4d2940320160d30508cb030ad3317056a",
+      "url": "https://github.com/danielmiessler/Fabric/blob/8947d27fd65d257326927e024b93c76dc42552ae/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "fb06a6f8c497f15063059ff224965d9e60e98a01",
+        "detected_header": "MIT",
+        "url": "https://github.com/danielmiessler/Fabric/blob/8947d27fd65d257326927e024b93c76dc42552ae/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "MCPJam/inspector",
+    "category": "skills-and-dev",
+    "commit": "219e423fe0fb4e90ed5601907488270009d24cd1",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "dbef7d428cc1847e4ce5efdd2dd7fd93b5d0aa20",
+      "url": "https://github.com/MCPJam/inspector/blob/219e423fe0fb4e90ed5601907488270009d24cd1/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "ce3d956ec82da22e5c9562162043829764b89833",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/MCPJam/inspector/blob/219e423fe0fb4e90ed5601907488270009d24cd1/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "semaphoreio/semaphore",
+    "category": "skills-and-dev",
+    "commit": "d6e83ce60e731c609bba738d0543498515a2e364",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "537c6416b9a65009c69f2e9f43dd1bc9cc614339",
+      "url": "https://github.com/semaphoreio/semaphore/blob/d6e83ce60e731c609bba738d0543498515a2e364/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "9d8b880e2e49b0df26b1a0763caee601b845a8cd",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/semaphoreio/semaphore/blob/d6e83ce60e731c609bba738d0543498515a2e364/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "additional-candidates.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "browser-use/browser-use",
+    "category": "skills-and-dev",
+    "commit": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "1249d334774f17a6d3be233b8341a0f683b0d4a0",
+      "url": "https://github.com/browser-use/browser-use/blob/68dd14f0b5203a086dac0f50acee6b3322e4bd7f/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "1ea3836ce58a4cd32c90c0b4f4e736d840d23780",
+        "detected_header": "MIT",
+        "url": "https://github.com/browser-use/browser-use/blob/68dd14f0b5203a086dac0f50acee6b3322e4bd7f/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "D4Vinci/Scrapling",
+    "category": "skills-and-dev",
+    "commit": "dc33a21e0a5cb56ec7dfeff11b819b73ad4d6bb8",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "9f5d8d1c7b73df390ed800bba39f35d8f0a446f4",
+      "url": "https://github.com/D4Vinci/Scrapling/blob/dc33a21e0a5cb56ec7dfeff11b819b73ad4d6bb8/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "41615aad07eb42df7f09997f207950098e853a68",
+        "detected_header": "BSD (variant check)",
+        "url": "https://github.com/D4Vinci/Scrapling/blob/dc33a21e0a5cb56ec7dfeff11b819b73ad4d6bb8/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "unclecode/crawl4ai",
+    "category": "skills-and-dev",
+    "commit": "67b33bd827ca110c171d1e28100c26c03de0946f",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "9916f5b87c61864b027bf0c10debdea9ba1056ac",
+      "url": "https://github.com/unclecode/crawl4ai/blob/67b33bd827ca110c171d1e28100c26c03de0946f/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "ade44a7824869fe57a3dfa98ad4b7ffb764c3cb0",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/unclecode/crawl4ai/blob/67b33bd827ca110c171d1e28100c26c03de0946f/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "microsoft/skills",
+    "category": "skills-and-dev",
+    "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "b2f5ecc1c840b9f27b1f9efd7942baf5b714b77f",
+      "url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "79656060de00aa4659ad2c276d5be8830664d544",
+        "detected_header": "MIT",
+        "url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "sybil-solutions/skill-distill",
+    "category": "skills-and-dev",
+    "commit": "4c3b307096aea36ecd6cffddf52d1b415cf63d68",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ddbb26f97ce1fd1ea1e3a5af40a4751530b0a60b",
+      "url": "https://github.com/sybil-solutions/skill-distill/blob/4c3b307096aea36ecd6cffddf52d1b415cf63d68/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "e5e85407415fa3ff3c09e0bedeb68f14cb68743b",
+        "detected_header": "MIT",
+        "url": "https://github.com/sybil-solutions/skill-distill/blob/4c3b307096aea36ecd6cffddf52d1b415cf63d68/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "memory-inference.md"
+    ]
+  },
+  {
+    "repository": "mukul975/Anthropic-Cybersecurity-Skills",
+    "category": "skills-and-dev",
+    "commit": "87435c9b130524649ac81fbc06a886d074600ba5",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ee312db777ce725044da973a9a37b0fa022a7d3a",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/87435c9b130524649ac81fbc06a886d074600ba5/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "d8851182d0218e298f8b852802581c545c60b897",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills/blob/87435c9b130524649ac81fbc06a886d074600ba5/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "anthropics/skills",
+    "category": "skills-and-dev",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "4171c2c9eba15bf2bdefb496d941ba559368438b",
+      "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "thvroyal/kimi-skills",
+    "category": "skills-and-dev",
+    "commit": "0ca48f7bb67bd411623380aff1cc3cb63fc725a3",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "6434cdf9f694a5ff28759de23edd571c8a30117a",
+      "url": "https://github.com/thvroyal/kimi-skills/blob/0ca48f7bb67bd411623380aff1cc3cb63fc725a3/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "wahyunuriman999/Muse-Skill-Hub",
+    "category": "skills-and-dev",
+    "commit": "15ee1607d9b7057b2ad2fd88d1af31178840cd0b",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "784206282136efacad16631cd747a8b73a9657a0",
+      "url": "https://github.com/wahyunuriman999/Muse-Skill-Hub/blob/15ee1607d9b7057b2ad2fd88d1af31178840cd0b/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+        "detected_header": "AGPL (version check)",
+        "url": "https://github.com/wahyunuriman999/Muse-Skill-Hub/blob/15ee1607d9b7057b2ad2fd88d1af31178840cd0b/LICENSE"
+      }
+    ],
+    "disposition": "pilot",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "museaigen/awesome-muse-prompts",
+    "category": "skills-and-dev",
+    "commit": "6da824a1cb95ab38b4e851fdbf9f898fe44c4115",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "20c4cb7a452066616e0b021bcf354d36556463df",
+      "url": "https://github.com/museaigen/awesome-muse-prompts/blob/6da824a1cb95ab38b4e851fdbf9f898fe44c4115/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "7d3a64912aabdc114ae01dcae1ffd45abce2ea51",
+        "detected_header": "MIT",
+        "url": "https://github.com/museaigen/awesome-muse-prompts/blob/6da824a1cb95ab38b4e851fdbf9f898fe44c4115/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "aicodedecode/awesome-muse-skills",
+    "category": "skills-and-dev",
+    "commit": "280bab2d2f9c0694950070638ecd2c8c81fea303",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "a84bb536c38d66646b68cc7d798c502c7eff78fc",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills/blob/280bab2d2f9c0694950070638ecd2c8c81fea303/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "95e1739f890b9879026d1c5556b1337221710e70",
+        "detected_header": "MIT",
+        "url": "https://github.com/aicodedecode/awesome-muse-skills/blob/280bab2d2f9c0694950070638ecd2c8c81fea303/LICENSE"
+      }
+    ],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "hypery11/muse-gadget-everywhere",
+    "category": "skills-and-dev",
+    "commit": "2b0199fbac9e6058de464456a6df0d9bad9a6eb3",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "a334be9ea0c93c541b8f16e690cbe11c2961a48f",
+      "url": "https://github.com/hypery11/muse-gadget-everywhere/blob/2b0199fbac9e6058de464456a6df0d9bad9a6eb3/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [
+      {
+        "path": "LICENSE",
+        "blob_sha": "6c05926afc1216986393c614043eeed397311cd7",
+        "detected_header": "Apache-2.0",
+        "url": "https://github.com/hypery11/muse-gadget-everywhere/blob/2b0199fbac9e6058de464456a6df0d9bad9a6eb3/LICENSE"
+      }
+    ],
+    "disposition": "optional",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "win4r/MuseAI-Skills",
+    "category": "skills-and-dev",
+    "commit": "089cae286446f478eebc7ac1a55e535a271f00fe",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "ceb6fb566aeaad14560210b7058f2d859006e252",
+      "url": "https://github.com/win4r/MuseAI-Skills/blob/089cae286446f478eebc7ac1a55e535a271f00fe/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "openai/skills",
+    "category": "skills-and-dev",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "c205d307226b98189c28cbcce6ff792cbb7b2d05",
+      "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "superseded",
+    "successor": "openai/plugins",
+    "review_report": "openai.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": [
+      "skills-device-qa.md"
+    ]
+  },
+  {
+    "repository": "openai/plugins",
+    "category": "skills-and-dev",
+    "commit": "9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "e901b40b9d643a5f878157158759fa0a6d3e2909",
+      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "source",
+    "successor": null,
+    "review_report": "openai.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  },
+  {
+    "repository": "matdac12/openai-skill",
+    "category": "skills-and-dev",
+    "commit": "0d313bf93b577321f993472dec78b2c45c97628e",
+    "readme": {
+      "path": "README.md",
+      "blob_sha": "1c4ad83363ce8717bd7111f7080b577c87dc3e3f",
+      "url": "https://github.com/matdac12/openai-skill/blob/0d313bf93b577321f993472dec78b2c45c97628e/README.md",
+      "verified_at_commit": true
+    },
+    "license_evidence": [],
+    "disposition": "reference",
+    "successor": null,
+    "review_report": "skills-device-qa.md",
+    "acceptance_gate": "Inspect selected package/scripts and permissions; run positive and deliberately failing fixture.",
+    "execution_status": "not-run",
+    "license_status": "preliminary-only",
+    "additional_reports": []
+  }
+]
