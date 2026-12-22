@@ -21,3 +21,14 @@ python3 /path/to/pilot.py /path/to/llama-completion /path/to/frozen.gguf > obser
 ~~~
 
 See [the recorded run](observed.jsonl), [the pilot](pilot.py), and [the proposed wider evaluation](../universal-plan.md). Next use a capable, pinned local model and newly authored conversation families, real filesystem oracles, independently stored labels, paired significance tests, and security/preservation gates. Report retrieval and research evaluation separately.
+
+## Audit the committed historical receipts without inference
+
+From the repository root:
+
+~~~sh
+python3 -B evals/frozen-tool-pilot/verify_receipts.py
+python3 -B -m unittest discover -s evals/frozen-tool-pilot -p 'test_verify_receipts.py'
+~~~
+
+The independent offline checker binds the exact two historical JSONL files, reconstructs the frozen design manifest and paired order, checks all 24 unique recorded rows per file against their fixed routes and allowed actions, and recomputes counters, discordant pairs and the exact two-sided McNemar probability. Negative fixtures exercise changed manifests, missing or duplicate arms, contradictory action/result flags, forged summaries and probabilities, and internally consistent but byte-altered historical observations. These are receipt-consistency checks, not reruns of SmolLM2 or Bonsai; the raw model response letters and artifact bytes were not retained in these JSONL rows. The existing null results remain unchanged. No new model-performance claim follows from a successful audit.
