@@ -1,0 +1,83 @@
+name: Public hosted Smol paired native DEV
+
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths:
+      - '.github/workflows/hosted-smol-public-paired-dev.yml'
+      - 'evals/paired_public_dev/hosted_smol_public_dev.py'
+      - 'evals/paired_public_dev/hosted_smol_vocab_worker.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agenttools-public-hosted-smol-paired-dev-v1
+  cancel-in-progress: false
+
+jobs:
+  public-paired-dev:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.action == 'opened' &&
+      github.event.pull_request.user.id == 86180097 &&
+      github.event.sender.id == 86180097 &&
+      github.actor_id == '86180097' &&
+      github.repository == 'MarketingPip/AgentTools' &&
+      github.event.repository.id == 1501432403 &&
+      github.event.repository.private == false &&
+      github.run_attempt == '1' &&
+      github.event.pull_request.head.repo.id == 1501432403 &&
+      github.event.pull_request.head.repo.full_name == 'MarketingPip/AgentTools' &&
+      github.event.pull_request.head.repo.private == false &&
+      github.event.pull_request.head.ref == 'dot/hosted-smol-public-paired-dev-20261224' &&
+      github.head_ref == 'dot/hosted-smol-public-paired-dev-20261224' &&
+      github.event.pull_request.base.repo.id == 1501432403 &&
+      github.event.pull_request.base.repo.full_name == 'MarketingPip/AgentTools' &&
+      github.event.pull_request.base.repo.private == false &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.base_ref == 'main' &&
+      github.event.pull_request.base.sha == 'eeb9e0cf8ac51ff1962c4effe4b45956f028fcc1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact PR merge-preview commit, no persisted credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          submodules: false
+          lfs: false
+      - name: Verify exact PR merge preview and reviewed DEV collector and vocab worker
+        id: verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = MarketingPip/AgentTools
+          test "$GITHUB_EVENT_NAME" = pull_request
+          test "$GITHUB_ACTOR_ID" = 86180097
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          test "$GITHUB_HEAD_REF" = dot/hosted-smol-public-paired-dev-20261224
+          test "$GITHUB_BASE_REF" = main
+          [[ "$GITHUB_REF" =~ ^refs/pull/[1-9][0-9]*/merge$ ]]
+          test "$(/usr/bin/git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(sha256sum evals/paired_public_dev/hosted_smol_public_dev.py | cut -d' ' -f1)" = 8bcf08fdc8328695a66451f9a8909ec3583a189c92389f6e1e20b0bb835c5d92
+          test "$(wc -c < evals/paired_public_dev/hosted_smol_public_dev.py)" = 75127
+          test "$(sha256sum evals/paired_public_dev/hosted_smol_vocab_worker.py | cut -d' ' -f1)" = f537040c37592a1f9177c91e8561faf5c63c5a932b029fdf397b7c353b88f24b
+          test "$(wc -c < evals/paired_public_dev/hosted_smol_vocab_worker.py)" = 8522
+      - name: Run exact eight public authored paired native DEV arms only
+        shell: bash
+        run: /usr/bin/python3 -I -S -B evals/paired_public_dev/hosted_smol_public_dev.py
+      - name: Validate owned bounded public DEV receipt and emit logs only
+        if: always() && steps.verify.outcome == 'success'
+        id: validate_receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(/usr/bin/git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(sha256sum evals/paired_public_dev/hosted_smol_public_dev.py | cut -d' ' -f1)" = 8bcf08fdc8328695a66451f9a8909ec3583a189c92389f6e1e20b0bb835c5d92
+          test "$(wc -c < evals/paired_public_dev/hosted_smol_public_dev.py)" = 75127
+          test "$(sha256sum evals/paired_public_dev/hosted_smol_vocab_worker.py | cut -d' ' -f1)" = f537040c37592a1f9177c91e8561faf5c63c5a932b029fdf397b7c353b88f24b
+          test "$(wc -c < evals/paired_public_dev/hosted_smol_vocab_worker.py)" = 8522
+          /usr/bin/python3 -I -S -B evals/paired_public_dev/hosted_smol_public_dev.py --validate-log
