@@ -31,6 +31,8 @@ Give an agent a task, the [operator prompt](RUN-ANY-TASK.md) and the tools it ca
 | [Local intent suggestion baseline](evals/discovery/intent-small8/README.md) | **8/15** TEST primary-eligible requests had an applicable primary skill first; **9/15** within five. Baseline only, independently graded applicability, not task completion or model lift. |
 | [Paired operator smoke test](evals/operator/README.md) | Both arms got **24/24** routing and **24/24** arithmetic; both generated a passing chart. **No accuracy lift** in this test. |
 | [Archive recovery](evals/archive-resume/README.md) | Both arms preserved the previous release through a corrupt update; only the kit arm refreshed the canonical handoff in that run. |
+| [SmolLM2 native DEV smoke](evals/native-dev-smoke/README.md) | **4/4 native protocol fixtures** passed; the action-selection fixture failed semantically. No paired baseline, held-out accuracy or model lift measured. |
+| [SmolLM2 paired public DEV](evals/paired_public_dev/README.md) | **Opaque labels 0/4; semantic labels 0/4.** Both arms failed every task; paired delta zero, exact McNemar p=1. No model lift measured. |
 
 To try offline search from the checkout:
 
