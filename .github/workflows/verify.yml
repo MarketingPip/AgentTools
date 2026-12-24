@@ -62,6 +62,8 @@ jobs:
           python3 -I -S .agents/skills/web-table-chart/scripts/chart.py replay
           cmp replay/series.csv .agents/skills/web-table-chart/example/series.csv
       - run: python3 -B evals/discovery/check.py
+      - name: Test opt-in named-skill typo suggestions (offline DEV)
+        run: python3 -B -m unittest discover -s evals/discovery -p 'test_typo_suggestions.py'
       - run: |
           python3 -m zipfile -e examples/outputs/discovery-kit.zip "$RUNNER_TEMP/discovery"
           cd "$RUNNER_TEMP/discovery"
