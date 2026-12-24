@@ -1,0 +1,83 @@
+name: Public hosted Smol native DEV smoke
+
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths:
+      - '.github/workflows/hosted-smol-public-dev-smoke.yml'
+      - 'evals/hosted_smol_public_dev.py'
+      - 'evals/hosted_smol_vocab_worker.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agenttools-public-hosted-smol-native-dev-v1
+  cancel-in-progress: false
+
+jobs:
+  public-dev-smoke:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.action == 'opened' &&
+      github.event.pull_request.user.id == 86180097 &&
+      github.event.sender.id == 86180097 &&
+      github.actor_id == '86180097' &&
+      github.repository == 'MarketingPip/AgentTools' &&
+      github.event.repository.id == 1501432403 &&
+      github.event.repository.private == false &&
+      github.run_attempt == '1' &&
+      github.event.pull_request.head.repo.id == 1501432403 &&
+      github.event.pull_request.head.repo.full_name == 'MarketingPip/AgentTools' &&
+      github.event.pull_request.head.repo.private == false &&
+      github.event.pull_request.head.ref == 'dot/hosted-smol-public-dev-origin-20261224' &&
+      github.head_ref == 'dot/hosted-smol-public-dev-origin-20261224' &&
+      github.event.pull_request.base.repo.id == 1501432403 &&
+      github.event.pull_request.base.repo.full_name == 'MarketingPip/AgentTools' &&
+      github.event.pull_request.base.repo.private == false &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.base_ref == 'main' &&
+      github.event.pull_request.base.sha == '368166b231797b436587c5ffa5423964e7e5e1d2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact PR merge-preview commit, no persisted credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          submodules: false
+          lfs: false
+      - name: Verify exact PR merge preview and reviewed DEV collector and vocab worker
+        id: verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = MarketingPip/AgentTools
+          test "$GITHUB_EVENT_NAME" = pull_request
+          test "$GITHUB_ACTOR_ID" = 86180097
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          test "$GITHUB_HEAD_REF" = dot/hosted-smol-public-dev-origin-20261224
+          test "$GITHUB_BASE_REF" = main
+          [[ "$GITHUB_REF" =~ ^refs/pull/[1-9][0-9]*/merge$ ]]
+          test "$(/usr/bin/git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(sha256sum evals/hosted_smol_public_dev.py | cut -d' ' -f1)" = 1d75ba838a7a8ffd8eb566ea0533081c4ef3d9b65b2acf0613e3d4ebba4ff5a5
+          test "$(wc -c < evals/hosted_smol_public_dev.py)" = 65168
+          test "$(sha256sum evals/hosted_smol_vocab_worker.py | cut -d' ' -f1)" = f537040c37592a1f9177c91e8561faf5c63c5a932b029fdf397b7c353b88f24b
+          test "$(wc -c < evals/hosted_smol_vocab_worker.py)" = 8522
+      - name: Run exact public authored native DEV smoke only
+        shell: bash
+        run: /usr/bin/python3 -I -S -B evals/hosted_smol_public_dev.py
+      - name: Validate owned bounded public DEV receipt and emit logs only
+        if: always() && steps.verify.outcome == 'success'
+        id: validate_receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(/usr/bin/git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(sha256sum evals/hosted_smol_public_dev.py | cut -d' ' -f1)" = 1d75ba838a7a8ffd8eb566ea0533081c4ef3d9b65b2acf0613e3d4ebba4ff5a5
+          test "$(wc -c < evals/hosted_smol_public_dev.py)" = 65168
+          test "$(sha256sum evals/hosted_smol_vocab_worker.py | cut -d' ' -f1)" = f537040c37592a1f9177c91e8561faf5c63c5a932b029fdf397b7c353b88f24b
+          test "$(wc -c < evals/hosted_smol_vocab_worker.py)" = 8522
+          /usr/bin/python3 -I -S -B evals/hosted_smol_public_dev.py --validate-log
