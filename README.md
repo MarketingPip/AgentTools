@@ -28,6 +28,7 @@ Give an agent a task, the [operator prompt](RUN-ANY-TASK.md) and the tools it ca
 | Check | Measured result |
 | --- | --- |
 | [Skill discovery](evals/discovery/README.md) | Top-five hits rose from **8/80 to 51/80** on held-out skill paths. Publishers overlap between splits; this measures retrieval, not task success. |
+| [Local intent suggestion baseline](evals/discovery/intent-small8/README.md) | **8/15** TEST primary-eligible requests had an applicable primary skill first; **9/15** within five. Baseline only, independently graded applicability, not task completion or model lift. |
 | [Paired operator smoke test](evals/operator/README.md) | Both arms got **24/24** routing and **24/24** arithmetic; both generated a passing chart. **No accuracy lift** in this test. |
 | [Archive recovery](evals/archive-resume/README.md) | Both arms preserved the previous release through a corrupt update; only the kit arm refreshed the canonical handoff in that run. |
 
