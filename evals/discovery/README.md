@@ -24,3 +24,24 @@ The first sample took up to six evenly spaced paths per source. The second took 
 [REA](https://github.com/morluto/rea/tree/98f8f53e9b9a20c7bcd8e9fc84c619982c37b3d0) links an explanation to evidence. [LeanREA's benchmark](https://github.com/aicodeking/leanrea/blob/09ba4aa0217f82cd880f855a60b877f59f39b22b/bench/BENCHMARK.md) compares three conditions on the same work. Those projects specialize in reverse engineering. Neither is a general reasoning benchmark. We applied their evidence and cost questions to general tasks without installing either project.
 
 For the next end-to-end experiment, freeze the tool budget, model, inputs and scoring before workers start. Compare unaided, short operator prompt, and operator with discovery plus a selected package. Separate retrieval time, inspection time and execution cost. For each attempt inspect the artifact independently, record unnecessary actions and count a false success as a failure. Use [paired evaluation](../operator/README.md) for the existing two-arm baseline. No three-arm model experiment is claimed here.
+
+## Optional named-skill typo companion (DEV)
+
+The packaged finder and its offline ZIPs are unchanged. In a full checkout, the
+separate stdlib companion can make a narrow, unique pinned suggestion when the
+lexical finder returns zero candidates for a misspelled two- or three-word skill
+name. It does not fuzzy-match task descriptions, output formats, publisher hints,
+or ambiguous names and never installs or executes a skill. This companion is
+not yet bundled in the offline kits.
+
+~~~sh
+python3 -I -S tools/skill-typo-discovery.py "jupytar notebok" --typo-suggestions
+python3 -B -m unittest discover -s evals/discovery -p 'test_typo_suggestions.py'
+~~~
+
+Without the flag, ordinary query/limit output is the existing offline lexical
+result. With the flag, nonempty lexical results are preserved exactly. A
+fallback is explicitly labeled `named-typo-suggestion` and must point to a unique
+pinned source/path; inspect that package before relying on it. No model or
+end-task performance improvement is claimed; these are authored DEV controls,
+not a held-out score.
