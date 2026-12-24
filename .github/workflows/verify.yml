@@ -36,6 +36,8 @@ jobs:
       - run: python3 -B -m unittest discover -s evals/finance-data-evidence -p 'test_*.py'
       - run: python3 -B -m unittest discover -s evals/artifact-release -p 'test_*.py'
       - run: python3 -B -m unittest discover -s evals/artifact-reference -p 'test_*.py'
+      - name: Test canonical checkpoint readback (offline DEV)
+        run: python3 -B -m unittest discover -s evals/checkpoint-readback -p 'test_*.py'
 
       - run: python3 -B -m unittest discover -s tests -p 'test_portable_skills.py'
       - run: python3 scripts/audit-agent-skills.py
