@@ -1,0 +1,78 @@
+name: Public hosted metadata preflight (Smol DEV prerequisites)
+
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+    paths:
+      - '.github/workflows/hosted-public-metadata-preflight.yml'
+      - 'evals/hosted_public_metadata_preflight.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: agenttools-public-hosted-metadata-preflight-v1
+  cancel-in-progress: false
+
+jobs:
+  metadata-only:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.action == 'opened' &&
+      github.event.pull_request.user.id == 86180097 &&
+      github.event.sender.id == 86180097 &&
+      github.actor_id == '86180097' &&
+      github.repository == 'MarketingPip/AgentTools' &&
+      github.event.repository.id == 1501432403 &&
+      github.event.repository.private == false &&
+      github.run_attempt == '1' &&
+      github.event.pull_request.head.repo.id == 1501432403 &&
+      github.event.pull_request.head.repo.full_name == 'MarketingPip/AgentTools' &&
+      github.event.pull_request.head.repo.private == false &&
+      github.event.pull_request.head.ref == 'dot/hosted-public-smol-metadata-cleanup-20261224' &&
+      github.head_ref == 'dot/hosted-public-smol-metadata-cleanup-20261224' &&
+      github.event.pull_request.base.repo.id == 1501432403 &&
+      github.event.pull_request.base.repo.full_name == 'MarketingPip/AgentTools' &&
+      github.event.pull_request.base.repo.private == false &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.base_ref == 'main' &&
+      github.event.pull_request.base.sha == '368166b231797b436587c5ffa5423964e7e5e1d2'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact PR merge-preview commit, no persisted credentials
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          submodules: false
+          lfs: false
+      - name: Verify exact PR merge preview and reviewed metadata collector
+        id: verify
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = MarketingPip/AgentTools
+          test "$GITHUB_EVENT_NAME" = pull_request
+          test "$GITHUB_ACTOR_ID" = 86180097
+          test "$GITHUB_RUN_ATTEMPT" = 1
+          test "$GITHUB_HEAD_REF" = dot/hosted-public-smol-metadata-cleanup-20261224
+          test "$GITHUB_BASE_REF" = main
+          [[ "$GITHUB_REF" =~ ^refs/pull/[1-9][0-9]*/merge$ ]]
+          test "$(/usr/bin/git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(sha256sum evals/hosted_public_metadata_preflight.py | cut -d' ' -f1)" = 7e3a147715e130e361b53ff5a96d327ab9f0ea8a54a5937ff8fd470682aabecd
+          test "$(wc -c < evals/hosted_public_metadata_preflight.py)" = 37784
+      - name: Collect official image and signed package metadata only
+        shell: bash
+        run: /usr/bin/python3 -I -S -B evals/hosted_public_metadata_preflight.py
+      - name: Validate owned bounded public metadata and emit logs only
+        if: always() && steps.verify.outcome == 'success'
+        id: validate_receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(/usr/bin/git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(sha256sum evals/hosted_public_metadata_preflight.py | cut -d' ' -f1)" = 7e3a147715e130e361b53ff5a96d327ab9f0ea8a54a5937ff8fd470682aabecd
+          test "$(wc -c < evals/hosted_public_metadata_preflight.py)" = 37784
+          /usr/bin/python3 -I -S -B evals/hosted_public_metadata_preflight.py --validate-log
