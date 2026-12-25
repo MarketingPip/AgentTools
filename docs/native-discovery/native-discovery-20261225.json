@@ -1,0 +1,238 @@
+{
+  "exitCode": 0,
+  "globalInstall": false,
+  "legacyRoster": [],
+  "materializedPublicFiles": 116,
+  "modelInvocation": false,
+  "nativeErrors": 0,
+  "naturalExit": true,
+  "nonProjectScopeCounts": {
+    "system": 6
+  },
+  "notificationsIgnored": 1,
+  "packageFiles": 113,
+  "projectFixtureSha256": "09c798233e275f5bd6716c59ca3d15b494024263ceff335e6e24c2a1131aa374",
+  "projectRoster": [
+    {
+      "blobSha": "abb3f5f092a261a988c26710122948dcc5ed0ae3",
+      "enabled": true,
+      "name": "agent-operator",
+      "path": ".agents/skills/agent-operator/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "ecb1ba307fb47bf279f926f652b729964dbf340e",
+      "enabled": true,
+      "name": "artifact-reference-research",
+      "path": ".agents/skills/artifact-reference-research/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "7ad3882ba35793ac90bb33531dc109669117c4e4",
+      "enabled": true,
+      "name": "bounded-reviewer",
+      "path": ".agents/skills/bounded-reviewer/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "bf7c709d110277d62ea07a239996dd88a7a2c229",
+      "enabled": true,
+      "name": "bounded-task-loop",
+      "path": ".agents/skills/bounded-task-loop/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "766e07f66c5b6ce09d5d0f0f2a2d055049b3227b",
+      "enabled": true,
+      "name": "browser-user-journeys",
+      "path": ".agents/skills/browser-user-journeys/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "aafa7f94075d0e00a8e9cb2275de3b33f4ff0797",
+      "enabled": true,
+      "name": "capability-inventory",
+      "path": ".agents/skills/capability-inventory/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "d52a2bca2a0a97a500ce2f57cc0d12e1c1cd5280",
+      "enabled": true,
+      "name": "coding-agent-device-qa",
+      "path": ".agents/skills/coding-agent-device-qa/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "b5dea99162615ddf9161aff839ea3bc612163a0b",
+      "enabled": true,
+      "name": "connector-routing",
+      "path": ".agents/skills/connector-routing/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "400c2cb63275c4d4b162366a760558c42a25db4d",
+      "enabled": true,
+      "name": "decision-lab",
+      "path": ".agents/skills/decision-lab/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "cc5d76a87c1b5a8209679d428953c314405303d6",
+      "enabled": true,
+      "name": "document-export",
+      "path": ".agents/skills/document-export/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "55cf82c650b285719d970d5d321e7a4fa56a499b",
+      "enabled": true,
+      "name": "dossier-video",
+      "path": ".agents/skills/dossier-video/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "447bac1bd3f6b2c2ef0406acbb0027c924da1b66",
+      "enabled": true,
+      "name": "evidence-review",
+      "path": ".agents/skills/evidence-review/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "95066c052b3b87021aa9a4b974eefceec3198231",
+      "enabled": true,
+      "name": "extract-to-chart",
+      "path": ".agents/skills/extract-to-chart/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "362fd2f60ff9258a83082a752df22c069843fe1e",
+      "enabled": true,
+      "name": "fetch-workbench",
+      "path": ".agents/skills/fetch-workbench/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "4f64433cbbe7edefd16ad53ceb301e91237348cc",
+      "enabled": true,
+      "name": "finance-data-evidence",
+      "path": ".agents/skills/finance-data-evidence/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+      "enabled": true,
+      "name": "game-studio-qa",
+      "path": ".agents/skills/game-studio-qa/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "21b499f0d9ad9924acb21874368a26ee614433f0",
+      "enabled": true,
+      "name": "health-recall-evidence",
+      "path": ".agents/skills/health-recall-evidence/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "68c622f953d9e8294a506d86b4e267c8d0a46d3f",
+      "enabled": true,
+      "name": "native-capability-map",
+      "path": ".agents/skills/native-capability-map/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "3f3a7d31b69719d58af89907ddca240998386062",
+      "enabled": true,
+      "name": "production-studio",
+      "path": ".agents/skills/production-studio/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "2c2a89ce045a6a1efc4912f05ab15bf1d46ed7fd",
+      "enabled": true,
+      "name": "reasoning-checks",
+      "path": ".agents/skills/reasoning-checks/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "54509f93920edd0da8ef0f2258dfd3d571b07c77",
+      "enabled": true,
+      "name": "skill-discovery",
+      "path": ".agents/skills/skill-discovery/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "8a4807a058aad9d7b8adb102c94801a78b3d32c1",
+      "enabled": true,
+      "name": "skill-portability-audit",
+      "path": ".agents/skills/skill-portability-audit/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c",
+      "enabled": true,
+      "name": "source-research-workflow",
+      "path": ".agents/skills/source-research-workflow/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "21cc8ba2c118372568cd90dfdea4303cde99073b",
+      "enabled": true,
+      "name": "spec-driven-tdd",
+      "path": ".agents/skills/spec-driven-tdd/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "09f9fcc33de9dc8bf6b26c2f803dc42389b5635a",
+      "enabled": true,
+      "name": "still-to-animation",
+      "path": ".agents/skills/still-to-animation/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "419b0086b14388644777b15aba3333b7343d5a83",
+      "enabled": true,
+      "name": "table-to-office",
+      "path": ".agents/skills/table-to-office/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "fa4ff3a4b55d30950fa565503806c9026f48c4ae",
+      "enabled": true,
+      "name": "task-memory",
+      "path": ".agents/skills/task-memory/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "7489771d06459e3ff3dbfd01d3e65f68770a9be0",
+      "enabled": true,
+      "name": "web-table-chart",
+      "path": ".agents/skills/web-table-chart/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "e88f2a0b6db69d4cc326aa3aa92e594d78eb0668",
+      "enabled": true,
+      "name": "work-coordinator",
+      "path": ".agents/skills/work-coordinator/SKILL.md",
+      "scope": "repo"
+    },
+    {
+      "blobSha": "ae8408942fb3f7cce650e4ce1ded636100268865",
+      "enabled": true,
+      "name": "writing-workbench",
+      "path": ".agents/skills/writing-workbench/SKILL.md",
+      "scope": "repo"
+    }
+  ],
+  "projectSourceCommit": "570cb2f43d30f5a23bf085285baa2f76e1840500",
+  "projectSourceTree": "c87ec4a53b38889e8adfa19d0c09085807d6b473",
+  "publicFixtureUnchanged": true,
+  "requestedMethods": [
+    "initialize",
+    "initialized",
+    "skills/list"
+  ],
+  "result": "pass",
+  "scope": "Actual native Codex project discovery only, exact public package fixture (not full repository)",
+  "stderrBytesConsumed": 0
+}
