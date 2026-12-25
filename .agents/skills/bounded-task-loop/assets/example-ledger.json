@@ -1,8 +1,0 @@
-{
-  "goal": "Verify that a sample project can be restored",
-  "attempt_budget": 3,
-  "attempts_used": 2,
-  "checks": [
-    {"id": "RST-01", "required": true, "status": "pass", "evidence": "Fixture replay output at results/rst-01.json"}
-  ]
-}

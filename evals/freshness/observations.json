@@ -1,8 +1,0 @@
-{
-  "cohort": "default-host-2026-12-20",
-  "tasks": ["lighthouse"],
-  "runs": [
-    {"task":"lighthouse","arm":"plain","artifact":"scene-a.html","target":"fail","functional":"pass"},
-    {"task":"lighthouse","arm":"guided","artifact":"scene-b.html","target":"pass","functional":"pass"}
-  ]
-}

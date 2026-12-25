@@ -1,7 +1,0 @@
-{
-  "seriesDetail": {"FXUSDCAD": {"label": "USD/CAD", "description": "Synthetic test data, not a published rate", "dateFormat": "daily", "metadata": {"unit": "Canadian dollars per US dollar"}}},
-  "observations": [
-    {"d": "2025-01-02", "FXUSDCAD": {"v": "1.2500"}},
-    {"d": "2025-01-03", "FXUSDCAD": {"v": "1.4000"}}
-  ]
-}

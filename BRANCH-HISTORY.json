@@ -1,0 +1,819 @@
+{
+  "schema": "branch-history-archive-v1",
+  "repo": "AgentTools",
+  "main": "66edfc6a8b303995eecc4b90e871cd946ff36ca0",
+  "policy": "Archive anchor only; never merge into main. Original branch refs and exact commit SHAs remain attributable here. The archive commit's tree is a manifest, not an integration result. All non-main-descendant original branch heads are direct parents. Delete only branches whose exact head is verified either reachable from main or preserved here AND whose merged PR's historical full root tree matches; open/unique/unresolved work remains as active refs.",
+  "originalRefs": [
+    {
+      "name": "docs/github-native-tools",
+      "sha": "1cba4e22dfb9009d3ea892a8a66869fd3f220a23",
+      "pr": 37,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/adoption-contract-20261220",
+      "sha": "80e4d2d9e350242aaeab10be1c907d202c3418a3",
+      "pr": 8,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/archival-clip-receipt-20261224",
+      "sha": "c7f839d8bbfd789b537d0d3ac7d2622770054d6d",
+      "pr": 25,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/artifact-reference-audit",
+      "sha": "d05bff83780732060237ec17f4f063a6be1801b3",
+      "pr": 14,
+      "merged": true,
+      "reachable": true
+    },
+    {
+      "name": "dot/browser-capture-scoped-evidence-dec18",
+      "sha": "426b5f5b597e5259a8c99f18da8bad7daa2d8a57",
+      "pr": 1,
+      "merged": true,
+      "reachable": true
+    },
+    {
+      "name": "dot/canonical-checkpoint-readback-v11-20261224",
+      "sha": "7b39c24e593330699e1ff432886012885f585bda",
+      "pr": 23,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/capture-launch-preservation-20261219",
+      "sha": "182b214ff9e8c23e3ba5444595a25fc0705e8236",
+      "pr": 5,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/cohort-receipt-v11-20261224",
+      "sha": "df02e3f1997647703d886f67a52319ae52dc73f7",
+      "pr": 21,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/domain-evidence-health-finance",
+      "sha": "6b16860726c5bae426b93c22795bb6604017571a",
+      "pr": 3,
+      "merged": true,
+      "reachable": true
+    },
+    {
+      "name": "dot/drb46-reference-identity-v11-20261224",
+      "sha": "0716869974fa6304d4fe95f23e465d7c83d67dca",
+      "pr": 20,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/fixture-runtime-bonsai-20261220",
+      "sha": "6f468853e8eafda9f9c0eaf105155912d3bc3570",
+      "pr": 11,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/frozen-tool-baseline-20261220",
+      "sha": "8679ebe3fc49ee492374d3b29ac55d3babf38af5",
+      "pr": 10,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-public-smol-metadata-20261224",
+      "sha": "fe9f7f96970ad026058d2b6a6fa36721a696b7f8",
+      "pr": 27,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-public-smol-metadata-cleanup-20261224",
+      "sha": "03b1c3a9b245ddeb7e4a1866e6cd0aadb461b56a",
+      "pr": 28,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-dev-eventlabel-20261224",
+      "sha": "c750db52c09488add4ec6d8bf56ff054e6f4c496",
+      "pr": 32,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-dev-origin-20261224",
+      "sha": "956e4b556c0d26cf134228f50a9781fb67fe6d70",
+      "pr": 31,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-dev-smoke-20261224",
+      "sha": "0c89fdfff7bef77fd35118ee32a5cb7a3f1c1713",
+      "pr": 29,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-dev-snappy-20261224",
+      "sha": "d6e300ef0ebc723d26a7c70f34276625c4098c64",
+      "pr": 30,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-grammar-dev-20261224",
+      "sha": "0f210b0463e8b0ac78d5577db669b3f72955e2e9",
+      "pr": 36,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-paired-capacity-20261224",
+      "sha": "cb9db0b362055344d1e90a4bbe46516f1ca9a226",
+      "pr": 34,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/hosted-smol-public-paired-dev-20261224",
+      "sha": "254d3fbcad64d8aa0028e5234287809268713ab8",
+      "pr": 33,
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "dot/intent-small8-public-baseline-20261224",
+      "sha": "bad4422346700e2355304e37a6c5f5e97df56867",
+      "pr": 24,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/leanrea-authorized-inspection-20261224",
+      "sha": "0dcda472a8b654a1ae1b41d3e980e52442a7dd72",
+      "pr": 26,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/native-measured-results-20261224",
+      "sha": "c959bd8ccc3a29c328e711ee1acc3178a6c68fe9",
+      "pr": 35,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/offline-capture-local-fixture-guard",
+      "sha": "7e43061a28a7b99050f8c77f5147798d645677e6",
+      "pr": 4,
+      "merged": true,
+      "reachable": true
+    },
+    {
+      "name": "dot/paired-action-dev-compiler-20261222",
+      "sha": "686c1f30b8e15752702d53bf91182ea5ded4b3d0",
+      "pr": 18,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/smol-native-receipt-inert-20261222",
+      "sha": "4b0f089afaa29f1657b4052f6b491a6cbbfcb337",
+      "pr": 19,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/typo-discovery-companion-v1-20261224",
+      "sha": "55a79d9797470d7431362171a468563a20e11d60",
+      "pr": 22,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/universal-foundation-20261220",
+      "sha": "9f75b3b65ae232d49bd4cd222e29e1b6a0f3fc64",
+      "pr": 9,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot/vm-skills-delivery-ledger",
+      "sha": "d2d5b76a0cda821f4b5e05af4e4a5e736870aeee",
+      "pr": 2,
+      "merged": true,
+      "reachable": true
+    },
+    {
+      "name": "dot-frozen-pilot-receipt-verifier-20261222",
+      "sha": "90990f45dd3bca8f2b907394ff863bc52128ea67",
+      "pr": 17,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "dot-upstream-audit-integration-20261222",
+      "sha": "0647baf72b658e3185a46cf0e8cab755832dfc20",
+      "pr": 16,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "feat/discovery-decision-lab",
+      "sha": "538fa8b89abcf60e6361a189323b76b29c8c751d",
+      "pr": 7,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "feat/portable-native-skill-kit-20261219",
+      "sha": "2ec6486f14754f63fa99975b820fae92b40d8bad",
+      "pr": 6,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "feat/restricted-host-evaluation",
+      "sha": "bb51b14d3d89bf1ab86ea5d816b709c8690860fe",
+      "pr": 12,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "feat/verify-release-before-build",
+      "sha": "8240408a6293907bf9b4cf55e715f73bce1e6891",
+      "pr": 13,
+      "merged": true,
+      "reachable": false
+    },
+    {
+      "name": "main",
+      "sha": "66edfc6a8b303995eecc4b90e871cd946ff36ca0",
+      "merged": false,
+      "reachable": true
+    },
+    {
+      "name": "research/upstream-ecosystem-audit",
+      "sha": "128c0fbb71f98ab9b39c02015a13d0cb008f8543",
+      "merged": false,
+      "reachable": false
+    },
+    {
+      "name": "review/bounded-typed-relations",
+      "sha": "e932169e85a5fae69ad8f8f4672bfe31d43a1048",
+      "pr": 15,
+      "merged": true,
+      "reachable": true
+    }
+  ],
+  "allPullRequests": [
+    {
+      "number": 37,
+      "head": "1cba4e22dfb9009d3ea892a8a66869fd3f220a23",
+      "ref": "docs/github-native-tools",
+      "merge": "85a2934c47dd1cbe3417996cc92f8122855e1254",
+      "merged": false,
+      "state": "open"
+    },
+    {
+      "number": 36,
+      "head": "0f210b0463e8b0ac78d5577db669b3f72955e2e9",
+      "ref": "dot/hosted-smol-public-grammar-dev-20261224",
+      "merge": "66edfc6a8b303995eecc4b90e871cd946ff36ca0",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 35,
+      "head": "c959bd8ccc3a29c328e711ee1acc3178a6c68fe9",
+      "ref": "dot/native-measured-results-20261224",
+      "merge": "4763e008685388eee7a8dfca3a30cc775f2ff8b0",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 34,
+      "head": "cb9db0b362055344d1e90a4bbe46516f1ca9a226",
+      "ref": "dot/hosted-smol-public-paired-capacity-20261224",
+      "merge": "79ed1d5dacbcdd0e0e037d5465b7928a8e547cd3",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 33,
+      "head": "254d3fbcad64d8aa0028e5234287809268713ab8",
+      "ref": "dot/hosted-smol-public-paired-dev-20261224",
+      "merge": null,
+      "merged": false,
+      "state": "closed"
+    },
+    {
+      "number": 32,
+      "head": "c750db52c09488add4ec6d8bf56ff054e6f4c496",
+      "ref": "dot/hosted-smol-public-dev-eventlabel-20261224",
+      "merge": "eeb9e0cf8ac51ff1962c4effe4b45956f028fcc1",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 31,
+      "head": "956e4b556c0d26cf134228f50a9781fb67fe6d70",
+      "ref": "dot/hosted-smol-public-dev-origin-20261224",
+      "merge": null,
+      "merged": false,
+      "state": "closed"
+    },
+    {
+      "number": 30,
+      "head": "d6e300ef0ebc723d26a7c70f34276625c4098c64",
+      "ref": "dot/hosted-smol-public-dev-snappy-20261224",
+      "merge": null,
+      "merged": false,
+      "state": "closed"
+    },
+    {
+      "number": 29,
+      "head": "0c89fdfff7bef77fd35118ee32a5cb7a3f1c1713",
+      "ref": "dot/hosted-smol-public-dev-smoke-20261224",
+      "merge": null,
+      "merged": false,
+      "state": "closed"
+    },
+    {
+      "number": 28,
+      "head": "03b1c3a9b245ddeb7e4a1866e6cd0aadb461b56a",
+      "ref": "dot/hosted-public-smol-metadata-cleanup-20261224",
+      "merge": "92a2a65cec881aae7a6653fb0225163d3c2d3862",
+      "merged": false,
+      "state": "closed"
+    },
+    {
+      "number": 27,
+      "head": "fe9f7f96970ad026058d2b6a6fa36721a696b7f8",
+      "ref": "dot/hosted-public-smol-metadata-20261224",
+      "merge": "385c33b255d77037ce3e3ec0117b5a75914a1bbb",
+      "merged": false,
+      "state": "closed"
+    },
+    {
+      "number": 26,
+      "head": "0dcda472a8b654a1ae1b41d3e980e52442a7dd72",
+      "ref": "dot/leanrea-authorized-inspection-20261224",
+      "merge": "368166b231797b436587c5ffa5423964e7e5e1d2",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 25,
+      "head": "c7f839d8bbfd789b537d0d3ac7d2622770054d6d",
+      "ref": "dot/archival-clip-receipt-20261224",
+      "merge": "e9aef3644f2d71342208a629d84936cf9606f32e",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 24,
+      "head": "bad4422346700e2355304e37a6c5f5e97df56867",
+      "ref": "dot/intent-small8-public-baseline-20261224",
+      "merge": "3c62baf59025e8463884d188890025d2eb0fe833",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 23,
+      "head": "7b39c24e593330699e1ff432886012885f585bda",
+      "ref": "dot/canonical-checkpoint-readback-v11-20261224",
+      "merge": "720a483b7a8d0320b319acc31e1f7dfb33057225",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 22,
+      "head": "55a79d9797470d7431362171a468563a20e11d60",
+      "ref": "dot/typo-discovery-companion-v1-20261224",
+      "merge": "7f9ef55ffacc1467edafdb3b3434710072242fb1",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 21,
+      "head": "df02e3f1997647703d886f67a52319ae52dc73f7",
+      "ref": "dot/cohort-receipt-v11-20261224",
+      "merge": "e6abaf34687b041785e7a098bd1b0fa70da607c8",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 20,
+      "head": "0716869974fa6304d4fe95f23e465d7c83d67dca",
+      "ref": "dot/drb46-reference-identity-v11-20261224",
+      "merge": "f5aeef4b89397e8dcc10721e9a0b05767ba77013",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 19,
+      "head": "4b0f089afaa29f1657b4052f6b491a6cbbfcb337",
+      "ref": "dot/smol-native-receipt-inert-20261222",
+      "merge": "d5bcdf09165788a4cd1f4c6da7e6b5b7cc26684e",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 18,
+      "head": "686c1f30b8e15752702d53bf91182ea5ded4b3d0",
+      "ref": "dot/paired-action-dev-compiler-20261222",
+      "merge": "623848c0c4fc626cab2b1af3b6e2b0d542dd7c27",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 17,
+      "head": "90990f45dd3bca8f2b907394ff863bc52128ea67",
+      "ref": "dot-frozen-pilot-receipt-verifier-20261222",
+      "merge": "64f48729dd074c81eeb32b12e9244b7030f28cbe",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 16,
+      "head": "0647baf72b658e3185a46cf0e8cab755832dfc20",
+      "ref": "dot-upstream-audit-integration-20261222",
+      "merge": "59e5cfd4a12e7c611dfae9471714391c1accf5e4",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 15,
+      "head": "e932169e85a5fae69ad8f8f4672bfe31d43a1048",
+      "ref": "review/bounded-typed-relations",
+      "merge": "b4eab98faf1cc005903a1cb430e15c3e8acb6e71",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 14,
+      "head": "d05bff83780732060237ec17f4f063a6be1801b3",
+      "ref": "dot/artifact-reference-audit",
+      "merge": "3a516a0a27ed6f7767b8dc4014e7554c5ac90af5",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 13,
+      "head": "8240408a6293907bf9b4cf55e715f73bce1e6891",
+      "ref": "feat/verify-release-before-build",
+      "merge": "486c86c6c576b9ece4fbe80907f47c0914854d3b",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 12,
+      "head": "bb51b14d3d89bf1ab86ea5d816b709c8690860fe",
+      "ref": "feat/restricted-host-evaluation",
+      "merge": "1d1ad910e049a7659341723b0e76d16f29a79872",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 11,
+      "head": "6f468853e8eafda9f9c0eaf105155912d3bc3570",
+      "ref": "dot/fixture-runtime-bonsai-20261220",
+      "merge": "e577cb505cce9a18a9ef6bd8e631193f7fd335ae",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 10,
+      "head": "8679ebe3fc49ee492374d3b29ac55d3babf38af5",
+      "ref": "dot/frozen-tool-baseline-20261220",
+      "merge": "72b89cd63f0c59f77fa1c736b126c9ed68dfcadf",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 9,
+      "head": "9f75b3b65ae232d49bd4cd222e29e1b6a0f3fc64",
+      "ref": "dot/universal-foundation-20261220",
+      "merge": "25eeee2a262eb3bb8cfc27588e9e683819ebe69c",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 8,
+      "head": "80e4d2d9e350242aaeab10be1c907d202c3418a3",
+      "ref": "dot/adoption-contract-20261220",
+      "merge": "d909f49c666a589342ec1d74a54d9645e80f49ac",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 7,
+      "head": "538fa8b89abcf60e6361a189323b76b29c8c751d",
+      "ref": "feat/discovery-decision-lab",
+      "merge": "912752ad5a33485cf9baef9349d69fc8db369d03",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 6,
+      "head": "2ec6486f14754f63fa99975b820fae92b40d8bad",
+      "ref": "feat/portable-native-skill-kit-20261219",
+      "merge": "3a9b5fed59f6a9af9464fb62a61df279702b274d",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 5,
+      "head": "182b214ff9e8c23e3ba5444595a25fc0705e8236",
+      "ref": "dot/capture-launch-preservation-20261219",
+      "merge": "e61233c22aca976708b4eea53ed6655312936a28",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 4,
+      "head": "7e43061a28a7b99050f8c77f5147798d645677e6",
+      "ref": "dot/offline-capture-local-fixture-guard",
+      "merge": "77a40d9e8dacd7e9dbe31d5d723061acb5d8f225",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 3,
+      "head": "6b16860726c5bae426b93c22795bb6604017571a",
+      "ref": "dot/domain-evidence-health-finance",
+      "merge": "27a913ebf0a5f6b02527c9e0a821638563dc78dd",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 2,
+      "head": "d2d5b76a0cda821f4b5e05af4e4a5e736870aeee",
+      "ref": "dot/vm-skills-delivery-ledger",
+      "merge": "562060f03b115dbbf70f1391220e95bf8096c3d9",
+      "merged": true,
+      "state": "closed"
+    },
+    {
+      "number": 1,
+      "head": "426b5f5b597e5259a8c99f18da8bad7daa2d8a57",
+      "ref": "dot/browser-capture-scoped-evidence-dec18",
+      "merge": "a8d6574c14183a5a2b46b7afde39cd9853d94f68",
+      "merged": true,
+      "state": "closed"
+    }
+  ],
+  "historicalTreeComparisons": [
+    {
+      "repo": "AgentTools",
+      "name": "dot/adoption-contract-20261220",
+      "head": "80e4d2d9e350242aaeab10be1c907d202c3418a3",
+      "merge": "d909f49c666a589342ec1d74a54d9645e80f49ac",
+      "pr": 8,
+      "headTree": "ba6b27a4135ab2c9b4f3f9745d18aade4091cb8e",
+      "mergeTree": "ba6b27a4135ab2c9b4f3f9745d18aade4091cb8e",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/archival-clip-receipt-20261224",
+      "head": "c7f839d8bbfd789b537d0d3ac7d2622770054d6d",
+      "merge": "e9aef3644f2d71342208a629d84936cf9606f32e",
+      "pr": 25,
+      "headTree": "b8a9a5206f4324e129f526de9f518af95a63829f",
+      "mergeTree": "b8a9a5206f4324e129f526de9f518af95a63829f",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/canonical-checkpoint-readback-v11-20261224",
+      "head": "7b39c24e593330699e1ff432886012885f585bda",
+      "merge": "720a483b7a8d0320b319acc31e1f7dfb33057225",
+      "pr": 23,
+      "headTree": "0df801fcc695f5fe3cb23aef797b51fef22b37c7",
+      "mergeTree": "0df801fcc695f5fe3cb23aef797b51fef22b37c7",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/capture-launch-preservation-20261219",
+      "head": "182b214ff9e8c23e3ba5444595a25fc0705e8236",
+      "merge": "e61233c22aca976708b4eea53ed6655312936a28",
+      "pr": 5,
+      "headTree": "dfc451ff848331bbf7adb22933324df3481376c7",
+      "mergeTree": "78c62cea8a257f73e44efc2491a4a897a2515948",
+      "match": false
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/cohort-receipt-v11-20261224",
+      "head": "df02e3f1997647703d886f67a52319ae52dc73f7",
+      "merge": "e6abaf34687b041785e7a098bd1b0fa70da607c8",
+      "pr": 21,
+      "headTree": "ec6c30b303e98cc75704ee5b06f7eb03da807b3c",
+      "mergeTree": "ec6c30b303e98cc75704ee5b06f7eb03da807b3c",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/drb46-reference-identity-v11-20261224",
+      "head": "0716869974fa6304d4fe95f23e465d7c83d67dca",
+      "merge": "f5aeef4b89397e8dcc10721e9a0b05767ba77013",
+      "pr": 20,
+      "headTree": "ff21ee4e65247f851034b8bb82ea9c60f21b7f70",
+      "mergeTree": "ff21ee4e65247f851034b8bb82ea9c60f21b7f70",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/fixture-runtime-bonsai-20261220",
+      "head": "6f468853e8eafda9f9c0eaf105155912d3bc3570",
+      "merge": "e577cb505cce9a18a9ef6bd8e631193f7fd335ae",
+      "pr": 11,
+      "headTree": "0349a957a8c9c15dabc8b92d80625a634e10f8ef",
+      "mergeTree": "0349a957a8c9c15dabc8b92d80625a634e10f8ef",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/frozen-tool-baseline-20261220",
+      "head": "8679ebe3fc49ee492374d3b29ac55d3babf38af5",
+      "merge": "72b89cd63f0c59f77fa1c736b126c9ed68dfcadf",
+      "pr": 10,
+      "headTree": "0c6796f65d78f7ae0b80a223e3274840d9393b16",
+      "mergeTree": "0c6796f65d78f7ae0b80a223e3274840d9393b16",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/hosted-smol-public-dev-eventlabel-20261224",
+      "head": "c750db52c09488add4ec6d8bf56ff054e6f4c496",
+      "merge": "eeb9e0cf8ac51ff1962c4effe4b45956f028fcc1",
+      "pr": 32,
+      "headTree": "562f064fb0f5c77a7ba16ce7da80096b20fc86b6",
+      "mergeTree": "562f064fb0f5c77a7ba16ce7da80096b20fc86b6",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/hosted-smol-public-grammar-dev-20261224",
+      "head": "0f210b0463e8b0ac78d5577db669b3f72955e2e9",
+      "merge": "66edfc6a8b303995eecc4b90e871cd946ff36ca0",
+      "pr": 36,
+      "headTree": "473cc6f06c761adeb7f71b1a6026f4471783fb0f",
+      "mergeTree": "473cc6f06c761adeb7f71b1a6026f4471783fb0f",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/hosted-smol-public-paired-capacity-20261224",
+      "head": "cb9db0b362055344d1e90a4bbe46516f1ca9a226",
+      "merge": "79ed1d5dacbcdd0e0e037d5465b7928a8e547cd3",
+      "pr": 34,
+      "headTree": "3ed23d75d8bcbdba785f467bab65817afbec5a4d",
+      "mergeTree": "3ed23d75d8bcbdba785f467bab65817afbec5a4d",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/intent-small8-public-baseline-20261224",
+      "head": "bad4422346700e2355304e37a6c5f5e97df56867",
+      "merge": "3c62baf59025e8463884d188890025d2eb0fe833",
+      "pr": 24,
+      "headTree": "e39b0ea3e6034f530ef3022fea4a7bbc3f5c4c13",
+      "mergeTree": "e39b0ea3e6034f530ef3022fea4a7bbc3f5c4c13",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/leanrea-authorized-inspection-20261224",
+      "head": "0dcda472a8b654a1ae1b41d3e980e52442a7dd72",
+      "merge": "368166b231797b436587c5ffa5423964e7e5e1d2",
+      "pr": 26,
+      "headTree": "aa8823fd01ae2fb783f1b7d40b4d52ce52eba747",
+      "mergeTree": "aa8823fd01ae2fb783f1b7d40b4d52ce52eba747",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/native-measured-results-20261224",
+      "head": "c959bd8ccc3a29c328e711ee1acc3178a6c68fe9",
+      "merge": "4763e008685388eee7a8dfca3a30cc775f2ff8b0",
+      "pr": 35,
+      "headTree": "a44dfce5a3565e9ff93cd518df353691b858688e",
+      "mergeTree": "a44dfce5a3565e9ff93cd518df353691b858688e",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/paired-action-dev-compiler-20261222",
+      "head": "686c1f30b8e15752702d53bf91182ea5ded4b3d0",
+      "merge": "623848c0c4fc626cab2b1af3b6e2b0d542dd7c27",
+      "pr": 18,
+      "headTree": "147270df49eaa071e74733331ea5c844170bb3a8",
+      "mergeTree": "147270df49eaa071e74733331ea5c844170bb3a8",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/smol-native-receipt-inert-20261222",
+      "head": "4b0f089afaa29f1657b4052f6b491a6cbbfcb337",
+      "merge": "d5bcdf09165788a4cd1f4c6da7e6b5b7cc26684e",
+      "pr": 19,
+      "headTree": "f39ce14f26076d70f3a868abea0c33fbf088300a",
+      "mergeTree": "f39ce14f26076d70f3a868abea0c33fbf088300a",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/typo-discovery-companion-v1-20261224",
+      "head": "55a79d9797470d7431362171a468563a20e11d60",
+      "merge": "7f9ef55ffacc1467edafdb3b3434710072242fb1",
+      "pr": 22,
+      "headTree": "ace45861dd1dc9598814a6d0e9d27951a2baa77e",
+      "mergeTree": "ace45861dd1dc9598814a6d0e9d27951a2baa77e",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot/universal-foundation-20261220",
+      "head": "9f75b3b65ae232d49bd4cd222e29e1b6a0f3fc64",
+      "merge": "25eeee2a262eb3bb8cfc27588e9e683819ebe69c",
+      "pr": 9,
+      "headTree": "bdfa1c9a5fa6a5972dbadbec18844360317ae70a",
+      "mergeTree": "bdfa1c9a5fa6a5972dbadbec18844360317ae70a",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot-frozen-pilot-receipt-verifier-20261222",
+      "head": "90990f45dd3bca8f2b907394ff863bc52128ea67",
+      "merge": "64f48729dd074c81eeb32b12e9244b7030f28cbe",
+      "pr": 17,
+      "headTree": "24d8310fd668afa7a00eb587f3338bf9e949449f",
+      "mergeTree": "24d8310fd668afa7a00eb587f3338bf9e949449f",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "dot-upstream-audit-integration-20261222",
+      "head": "0647baf72b658e3185a46cf0e8cab755832dfc20",
+      "merge": "59e5cfd4a12e7c611dfae9471714391c1accf5e4",
+      "pr": 16,
+      "headTree": "71ffc7bc5967a3e9a132f86fb89ece6987a1ffc5",
+      "mergeTree": "71ffc7bc5967a3e9a132f86fb89ece6987a1ffc5",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "feat/discovery-decision-lab",
+      "head": "538fa8b89abcf60e6361a189323b76b29c8c751d",
+      "merge": "912752ad5a33485cf9baef9349d69fc8db369d03",
+      "pr": 7,
+      "headTree": "363286aa5d95ba246538398425af98049876f699",
+      "mergeTree": "363286aa5d95ba246538398425af98049876f699",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "feat/portable-native-skill-kit-20261219",
+      "head": "2ec6486f14754f63fa99975b820fae92b40d8bad",
+      "merge": "3a9b5fed59f6a9af9464fb62a61df279702b274d",
+      "pr": 6,
+      "headTree": "4d7b4661d8d6a9bec7768f6d44be73d801697356",
+      "mergeTree": "4d7b4661d8d6a9bec7768f6d44be73d801697356",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "feat/restricted-host-evaluation",
+      "head": "bb51b14d3d89bf1ab86ea5d816b709c8690860fe",
+      "merge": "1d1ad910e049a7659341723b0e76d16f29a79872",
+      "pr": 12,
+      "headTree": "2c10ab734612e3cd59640355bc778619fab59486",
+      "mergeTree": "2c10ab734612e3cd59640355bc778619fab59486",
+      "match": true
+    },
+    {
+      "repo": "AgentTools",
+      "name": "feat/verify-release-before-build",
+      "head": "8240408a6293907bf9b4cf55e715f73bce1e6891",
+      "merge": "486c86c6c576b9ece4fbe80907f47c0914854d3b",
+      "pr": 13,
+      "headTree": "99a89b35cc68b1046bfe1b7c47325043f21f55dc",
+      "mergeTree": "99a89b35cc68b1046bfe1b7c47325043f21f55dc",
+      "match": true
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-No skills used. Offline shell commands in order, with heredoc bodies saved in their respective files.
-cat /tmp/trial; head -c 2500 /tmp/tasks.json
-tail -c +2501 /tmp/tasks.json; cat /tmp/input.csv
-mkdir -p /tmp/a
-cd /tmp/a
-cat > answers.json <<'EOF'
-cat > draw.py <<'PY'
-python3 draw.py
-cat > notes.txt <<'EOF'

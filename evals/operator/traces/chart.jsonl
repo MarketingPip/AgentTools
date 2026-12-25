@@ -1,8 +1,0 @@
-{"event": "selected", "guide_sha256": "78c13d4cfedd1d6189c5fd54a73cdd289a54e19adfe100eb7cd807a3eb2dfc99", "job": "chart", "reason": "Saved HTML and an explicit table recipe need only the standard library.", "skill": "web-table-chart"}
-{"available_mib": 4981, "event": "preflight", "job": "chart", "minimum_mib": 1}
-{"argv": ["python", "-I", "-S", "scripts/chart.py", "@out/chart"], "cwd": ".agents/skills/web-table-chart", "entry_sha256": "909b6225e916feb2ec3fd6699d052c259cbb15cde8fd04a9040cb2e4b3444ccb", "event": "start", "job": "chart"}
-{"code": 0, "elapsed_ms": 423, "event": "exit", "job": "chart", "stdout_sha256": "fa242c839efea2cb4d9c003c3d7d7db9050753a037a03227f220b35058276976"}
-{"bytes": 207, "event": "artifact", "job": "chart", "path": "chart/series.csv", "sha256": "a5bb30cf353e81aa3ca3809598df9566e974366ddc8d8c052b7760ca5e4d522a"}
-{"bytes": 2710, "event": "artifact", "job": "chart", "path": "chart/chart.svg", "sha256": "214004acf9e7fc801df941c3c7754b7ff3172142713830092697b0d1ae92df75"}
-{"bytes": 635, "event": "artifact", "job": "chart", "path": "chart/receipt.json", "sha256": "11ea9c0df7adba03571c042386ad5a70582ddb495c367d903696115948b0c5ef"}
-{"event": "passed", "job": "chart", "scope": "fixture match"}

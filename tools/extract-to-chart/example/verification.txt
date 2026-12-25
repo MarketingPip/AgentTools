@@ -1,5 +1,0 @@
-Negative check correctly rejected: expected one same-month year-over-year column
-Negative check correctly rejected: missing or invalid percentage for All items
-Independent source check passed: 5/5 values, headers, periods, row IDs, snapshot hash; PNG reopened at 1568x680.
-6495e2e3d252585776087fa24d7fb065f101736ac77d3d3a439c98f0e103b098 source-linked.csv
-ceded7f19262047d5c473196d3a21b64f9733d773a2ece7ed6fe0f02647c4e23 render/chart.png

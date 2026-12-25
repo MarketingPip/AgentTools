@@ -1,7 +1,0 @@
-{
-  "android_sdk_missing": {
-    "passed": true,
-    "expected": "nonzero exit and a failed JSON report",
-    "observed": "nonzero exit and a failed JSON report"
-  }
-}

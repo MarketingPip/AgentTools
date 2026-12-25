@@ -1,7 +1,0 @@
-{"event": "selected", "guide_sha256": "07597de169718756b7e00e69a8af3345685b73469bd0bfb8f241cd2d040a40bc", "job": "video", "reason": "A reviewed packet can be narrated locally without another search.", "skill": "dossier-video"}
-{"available_mib": 4981, "event": "preflight", "job": "video", "minimum_mib": 64}
-{"argv": ["python", "-B", "scripts/render.py", "assets/web.json", "@out/video"], "cwd": ".agents/skills/dossier-video", "entry_sha256": "2fe3ce3047e421f25ed6feac96cdcbf0587ee13fbd1b1a55990322464eb0c3fa", "event": "start", "job": "video"}
-{"code": 0, "elapsed_ms": 23595, "event": "exit", "job": "video", "stdout_sha256": "4b959ff1a8a8ca2ac224c1edef7b61b1f9abe748abe82e60e02fccd8206e3241"}
-{"bytes": 941659, "event": "artifact", "job": "video", "path": "video/preview.mp4", "sha256": "0c739c01da37fd8044a4e982fca813cba9c423a7f3f0946c0e3a4dc91a215790"}
-{"bytes": 1874, "event": "artifact", "job": "video", "path": "video/dossier.json", "sha256": "26c0b09415abad64de433611a35b8ac9b7bd2be43c93eb75a9b6bf471e6e3877"}
-{"event": "passed", "job": "video", "scope": "stream decode"}
