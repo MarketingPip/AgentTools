@@ -1,0 +1,4888 @@
+{
+  "files": [
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/README.md",
+      "rights": "unknown",
+      "sha": "df2230107361386dcdaea8c5715666a4295d698b",
+      "size": 4989
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/agent-operator/SKILL.md",
+      "rights": "unknown",
+      "sha": "abb3f5f092a261a988c26710122948dcc5ed0ae3",
+      "size": 3457
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/agent-operator/assets-policy.txt",
+      "rights": "unknown",
+      "sha": "e668219ef8fcda2d41438fcde6f2eb07239aa45b",
+      "size": 716
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/agent-operator/scripts/replay.py",
+      "rights": "unknown",
+      "sha": "664297657e213da716564dd91992673ce5f31c33",
+      "size": 4437
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/artifact-reference-research/SKILL.md",
+      "rights": "unknown",
+      "sha": "ecb1ba307fb47bf279f926f652b729964dbf340e",
+      "size": 1940
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-reviewer/SKILL.md",
+      "rights": "unknown",
+      "sha": "7ad3882ba35793ac90bb33531dc109669117c4e4",
+      "size": 3991
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-reviewer/example/replay.mjs",
+      "rights": "unknown",
+      "sha": "4390eab8849c328e5983cc6ac23e81f1c6189c5b",
+      "size": 907
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-reviewer/example/trace.jsonl",
+      "rights": "unknown",
+      "sha": "28f5232867978504be440214a82ec7f133d8cedf",
+      "size": 457
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-reviewer/scripts/review.mjs",
+      "rights": "unknown",
+      "sha": "bb80d18b74090c7fdb8eaea37aae8169aab47381",
+      "size": 4515
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-reviewer/scripts/test.mjs",
+      "rights": "unknown",
+      "sha": "c28c7b329f8bbcb4a8ebd52ec023aaad67a4beaa",
+      "size": 2636
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-task-loop/SKILL.md",
+      "rights": "unknown",
+      "sha": "bf7c709d110277d62ea07a239996dd88a7a2c229",
+      "size": 1334
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-task-loop/assets/example-ledger.json",
+      "rights": "unknown",
+      "sha": "7734029b3d2b6253c5542fc0c0943197f32782bb",
+      "size": 242
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/bounded-task-loop/scripts/gate.py",
+      "rights": "unknown",
+      "sha": "86298a333a84c786fc10f737cc9146ee83bd6593",
+      "size": 1705
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/browser-user-journeys/SKILL.md",
+      "rights": "unknown",
+      "sha": "766e07f66c5b6ce09d5d0f0f2a2d055049b3227b",
+      "size": 1994
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/browser-user-journeys/assets/personas.feature",
+      "rights": "unknown",
+      "sha": "9263f43a8dbc151004b1ba4e400bb5bf1a8947b9",
+      "size": 541
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/capability-inventory/SKILL.md",
+      "rights": "unknown",
+      "sha": "aafa7f94075d0e00a8e9cb2275de3b33f4ff0797",
+      "size": 1823
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/SKILL.md",
+      "rights": "unknown",
+      "sha": "d52a2bca2a0a97a500ce2f57cc0d12e1c1cd5280",
+      "size": 1353
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/references/browser-smoke.md",
+      "rights": "unknown",
+      "sha": "16bb3f20400ae09f6fd8cd610036c1772e62f33a",
+      "size": 979
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/references/runner-selection.md",
+      "rights": "unknown",
+      "sha": "395193c465eef25dd5fa8c3c84ff284b24f77c25",
+      "size": 2828
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/references/verification.md",
+      "rights": "unknown",
+      "sha": "b594c33171b8e0140a22117936eb7e8e32e2e8fb",
+      "size": 441
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/scripts/browser/fixture.html",
+      "rights": "unknown",
+      "sha": "bfb4196dc84c268c3b2026c483a6134905e2762a",
+      "size": 1386
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/scripts/browser/package-lock.json",
+      "rights": "unknown",
+      "sha": "86693bcebb37a72cd5faf96348fc310d0405ee30",
+      "size": 1158
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/scripts/browser/package.json",
+      "rights": "unknown",
+      "sha": "73e03155b195722804a2871bb4b9a89b9586a695",
+      "size": 152
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/scripts/browser/run-local.sh",
+      "rights": "unknown",
+      "sha": "82852056b280699772f076472bab81f98ba837f6",
+      "size": 663
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/scripts/browser/smoke.mjs",
+      "rights": "unknown",
+      "sha": "67e54c56a13918fe99f552069f3042e279dbfbaf",
+      "size": 4031
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/coding-agent-device-qa/scripts/host-preflight.sh",
+      "rights": "unknown",
+      "sha": "cbf76554ea690e55d35269c64ea1b59b1aa2a2d4",
+      "size": 742
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/connector-routing/SKILL.md",
+      "rights": "unknown",
+      "sha": "b5dea99162615ddf9161aff839ea3bc612163a0b",
+      "size": 2037
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/connector-routing/scripts/choose.py",
+      "rights": "unknown",
+      "sha": "4905ea62f9bfe2ea0cd82f7d183f5e6cba22313e",
+      "size": 2551
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/decision-lab/SKILL.md",
+      "rights": "unknown",
+      "sha": "400c2cb63275c4d4b162366a760558c42a25db4d",
+      "size": 2545
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/decision-lab/assets/methods.md",
+      "rights": "unknown",
+      "sha": "53b60e2b9847d36951455769355c882270cfd064",
+      "size": 4170
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/decision-lab/assets/plans.json",
+      "rights": "unknown",
+      "sha": "9c7aa6ea25767feb449cefe5357838429cd6d262",
+      "size": 560
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/decision-lab/assets/update.json",
+      "rights": "unknown",
+      "sha": "a827f4d15a1f18265f7905d302d6bc50ef41441e",
+      "size": 63
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/decision-lab/scripts/decide.py",
+      "rights": "unknown",
+      "sha": "44382ced540a45cbb587338199cd06585aca74f8",
+      "size": 2642
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/document-export/SKILL.md",
+      "rights": "unknown",
+      "sha": "cc5d76a87c1b5a8209679d428953c314405303d6",
+      "size": 3057
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/document-export/assets/brief.md",
+      "rights": "unknown",
+      "sha": "65a4aca8a67177cf6de3a53d7680ffcc36fd493b",
+      "size": 835
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/document-export/scripts/export.py",
+      "rights": "unknown",
+      "sha": "69bf2576a308d5fdcc1dd8f0ab7e0e4333162c00",
+      "size": 4689
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/document-export/scripts/test_export.py",
+      "rights": "unknown",
+      "sha": "3f3932d03d54e6bd1820ba0021bc15ab3ba6e8f7",
+      "size": 2343
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/dossier-video/SKILL.md",
+      "rights": "unknown",
+      "sha": "55cf82c650b285719d970d5d321e7a4fa56a499b",
+      "size": 2994
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/dossier-video/assets/web.json",
+      "rights": "unknown",
+      "sha": "421515fa333293d50f238c6dce1441f5d01b48dd",
+      "size": 1752
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/dossier-video/scripts/render.py",
+      "rights": "unknown",
+      "sha": "5c93a850393f149a543433c6c932f078870f32aa",
+      "size": 5330
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/dossier-video/scripts/test_render.py",
+      "rights": "unknown",
+      "sha": "3da4bf4e110710caef8077acce5dcce52f2602ec",
+      "size": 1091
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/evidence-review/SKILL.md",
+      "rights": "unknown",
+      "sha": "447bac1bd3f6b2c2ef0406acbb0027c924da1b66",
+      "size": 3826
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/evidence-review/assets/bowling.jsonl",
+      "rights": "unknown",
+      "sha": "7477c5a4ea05206769f24f5e7a48a61c96c6aa66",
+      "size": 705
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/evidence-review/assets/cases.md",
+      "rights": "unknown",
+      "sha": "0a2a1c23d89a89c476bf5553a2447d134a764201",
+      "size": 5656
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/evidence-review/assets/chart.jsonl",
+      "rights": "unknown",
+      "sha": "7239a4876cb52752ae2d7e627d96f8a9e0683818",
+      "size": 1225
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/evidence-review/assets/video.jsonl",
+      "rights": "unknown",
+      "sha": "5a8e2eb264d07d6e4d0329a05db9de8523b4650a",
+      "size": 409
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/extract-to-chart/SKILL.md",
+      "rights": "unknown",
+      "sha": "95066c052b3b87021aa9a4b974eefceec3198231",
+      "size": 1769
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/fetch-workbench/SKILL.md",
+      "rights": "unknown",
+      "sha": "362fd2f60ff9258a83082a752df22c069843fe1e",
+      "size": 5110
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/fetch-workbench/scripts/demo.mjs",
+      "rights": "unknown",
+      "sha": "48da71a6c3cef5f18378d7d7ad1ce8e8ba1bbd39",
+      "size": 413
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/fetch-workbench/scripts/route.mjs",
+      "rights": "unknown",
+      "sha": "1c43605e449d1e54a830aaf3f5b6605a5607c664",
+      "size": 1042
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/fetch-workbench/scripts/test.mjs",
+      "rights": "unknown",
+      "sha": "62f3e90e4c760d37e3a991636a68dd1b4185cc1c",
+      "size": 4133
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/fetch-workbench/scripts/workbench.mjs",
+      "rights": "unknown",
+      "sha": "88ed7d4b78dff57d3a11ae91ca0ff635bb6c6673",
+      "size": 3838
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/finance-data-evidence/SKILL.md",
+      "rights": "unknown",
+      "sha": "4f64433cbbe7edefd16ad53ceb301e91237348cc",
+      "size": 2410
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/game-studio-qa/SKILL.md",
+      "rights": "unknown",
+      "sha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+      "size": 1871
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/health-recall-evidence/SKILL.md",
+      "rights": "unknown",
+      "sha": "21b499f0d9ad9924acb21874368a26ee614433f0",
+      "size": 2613
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/health-recall-evidence/scripts/check.py",
+      "rights": "unknown",
+      "sha": "e2269cee39864b35410dde54e6537cff93da92f3",
+      "size": 7761
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/native-capability-map/SKILL.md",
+      "rights": "unknown",
+      "sha": "68c622f953d9e8294a506d86b4e267c8d0a46d3f",
+      "size": 3778
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/native-capability-map/references/hosted.md",
+      "rights": "unknown",
+      "sha": "05d4e5bd8c0dfd2000cc6e2a9ba3db17df2099b7",
+      "size": 3649
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/native-capability-map/references/local.md",
+      "rights": "unknown",
+      "sha": "863de26c16a7574370a624fe6eb1f0a9a5ebd623",
+      "size": 2986
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/native-capability-map/references/session.json",
+      "rights": "unknown",
+      "sha": "149a36ab18036da3bd7305de46b6058e0384843f",
+      "size": 1481
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/native-capability-map/scripts/inventory.py",
+      "rights": "unknown",
+      "sha": "4912e28e90076a758cfdca7236951389235e416b",
+      "size": 1457
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/native-capability-map/scripts/test_inventory.py",
+      "rights": "unknown",
+      "sha": "5f67bad49a26310e13e36b15f615005479d9fba6",
+      "size": 2085
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/production-studio/SKILL.md",
+      "rights": "unknown",
+      "sha": "3f3a7d31b69719d58af89907ddca240998386062",
+      "size": 2348
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/production-studio/references/production-manifest.md",
+      "rights": "unknown",
+      "sha": "2ff29ce98e038eeb4de6dd6b2e3779811727c346",
+      "size": 853
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/production-studio/references/shot-routing.md",
+      "rights": "unknown",
+      "sha": "dbe10412e5cd548c58cecbf84720f256c0f0143c",
+      "size": 2080
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/reasoning-checks/SKILL.md",
+      "rights": "unknown",
+      "sha": "2c2a89ce045a6a1efc4912f05ab15bf1d46ed7fd",
+      "size": 1476
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/skill-discovery/SKILL.md",
+      "rights": "unknown",
+      "sha": "54509f93920edd0da8ef0f2258dfd3d571b07c77",
+      "size": 4647
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/skill-discovery/assets/openclaw.json",
+      "rights": "unknown",
+      "sha": "71f8961102364517ce76fa24c8316c351d9d80ea",
+      "size": 1341
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/skill-discovery/assets/sources.json",
+      "rights": "unknown",
+      "sha": "c2c9242882a3bce730bd5a88ac5e197388260f50",
+      "size": 66448
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/skill-discovery/scripts/find.py",
+      "rights": "unknown",
+      "sha": "ed2ee98d9f20a5e63756d05aa3f91e9a249d3a0e",
+      "size": 10035
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/skill-portability-audit/SKILL.md",
+      "rights": "unknown",
+      "sha": "8a4807a058aad9d7b8adb102c94801a78b3d32c1",
+      "size": 1376
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/source-research-workflow/SKILL.md",
+      "rights": "unknown",
+      "sha": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c",
+      "size": 2035
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/source-research-workflow/assets/claim-ledger.md",
+      "rights": "unknown",
+      "sha": "347d32ee09da6aa51a849d0b6c46eeea7fc9d9f6",
+      "size": 339
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/source-research-workflow/assets/dossier.md",
+      "rights": "unknown",
+      "sha": "8982e2964a22a51a13be852f0a76c854d8d7db52",
+      "size": 990
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/source-research-workflow/references/runbook.md",
+      "rights": "unknown",
+      "sha": "9d6552a2238dc7d7f98c33302fa1f3e2d80eb7be",
+      "size": 5909
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/spec-driven-tdd/SKILL.md",
+      "rights": "unknown",
+      "sha": "21cc8ba2c118372568cd90dfdea4303cde99073b",
+      "size": 1620
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/spec-driven-tdd/assets/restore-project.feature",
+      "rights": "unknown",
+      "sha": "0168c3b76b97dd4365296981a2576da07328421b",
+      "size": 547
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/SKILL.md",
+      "rights": "unknown",
+      "sha": "09f9fcc33de9dc8bf6b26c2f803dc42389b5635a",
+      "size": 2888
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/assets/motion-template.json",
+      "rights": "unknown",
+      "sha": "469428506e47ecc2c481ccf0e565355338d5aab4",
+      "size": 736
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/references/chase.md",
+      "rights": "unknown",
+      "sha": "2f551e6b67e0ea772be8379a63e0f9ae09e4f8e8",
+      "size": 1362
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/references/fixture-frame-hashes.json",
+      "rights": "unknown",
+      "sha": "61b6fe997a41337685b1557fb9478194428cb857",
+      "size": 1985
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/references/verification.md",
+      "rights": "unknown",
+      "sha": "553bcc781aadbe66da376e27b0b7293f0c931039",
+      "size": 534
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/scripts/compose.py",
+      "rights": "unknown",
+      "sha": "ec2a593002093b4bea9da20fe845b1e531f7843e",
+      "size": 4281
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/scripts/example_project.py",
+      "rights": "unknown",
+      "sha": "2768db0581b487b92dcc22ed422d14f0a1e7d61a",
+      "size": 1448
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/still-to-animation/scripts/self_test.py",
+      "rights": "unknown",
+      "sha": "981ebf7b8c99646fe156a68e780c9e0ee36d533e",
+      "size": 1830
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/table-to-office/SKILL.md",
+      "rights": "unknown",
+      "sha": "419b0086b14388644777b15aba3333b7343d5a83",
+      "size": 1752
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/table-to-office/assets/demo.csv",
+      "rights": "unknown",
+      "sha": "89bb97589e119d77716c70794445c50c9a24b6b6",
+      "size": 78
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/table-to-office/scripts/build.py",
+      "rights": "unknown",
+      "sha": "8622b9beeb2103dea34cc9abe5ebb4f67fe71c35",
+      "size": 4583
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/table-to-office/scripts/test_build.py",
+      "rights": "unknown",
+      "sha": "2052b11812e4b8788e4e77d707b6a413e4713081",
+      "size": 856
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/task-memory/SKILL.md",
+      "rights": "unknown",
+      "sha": "fa4ff3a4b55d30950fa565503806c9026f48c4ae",
+      "size": 4246
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/task-memory/assets/cases.json",
+      "rights": "unknown",
+      "sha": "da8fb7369ff5b659a01041fe7378473c360ea92a",
+      "size": 1473
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/task-memory/assets/results.json",
+      "rights": "unknown",
+      "sha": "4895b99c0b0e5910ee4429b1b45c4a84e6dc3adf",
+      "size": 2319
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/task-memory/scripts/benchmark.py",
+      "rights": "unknown",
+      "sha": "6832475a9bac6b3f947442cea24eec4c66f7467b",
+      "size": 1337
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/task-memory/scripts/memory.py",
+      "rights": "unknown",
+      "sha": "5a39ef9dc9727de1a32e6e25b004eaa8cf3cdb37",
+      "size": 4542
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/task-memory/scripts/test_memory.py",
+      "rights": "unknown",
+      "sha": "7d8715663fcbb88768f1aa72d2fc0dc2fe7e4231",
+      "size": 2253
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/SKILL.md",
+      "rights": "unknown",
+      "sha": "7489771d06459e3ff3dbfd01d3e65f68770a9be0",
+      "size": 3278
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/assets/recipe.json",
+      "rights": "unknown",
+      "sha": "831b808ef26dcc43fe18319aad96e1f7ffdd77d9",
+      "size": 384
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/assets/sample.html.txt",
+      "rights": "unknown",
+      "sha": "1bcdab2377f329084a438f8b64c35249a65196fa",
+      "size": 6855
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/assets/source.json",
+      "rights": "unknown",
+      "sha": "95f0fceb594116f69fe52ee98622b42478ff56cd",
+      "size": 543
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/example/chart.svg",
+      "rights": "unknown",
+      "sha": "f74dd78b29b9a515009a87bdc4ac327c445f04ef",
+      "size": 2710
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/example/receipt.json",
+      "rights": "unknown",
+      "sha": "d4f25493020fde21e19783e585a9479e2fac1422",
+      "size": 635
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/example/series.csv",
+      "rights": "unknown",
+      "sha": "acb6e62b0215cf323463e80669586568a54a126b",
+      "size": 207
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/scripts/chart.py",
+      "rights": "unknown",
+      "sha": "fbecb06ad3ef434f47d5cad8f94e80fc58bb2054",
+      "size": 6675
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/web-table-chart/scripts/test_chart.py",
+      "rights": "unknown",
+      "sha": "3d433ca7fb048b7c3f71e24ea02e82d5c22e2547",
+      "size": 2315
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/work-coordinator/SKILL.md",
+      "rights": "unknown",
+      "sha": "e88f2a0b6db69d4cc326aa3aa92e594d78eb0668",
+      "size": 1378
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/work-coordinator/assets/brief.md",
+      "rights": "unknown",
+      "sha": "f618e91b5e11343f8d17c6772f79f6d2b5800381",
+      "size": 550
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/writing-workbench/SKILL.md",
+      "rights": "unknown",
+      "sha": "ae8408942fb3f7cce650e4ce1ded636100268865",
+      "size": 1016
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".agents/skills/writing-workbench/assets/draft-brief.md",
+      "rights": "unknown",
+      "sha": "16ff27ea2f702618f8adb009a5d90f8a700c9cea",
+      "size": 306
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".github/workflows/hosted-smol-public-dev-smoke.yml",
+      "rights": "unknown",
+      "sha": "1493065ff76dacf98c091a1da4eb9304dbfd14e3",
+      "size": 3954
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".github/workflows/hosted-smol-public-grammar-dev.yml",
+      "rights": "unknown",
+      "sha": "b2bea07f3558dd85d615379a32d85e19a2fa445b",
+      "size": 4207
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".github/workflows/hosted-smol-public-paired-dev.yml",
+      "rights": "unknown",
+      "sha": "7f03a5c6496b3480f9f220643038e40a243417cf",
+      "size": 4188
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".github/workflows/verify-browser-capture.yml",
+      "rights": "unknown",
+      "sha": "0f41cebe98c0e6e399e7490205a89bba621d2fcd",
+      "size": 1853
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".github/workflows/verify.yml",
+      "rights": "unknown",
+      "sha": "39913a4b799bd610358dad739e5fa0351d527e63",
+      "size": 6134
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": ".gitignore",
+      "rights": "unknown",
+      "sha": "4b87451ec13988bd2a2d05dc665ab703b3dab488",
+      "size": 101
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "AGENTS.md",
+      "rights": "unknown",
+      "sha": "a45e9599c8011ee86f6406f17433464f8804b587",
+      "size": 5060
+    },
+    {
+      "evidence": null,
+      "group": "supplied-input-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "EDrdG7LnuLR5qd7I-grok-workspace.zip",
+      "rights": "unknown",
+      "sha": "4a6222342234c4a6594b5c03952bc6ccb1315403",
+      "size": 321363
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "LICENSE",
+      "rights": "unknown",
+      "sha": "dfe728fe0efb86d53bd604d61a4f0a24f5c9a437",
+      "size": 1069
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "README.md",
+      "rights": "unknown",
+      "sha": "79af3fe8a49c76443048d451d2f21a1fbbbfab0e",
+      "size": 5911
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "RUN-ANY-TASK.md",
+      "rights": "unknown",
+      "sha": "20bfa670cf13613712cae2264f325640c765bc9b",
+      "size": 5981
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "SETUP.md",
+      "rights": "unknown",
+      "sha": "7b9ff77b6f0d9d579a35e138ecc0297c644e33cd",
+      "size": 2966
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "START-HERE.md",
+      "rights": "unknown",
+      "sha": "150f56e8074f515912df60364291b4a131c7c399",
+      "size": 4453
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "THIRD-PARTY-NOTICES.md",
+      "rights": "unknown",
+      "sha": "2c3c28decaef6bc07517eae86a6ce8849e415e6b",
+      "size": 2033
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/README.md",
+      "rights": "unknown",
+      "sha": "a4e1fc2ca81b086f916839c28a2fe3d1002c05fa",
+      "size": 4386
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/build/README.md",
+      "rights": "unknown",
+      "sha": "e9d87905d46f4a04286cfd2183a6a33caa8958c4",
+      "size": 2847
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/build/browser.mjs",
+      "rights": "unknown",
+      "sha": "d0f8b613ff713d7f46d3fbaa916472d8985a1ce8",
+      "size": 2255
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/build/handlers.mjs",
+      "rights": "unknown",
+      "sha": "77c5e9c11b41ec35c3cd001e9636040f4cf2b3eb",
+      "size": 1872
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/build/index.html",
+      "rights": "unknown",
+      "sha": "8d77f30fb0672a84f470996f8eda4ca1abc17d76",
+      "size": 2734
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/build/receipt.jsonl",
+      "rights": "unknown",
+      "sha": "f67342cc260e6c02a31d4907ac4c32de7d3ee361",
+      "size": 902
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/build/replay.py",
+      "rights": "unknown",
+      "sha": "84ec46d679ba4b063f401c68363740b37ff8905f",
+      "size": 2002
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/design/README.md",
+      "rights": "unknown",
+      "sha": "e0f501596e4c72acea082d0bb3a72f750576ae02",
+      "size": 3636
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/design/after.html",
+      "rights": "unknown",
+      "sha": "a80f51c82450a0527324bc5b816e065bdaf12d56",
+      "size": 2834
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/design/before.html",
+      "rights": "unknown",
+      "sha": "8577aa8f36c456ea48f07af96ba10c65d7a6f9df",
+      "size": 309
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/design/browser.mjs",
+      "rights": "unknown",
+      "sha": "c9f30f5d06b2cef9eea1ac507c5889ff7813ca96",
+      "size": 1514
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/design/result.json",
+      "rights": "unknown",
+      "sha": "d9a48984a84601587b342676a5655982de54c0e2",
+      "size": 498
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/design/verify.py",
+      "rights": "unknown",
+      "sha": "145d47068bed1e135397991541b7898fc372a43c",
+      "size": 3169
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/kimi/README.md",
+      "rights": "unknown",
+      "sha": "e2672c090c419163ebe2f5f2e9238afe13ba612d",
+      "size": 3618
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/kimi/adapter.mjs",
+      "rights": "unknown",
+      "sha": "c424ad9d3b737eccc828cfa8311880502f35e5f0",
+      "size": 3949
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/kimi/demo.mjs",
+      "rights": "unknown",
+      "sha": "77bcf4e0235c99b3a34bceb9e3db95af9b80b486",
+      "size": 235
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/kimi/integration.test.mjs",
+      "rights": "unknown",
+      "sha": "06dfc8bc5bede4fba5b1f6226d71490deb423d32",
+      "size": 2100
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/kimi/run.py",
+      "rights": "unknown",
+      "sha": "c9c17581f4e85bc2ebf5ba3fcaf304f0bedad0f9",
+      "size": 2048
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/kimi/trace.jsonl",
+      "rights": "unknown",
+      "sha": "7b0606338340bb071dee8cd1c2008acd79ce015d",
+      "size": 1120
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/packages.json",
+      "rights": "unknown",
+      "sha": "8739ed2f64dc60315876d2fd0c9e2e3405fa669a",
+      "size": 3945
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/packages.py",
+      "rights": "unknown",
+      "sha": "e7774a1923c3f542807622a4d98d3b8cbeb02743",
+      "size": 4136
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "agents/test_packages.py",
+      "rights": "unknown",
+      "sha": "bf1755bf1b1b40c233cc9c1d5e92c683ace5725e",
+      "size": 1823
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/connector-research.md",
+      "rights": "unknown",
+      "sha": "88faeffaf2f1703f77b904c59d063ead003186d3",
+      "size": 10194
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/delivery-ledger.md",
+      "rights": "unknown",
+      "sha": "efe32f34c4c78cb665cf0ab440e594c75e72bf7e",
+      "size": 10417
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/device-runner-strategy.md",
+      "rights": "unknown",
+      "sha": "baea7f51ba6b2ceb32862142407fef071915f163",
+      "size": 7206
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/find-skills.md",
+      "rights": "unknown",
+      "sha": "b5d87c699c356a417eada73b1793f5b766208f02",
+      "size": 2169
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/frozen-weight-agents.md",
+      "rights": "unknown",
+      "sha": "f3dc0d271db63fc8e4094787be54b6e6ed4b4e48",
+      "size": 3081
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/host-skill-adapters.md",
+      "rights": "unknown",
+      "sha": "6e50a8903e52837d1371fb65810bc98cb849361b",
+      "size": 3282
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/limited-hosts.md",
+      "rights": "unknown",
+      "sha": "b97f13ee95297bc26f6961e7af24d9c44779c129",
+      "size": 5116
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/memory-and-workers.md",
+      "rights": "unknown",
+      "sha": "27e693174103ed297c03ce8875df582df53cceba",
+      "size": 3079
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/native-discovery/native-discovery-20261225.json",
+      "rights": "unknown",
+      "sha": "586a8d9b7d4b36d00cf16901aa7037c623683505",
+      "size": 7216
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/native-discovery/native-discovery-probe.py",
+      "rights": "unknown",
+      "sha": "0e0b1fb046010c1a4bd606839bdd98ebe7b822d3",
+      "size": 8953
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/native-discovery/native-discovery.md",
+      "rights": "unknown",
+      "sha": "d90dfd1f16a48bc1519f70bb8d1726421645edaa",
+      "size": 5768
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/native-discovery/native-fixture-roster.json",
+      "rights": "unknown",
+      "sha": "0bb6d20e7c46c8bb0b96475b8dad4b4cacc4e3c2",
+      "size": 15844
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/native-skills.md",
+      "rights": "unknown",
+      "sha": "3aa2b012d06f5a39d62dff6b390873c505cb2f2b",
+      "size": 3530
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/project-index.md",
+      "rights": "unknown",
+      "sha": "6db12a792f8439e8cc62e3e619c37e78a3fa5cd7",
+      "size": 1365
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/astra-openai-pins.json",
+      "rights": "unknown",
+      "sha": "5edf1cbd71d0ff214ec3535bfc73f59ef185bb2e",
+      "size": 3520
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/astra-openai.md",
+      "rights": "unknown",
+      "sha": "f7f3c8b1b3c94019c80edd60d202ab55f70967d4",
+      "size": 5864
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/unkernel.md",
+      "rights": "unknown",
+      "sha": "8a14e5d600533533bb808f9288a0af54e2b7e0e2",
+      "size": 2737
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream-ecosystem-audit.md",
+      "rights": "unknown",
+      "sha": "90feba8d57d783fbf929bf15f24b3bb74ccaa533",
+      "size": 4708
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/additional-candidates.md",
+      "rights": "unknown",
+      "sha": "c1674214a5571da27b68e81926f0af133644279a",
+      "size": 7669
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/astra.md",
+      "rights": "unknown",
+      "sha": "d5e9307b51482ec102c3c2d471b8f120a25c4615",
+      "size": 32596
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/creative.json",
+      "rights": "unknown",
+      "sha": "f1e0dd349f9d268dc6829474bc6ba46610608a36",
+      "size": 20535
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/memory-and-inference.json",
+      "rights": "unknown",
+      "sha": "2bd86efde534625084ae7835bcdfd0cf5626ba53",
+      "size": 31872
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/memory-extra-pins.tsv",
+      "rights": "unknown",
+      "sha": "2557b46d7fea9d953cfcc8d22e5a4cf47cef5ef6",
+      "size": 12408
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/memory-inference.md",
+      "rights": "unknown",
+      "sha": "7d7e11169430538ed87dd25fe145c7ba7e02f737",
+      "size": 31864
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/openai.md",
+      "rights": "unknown",
+      "sha": "ba8f05ef2a6dfe956d39c055fcc4e4483326fd8d",
+      "size": 26206
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/registry.json",
+      "rights": "unknown",
+      "sha": "feffb94db1735da4ca8770a849edb9aa503161b3",
+      "size": 3738
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/runtime.json",
+      "rights": "unknown",
+      "sha": "b29205eacb356d9ca8691371201ad29fb3eab112",
+      "size": 31222
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/runtimes.md",
+      "rights": "unknown",
+      "sha": "359f652ab77ea6eecba155fdc6f95e8b90b08834",
+      "size": 27039
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/skills-and-dev.json",
+      "rights": "unknown",
+      "sha": "e4da95426a7e388eace87f207caaa05c80763729",
+      "size": 56467
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/skills-device-qa.md",
+      "rights": "unknown",
+      "sha": "f78edd49c2b080035815c64a1ad6ca820fb22a93",
+      "size": 41039
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/studio.md",
+      "rights": "unknown",
+      "sha": "9001ffc6e3afa376a27c98a1586857790e98c724",
+      "size": 26949
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/topic-discovery.json",
+      "rights": "unknown",
+      "sha": "28ea651328be9cc0d481e11e23b17256b2e5916d",
+      "size": 42697
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/research/upstream/workflows-and-platforms.json",
+      "rights": "unknown",
+      "sha": "0232deda6ab085373f7605f5aa508cfacc41cab0",
+      "size": 21669
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/resource-coverage.md",
+      "rights": "unknown",
+      "sha": "f0b928100c14d24b6c17e1b1c2f5f7bd3b283944",
+      "size": 7539
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/skill-packaging.md",
+      "rights": "unknown",
+      "sha": "f15f4091f160b8c2f85bfc7a25b0ed246ea1b686",
+      "size": 2196
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/skill-portability.json",
+      "rights": "unknown",
+      "sha": "4ee34f1406eb444da87050bf373f6827a1e8a659",
+      "size": 73693
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/skill-portability.md",
+      "rights": "unknown",
+      "sha": "cc44674d28e1b2581319aab2258b7e1bdb1173d7",
+      "size": 1984
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/upstream-agent-playbooks.md",
+      "rights": "unknown",
+      "sha": "beed162a87bbfa7d278bf077caab56eb37cc90d8",
+      "size": 2292
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/upstream-evaluation.md",
+      "rights": "unknown",
+      "sha": "b0631902d56979f5381a83258979854c6a8b79ea",
+      "size": 1857
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/upstream-skills.md",
+      "rights": "unknown",
+      "sha": "375b5f63252cd3592029fc5ceacf2de744826ca4",
+      "size": 2028
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/workflows/archival-clip-receipt.md",
+      "rights": "unknown",
+      "sha": "610b106ab457be905fabc4fe449cdd6d955c5b92",
+      "size": 18301
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "docs/workflows/minimal-authorized-source-inspection.md",
+      "rights": "unknown",
+      "sha": "388a238698859942b70da78f2c3916c712cfff9a",
+      "size": 11739
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/README.md",
+      "rights": "unknown",
+      "sha": "27692bd0cc7a40d19f998fab6488cacaeafff2c8",
+      "size": 4896
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/archive-resume/README.md",
+      "rights": "unknown",
+      "sha": "f17921e168275ad174e681d15211303fcd48d50e",
+      "size": 3373
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/archive-resume/baseline-packer.py",
+      "rights": "unknown",
+      "sha": "2a83d008b3c6c3ac330f49efb1f7f256363a085e",
+      "size": 3366
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/archive-resume/kit-packer.py",
+      "rights": "unknown",
+      "sha": "0b380109685114efc8608831e94a46518b47d3b5",
+      "size": 3335
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/archive-resume/observed.json",
+      "rights": "unknown",
+      "sha": "ed389b1a0c760550496e97c6171c97619185fdf7",
+      "size": 1749
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/archive-resume/oracle.py",
+      "rights": "unknown",
+      "sha": "040d845bc350f879b34d368314ef5591201fbe7d",
+      "size": 5290
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-reference/README.md",
+      "rights": "unknown",
+      "sha": "bcdfd8055d9e9bdb4d11463a037f9a7061f99b7d",
+      "size": 4549
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-reference/audit_catalog.py",
+      "rights": "unknown",
+      "sha": "24ecf0d240f9cbb7e46e1d81120e1a1207f8e88c",
+      "size": 2933
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-reference/census.json",
+      "rights": "unknown",
+      "sha": "4c65bfca2582518929c35ba2b1aa3d07e580e270",
+      "size": 664
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-reference/test_audit.py",
+      "rights": "unknown",
+      "sha": "77e3d83ae871bab0a14ad90e4f30b99c2327aade",
+      "size": 1461
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-reference/verification-receipt.txt",
+      "rights": "unknown",
+      "sha": "6606b8e4130d94b01c8f7f3fa72c9585cb915b1f",
+      "size": 569
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-release/README.md",
+      "rights": "unknown",
+      "sha": "e7316afd216904925a022356fe2a48be8d57a7d8",
+      "size": 1262
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/artifact-release/test_release.py",
+      "rights": "unknown",
+      "sha": "e1f9f0af22cb456465e5bd20f5a9ab224558cf9b",
+      "size": 6771
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/checkpoint-readback/README.md",
+      "rights": "unknown",
+      "sha": "95132a2be2e13b63c0e82945f645366ce3e10fcc",
+      "size": 1640
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/checkpoint-readback/controls.md",
+      "rights": "unknown",
+      "sha": "2a744fa79141ee92a98a8083673a6ae1be951f7b",
+      "size": 7460
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/checkpoint-readback/fixture.json",
+      "rights": "unknown",
+      "sha": "c27b3daf20e431cc94ba0970dc1fce60d2f9d9f5",
+      "size": 14116
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/checkpoint-readback/oracle.py",
+      "rights": "unknown",
+      "sha": "9ddb31689ac585c666517c589d822c8b011b2f56",
+      "size": 10962
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/checkpoint-readback/prior-receipts.json",
+      "rights": "unknown",
+      "sha": "6c3107991a9731d537ee9d6d6ac51b366491a147",
+      "size": 4983
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/checkpoint-readback/test_readback.py",
+      "rights": "unknown",
+      "sha": "a2b77fda248b77ee63da038889bc2f72dce1dff5",
+      "size": 11288
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/deep-research-comparisons.md",
+      "rights": "unknown",
+      "sha": "1835c6c53c4449b11e8705b7f15b75a35ea96ff2",
+      "size": 2397
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/README.md",
+      "rights": "unknown",
+      "sha": "1e697032ed0d548ebf088f131ff3e1ade75fcb2c",
+      "size": 5016
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/check.py",
+      "rights": "unknown",
+      "sha": "50a3d30f3912ddb1539f89a14b27ea93bbb2176d",
+      "size": 5400
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/development.json",
+      "rights": "unknown",
+      "sha": "2ceb53dddb5fe1febc4585db13ba97ddcff59f49",
+      "size": 16869
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/example.json",
+      "rights": "unknown",
+      "sha": "e2b117123e2265af639abf9b6567acbf810f2061",
+      "size": 618
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/holdout.json",
+      "rights": "unknown",
+      "sha": "816989cb6b3ed22ee02a6758af0336c99f19b2e6",
+      "size": 20835
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/intent-small8/README.md",
+      "rights": "unknown",
+      "sha": "39f8a58b0fb80002fe13579e324b1f94bd1b665e",
+      "size": 6091
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/intent-small8/redacted-aggregate.json",
+      "rights": "unknown",
+      "sha": "ca3e1da4d107343a5a94deac4fef8a7cc932996d",
+      "size": 7203
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/probe.py",
+      "rights": "unknown",
+      "sha": "4db9f672206fdddded0aaed964023f4c34fc62d2",
+      "size": 3248
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/discovery/test_typo_suggestions.py",
+      "rights": "unknown",
+      "sha": "436278f750af749bd0f0f601c7361c019fb4748a",
+      "size": 7715
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/finance-data-evidence/README.md",
+      "rights": "unknown",
+      "sha": "12b714bb8f47cd64dd377b2cd9a7d8f139d3973e",
+      "size": 2349
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/finance-data-evidence/normalize.py",
+      "rights": "unknown",
+      "sha": "69a1ab50728656958d0b4d7ae1332f86f9dbae5d",
+      "size": 6230
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/finance-data-evidence/synthetic-manifest.json",
+      "rights": "unknown",
+      "sha": "d2f57a9ff67181c5dd3ddd4391dc8dfeeb337c7a",
+      "size": 347
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/finance-data-evidence/synthetic.json",
+      "rights": "unknown",
+      "sha": "cf2ed377911a75c6c4fecb2792dd09a5d5dc5c29",
+      "size": 328
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/finance-data-evidence/test_workflow.py",
+      "rights": "unknown",
+      "sha": "439372ef13d98347e24296369d827688d8c82176",
+      "size": 4714
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/README.md",
+      "rights": "unknown",
+      "sha": "91dc55b9fb267da959c1185a00d89089090003f9",
+      "size": 8788
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/browser.mjs",
+      "rights": "unknown",
+      "sha": "bd28e9ac8faf2bcfe5ed01595f10f7156a21e45b",
+      "size": 5409
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/check.mjs",
+      "rights": "unknown",
+      "sha": "7ad7dd049d49bc17469665267fa00dcf294005f1",
+      "size": 2639
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/observations.json",
+      "rights": "unknown",
+      "sha": "8c1ec918c455460296eca0205b0044e151231ab2",
+      "size": 292
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/paired.mjs",
+      "rights": "unknown",
+      "sha": "a6ec06676baaf35581047e853591dc3a5ff9332d",
+      "size": 2122
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/registry.json",
+      "rights": "unknown",
+      "sha": "d6dde228fac56b6b14de1467a588200098024fea",
+      "size": 309
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/scene-a.html",
+      "rights": "unknown",
+      "sha": "4cfa08c52b74f12d3b74f617dc8e552e66d60856",
+      "size": 5196
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/scene-b.html",
+      "rights": "unknown",
+      "sha": "2e0fdc0976df5a0a617a18b24ee1ede14deb5798",
+      "size": 3418
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/freshness/test.mjs",
+      "rights": "unknown",
+      "sha": "2d09b942cc04f9775ddc1b5ac9c6c48de874b1d9",
+      "size": 3668
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/README.md",
+      "rights": "unknown",
+      "sha": "aefcbccefd6098bd78f6320619e2a1b3afffd926",
+      "size": 4882
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/bench.py",
+      "rights": "unknown",
+      "sha": "bd03e194408efda473af5aee39fda824ce0af17f",
+      "size": 5330
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/guide.txt",
+      "rights": "unknown",
+      "sha": "2ff2abeb7995e427c1d69fc7f43a354a91902c58",
+      "size": 730
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/manifest.json",
+      "rights": "unknown",
+      "sha": "67bb024a97350010cf81f75caacf9ebd8874c8a1",
+      "size": 1327
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/matrix.json",
+      "rights": "unknown",
+      "sha": "e617556f1ecaa9be8d7fdd327adc5829e6f32ca5",
+      "size": 413
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/matrix.mjs",
+      "rights": "unknown",
+      "sha": "03240fddbeb2b59631127997cbcc53d9ace00a82",
+      "size": 2974
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/offline.json",
+      "rights": "unknown",
+      "sha": "cf30d0422387f16561b9ad7ac051de55d7cb9591",
+      "size": 902
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/solvers.py",
+      "rights": "unknown",
+      "sha": "bad33f6988c06c43770903f432d682549665e428",
+      "size": 3192
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/stage.mjs",
+      "rights": "unknown",
+      "sha": "12b4c8be7cc322408c91dc740ffa68f21e4fcb54",
+      "size": 1467
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/staged.jsonl",
+      "rights": "unknown",
+      "sha": "78f25326dd5cc5b730bd72e227e6e8b7849bcdb6",
+      "size": 1718
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/swaps/base.json",
+      "rights": "unknown",
+      "sha": "0f806cb013c66d36b28373f6a417037020ae9968",
+      "size": 369
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/swaps/guide.json",
+      "rights": "unknown",
+      "sha": "0f806cb013c66d36b28373f6a417037020ae9968",
+      "size": 369
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/swaps/score.py",
+      "rights": "unknown",
+      "sha": "cea2017382a52febe514be7ee07e3b354f68342d",
+      "size": 826
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/swaps/task.txt",
+      "rights": "unknown",
+      "sha": "62cdc4cffe48679fd26927435b6265c960547573",
+      "size": 1542
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frontier/test_bench.py",
+      "rights": "unknown",
+      "sha": "bc51665f2cd898d5fc366bdee67980bfc54430aa",
+      "size": 2658
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/COHORT-RECEIPTS.md",
+      "rights": "unknown",
+      "sha": "5d02a279a94ef3ee8c5d6ac7c15022549033510d",
+      "size": 5484
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/README.md",
+      "rights": "unknown",
+      "sha": "3608a23975917775dde1ceef4b569c848e12698c",
+      "size": 3895
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/SMOL-NATIVE-PROTOCOL.md",
+      "rights": "unknown",
+      "sha": "9e7176eb35cf7bef628d26da9816f1b90b0484d9",
+      "size": 5734
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/action_representation.py",
+      "rights": "unknown",
+      "sha": "08498e9079fca1cd2471eed4d2fdf3759b7dbb3b",
+      "size": 6538
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/cohort_receipt.py",
+      "rights": "unknown",
+      "sha": "7815a203eed54cd9a84140d12fc1288e5cf2d948",
+      "size": 16279
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/smol_native_protocol.py",
+      "rights": "unknown",
+      "sha": "f0505af0630b0b5ee2ed8e80cf0c0016b39f753a",
+      "size": 16921
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/test_action_representation.py",
+      "rights": "unknown",
+      "sha": "0ced9569b84a5950116d819010cbb9f5b9d57c35",
+      "size": 10544
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/test_cohort_receipt.py",
+      "rights": "unknown",
+      "sha": "4ec3ef79c803ab4ebb9895be9d1e8428c783c094",
+      "size": 14374
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-action-representation/test_smol_native_protocol.py",
+      "rights": "unknown",
+      "sha": "2018b8af5f92c12f5118fc4ba54c75dec7bd42f3",
+      "size": 13824
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/README.md",
+      "rights": "unknown",
+      "sha": "ce87d5b053c5bb2c30dcb7c4581bd3a080ce39c7",
+      "size": 3565
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/bonsai-observed.jsonl",
+      "rights": "unknown",
+      "sha": "c1623ed812906f6c17ddc4b63c7a133c9e92aff5",
+      "size": 6667
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/followup.md",
+      "rights": "unknown",
+      "sha": "9f0c01b7fc3c7f373140a4a7c1e6ed7f52360bbf",
+      "size": 2884
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/observed.jsonl",
+      "rights": "unknown",
+      "sha": "f8a7ad758535430493acbdf891b6cf47ca7729ed",
+      "size": 6707
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/pilot.py",
+      "rights": "unknown",
+      "sha": "f7668df8df7e06da791251b148091486ce120d2a",
+      "size": 7189
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/test_verify_receipts.py",
+      "rights": "unknown",
+      "sha": "7e6883b75a81d89cd9be6b5837bcd935302dd5c0",
+      "size": 7039
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/frozen-tool-pilot/verify_receipts.py",
+      "rights": "unknown",
+      "sha": "cd318d96d18f7bb9a3aa34b0be5ec49c58bd7989",
+      "size": 11104
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/grammar_public_dev/hosted_smol_public_dev.py",
+      "rights": "unknown",
+      "sha": "af2c9ca260baaf148ca7ecf68f266b3d980bf1a4",
+      "size": 81250
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/grammar_public_dev/hosted_smol_vocab_worker.py",
+      "rights": "unknown",
+      "sha": "897e94d711446ed5573d9b83ef9ea36167cf117f",
+      "size": 9217
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/health-recall-evidence/README.md",
+      "rights": "unknown",
+      "sha": "0ee4d9d37ac0bdbd93f82068f5948e95d92355c1",
+      "size": 3750
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/health-recall-evidence/fixture.json",
+      "rights": "unknown",
+      "sha": "59463bf8ad6db0ecf9758149f8ab4702f44dd932",
+      "size": 1978
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/health-recall-evidence/test_checker.py",
+      "rights": "unknown",
+      "sha": "0472c1eb23d2fcd6ca3e7d443780354a4b90df01",
+      "size": 7098
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/hosted_smol_public_dev.py",
+      "rights": "unknown",
+      "sha": "cbdff39ba0333ea173b9fbd4a9b5f326afb71cb6",
+      "size": 66507
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/hosted_smol_vocab_worker.py",
+      "rights": "unknown",
+      "sha": "4149391073bdb9ebcef88f44d8fc15efa1c2bce2",
+      "size": 8522
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/local-judge.md",
+      "rights": "unknown",
+      "sha": "26209ee37b3d1585c66807a9f0d5ef736eb0e941",
+      "size": 1161
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/local-model-runner.md",
+      "rights": "unknown",
+      "sha": "83e930ac7ad1b8fc76d53905302cba09bb820fab",
+      "size": 2981
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/local-resume-pilot.json",
+      "rights": "unknown",
+      "sha": "4aed2d12425f7b9620cc91016f8fad9936b6be1e",
+      "size": 1626
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/native-dev-smoke/README.md",
+      "rights": "unknown",
+      "sha": "6e19646ecaa9bb3cf90f450bb33e853e536f3c54",
+      "size": 7163
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/LICENSE.gsm8k",
+      "rights": "unknown",
+      "sha": "c123b69334717d178daa674c2d08e3383fe36134",
+      "size": 1063
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/README.md",
+      "rights": "unknown",
+      "sha": "664b3812bff4c2e56dcb0940b71b48e74dba693f",
+      "size": 3907
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/baseline/answers.json",
+      "rights": "unknown",
+      "sha": "e348e1a6495e9e4f7c1af216034b5e4e626d60ed",
+      "size": 317
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/baseline/chart.svg",
+      "rights": "unknown",
+      "sha": "4c6e16758972e6f584f39d667c0f40d73de33cf2",
+      "size": 2142
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/baseline/draw.py",
+      "rights": "unknown",
+      "sha": "e897ebd13073c8de9a651416b60c108835600276",
+      "size": 1425
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/baseline/notes.txt",
+      "rights": "unknown",
+      "sha": "57feee4a42bbfbae2b1832fa85b0458215ac720d",
+      "size": 311
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/check_charts.py",
+      "rights": "unknown",
+      "sha": "a5443a12562a1ea166da1fe205a3ea0d7be83c49",
+      "size": 1477
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/input.csv",
+      "rights": "unknown",
+      "sha": "b94b50bfa7393e4fc307902fe7a873ecaa6d59d9",
+      "size": 224
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/keys.json",
+      "rights": "unknown",
+      "sha": "e348e1a6495e9e4f7c1af216034b5e4e626d60ed",
+      "size": 317
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/kit/answers.json",
+      "rights": "unknown",
+      "sha": "e348e1a6495e9e4f7c1af216034b5e4e626d60ed",
+      "size": 317
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/kit/chart.py",
+      "rights": "unknown",
+      "sha": "4a8dd4ba196f2f37f63979b81a78192cb42a9472",
+      "size": 1850
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/kit/chart.svg",
+      "rights": "unknown",
+      "sha": "e934f68e65b7bb44595bf64369cba84eca48704d",
+      "size": 10714
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/kit/notes.txt",
+      "rights": "unknown",
+      "sha": "22532471d17eca00cbc91f313f6ae8599df2102d",
+      "size": 1376
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/run_local.py",
+      "rights": "unknown",
+      "sha": "4fda11b6fae48cb5f699367d6460b9426320485f",
+      "size": 4332
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/score.py",
+      "rights": "unknown",
+      "sha": "482be03ab53edddf59b57bd0481f39d1bcda4d19",
+      "size": 1810
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/tasks.json",
+      "rights": "unknown",
+      "sha": "9918814a2a959818b28f65d942844ef5ec66e27e",
+      "size": 7105
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/test_operator.py",
+      "rights": "unknown",
+      "sha": "b233405d5bd40aeb94d58336bd518bfecfb32a81",
+      "size": 2634
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/traces/bowling.jsonl",
+      "rights": "unknown",
+      "sha": "3e07fbbc56c6b28e6419459b776307a9e798f72b",
+      "size": 708
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/traces/brief.jsonl",
+      "rights": "unknown",
+      "sha": "6f29eefb4bc2e047392df13a8cf5e6b33216651f",
+      "size": 919
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/traces/chart.jsonl",
+      "rights": "unknown",
+      "sha": "7d4b8ab453c53b180e6764835d8bd43db0560651",
+      "size": 1228
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/traces/limited.jsonl",
+      "rights": "unknown",
+      "sha": "ea95c48368707b867f93d3a067be7e084d52f437",
+      "size": 409
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/traces/video.jsonl",
+      "rights": "unknown",
+      "sha": "23d8c7bdfb9dc10e8e45e8d2dd387634013c5006",
+      "size": 1082
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/operator/trial",
+      "rights": "unknown",
+      "sha": "f777ba93919d7194c18f25b1e780368ff636c712",
+      "size": 704
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/paired-pilot.json",
+      "rights": "unknown",
+      "sha": "ccbc4d131f4b181a1774746e99cd3480ce083625",
+      "size": 3023
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/paired_public_dev/README.md",
+      "rights": "unknown",
+      "sha": "c6dd837a626c3b777960832f73e317dc7b6fdf67",
+      "size": 8535
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/paired_public_dev/hosted_smol_public_dev.py",
+      "rights": "unknown",
+      "sha": "ff68d6d5b7ef76d90452d9d27230c77dee3ba5cf",
+      "size": 78479
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/paired_public_dev/hosted_smol_vocab_worker.py",
+      "rights": "unknown",
+      "sha": "897e94d711446ed5573d9b83ef9ea36167cf117f",
+      "size": 9217
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/README.md",
+      "rights": "unknown",
+      "sha": "6e5883351133fb7355614734d32dc1e7341c1652",
+      "size": 2856
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/packet.json",
+      "rights": "unknown",
+      "sha": "beda81bc60c93bd338333ce13d535520b75f8d1b",
+      "size": 2415
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/kit1/dossier.md",
+      "rights": "unknown",
+      "sha": "13350b4dc29587b96f44e39e46390d759934af81",
+      "size": 2586
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/kit1/ledger.json",
+      "rights": "unknown",
+      "sha": "fe2142620404b8d0ca14aac0b291504d4c4dfe7f",
+      "size": 1740
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/kit2/dossier.md",
+      "rights": "unknown",
+      "sha": "d537a783c94213b3c2207f500576d555085cc259",
+      "size": 2637
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/kit2/ledger.json",
+      "rights": "unknown",
+      "sha": "fe2142620404b8d0ca14aac0b291504d4c4dfe7f",
+      "size": 1740
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/plain1/dossier.md",
+      "rights": "unknown",
+      "sha": "18eb82541dddc13d58489ffac08cd40d17f6afc2",
+      "size": 1921
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/plain1/ledger.json",
+      "rights": "unknown",
+      "sha": "0b9735b0afb5d5a9f061a2fad54a527df4247321",
+      "size": 1842
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/plain2/dossier.md",
+      "rights": "unknown",
+      "sha": "22e174fa0054f0bcf641cdde5a94555f3b022204",
+      "size": 1807
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/plain2/ledger.json",
+      "rights": "unknown",
+      "sha": "7633e401f072d0753574397a06174c4c78d8bb2d",
+      "size": 1784
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/refined1/dossier.md",
+      "rights": "unknown",
+      "sha": "6e9366a0de8f3a8e6ad50260f1dad5c08a859990",
+      "size": 2512
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/refined1/ledger.json",
+      "rights": "unknown",
+      "sha": "58b510ab3a688d3f788506e99b2efb9fe19b290f",
+      "size": 1776
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/refined2/dossier.md",
+      "rights": "unknown",
+      "sha": "f0171c841d08a17de9ed8f67d2a3135e6b6caff1",
+      "size": 2898
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/runs/refined2/ledger.json",
+      "rights": "unknown",
+      "sha": "23d2b07c7e095fca4cb0211c17e3f778d80d09c8",
+      "size": 1756
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/score.py",
+      "rights": "unknown",
+      "sha": "2b1e370b929c57a556c38720eaaa7fbe72c14b9e",
+      "size": 4596
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-dossier/task.txt",
+      "rights": "unknown",
+      "sha": "c709707596002360d6643fce221eaa8bb4e2a8ab",
+      "size": 939
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-reference-identity/README.md",
+      "rights": "unknown",
+      "sha": "6a40977fdde1b163cd6921273669a0e4b87a6301",
+      "size": 3587
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-reference-identity/identity.py",
+      "rights": "unknown",
+      "sha": "a61cd45b1b700da05997789e70da4c9ee0497379",
+      "size": 7429
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-reference-identity/registry.json",
+      "rights": "unknown",
+      "sha": "926415cedeb90c145d2b5f35911f88f541870b6d",
+      "size": 2036
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/research-reference-identity/test_identity.py",
+      "rights": "unknown",
+      "sha": "8f7a3043ad1f2157fa2193b6274c10a7e545fde2",
+      "size": 7778
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/restricted-scenarios.md",
+      "rights": "unknown",
+      "sha": "fc6a326e0b6546ac7b7b6ef69fa7af34608bdf86",
+      "size": 2798
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/route-trace/README.md",
+      "rights": "unknown",
+      "sha": "d833c904985a05428ae1bcea91817f95f0b80cf3",
+      "size": 1804
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/route-trace/cases.json",
+      "rights": "unknown",
+      "sha": "6ba43c13e44ec030b174094b354e5ccfc9d33e4a",
+      "size": 1242
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/route-trace/observed.jsonl",
+      "rights": "unknown",
+      "sha": "6ec0dc999ad4eba0cdc39e62d620b898e7da29af",
+      "size": 8724
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/route-trace/run.py",
+      "rights": "unknown",
+      "sha": "aa62815d78f1a3bf1eee0976e3eb8b481e3c4721",
+      "size": 3138
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/summarize.py",
+      "rights": "unknown",
+      "sha": "edd4e685044010aed4bd9821cafda9f2db527e6d",
+      "size": 668
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/universal-plan.md",
+      "rights": "unknown",
+      "sha": "23ad088eefbcf0625a4883771eb5ab3a0fcd9c05",
+      "size": 4106
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "evals/upstream-eval-plan.md",
+      "rights": "unknown",
+      "sha": "5064979c229cc43dd69cccb62b4783bcaf0755a9",
+      "size": 3643
+    },
+    {
+      "evidence": null,
+      "group": "example-media-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "examples/assets/cinematic-v3-editable.zip",
+      "rights": "unknown",
+      "sha": "59207e092b1ef54f185fde5924de4e8032986525",
+      "size": 3705187
+    },
+    {
+      "evidence": null,
+      "group": "example-media-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/assets/dragon-chase-cinematic-v3.mp4",
+      "rights": "unknown",
+      "sha": "94b5ebe96f2175059df2fc92b53e33e87094e875",
+      "size": 1982903
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/.gitignore",
+      "rights": "unknown",
+      "sha": "14886c87612ee83af6b4d2f2d071a2e05015a8d4",
+      "size": 13
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/README.md",
+      "rights": "unknown",
+      "sha": "cc39269b9c14c221420a09edfd14c200a73b2f59",
+      "size": 4168
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/game.mjs",
+      "rights": "unknown",
+      "sha": "f7438d9b6a68f92d47acab9f1845b05b6e791d2b",
+      "size": 3326
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/index.html",
+      "rights": "unknown",
+      "sha": "a2b34bb486e9390e8aaa48f27f1007581828f2e5",
+      "size": 1266
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/module.html",
+      "rights": "unknown",
+      "sha": "99dee8afd8d45993d40feed11faca58740ffa501",
+      "size": 1565
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/package-lock.json",
+      "rights": "unknown",
+      "sha": "35100e5e9781712c4c9324fe87758d9ad2f13362",
+      "size": 465
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/package.json",
+      "rights": "unknown",
+      "sha": "9296404f285f9e20aa6ca19930155e2310cad0d7",
+      "size": 102
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/play.feature",
+      "rights": "unknown",
+      "sha": "43c61bbe542f763007dfcf2229a18eb14e5c38a9",
+      "size": 669
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/rules.mjs",
+      "rights": "unknown",
+      "sha": "fabab31ed91afef66f86d13a9f636c586e75e97a",
+      "size": 471
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/smoke.mjs",
+      "rights": "unknown",
+      "sha": "68f930f570d09779ceeee246f66ff0b473a1e615",
+      "size": 2126
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/bowling/test.mjs",
+      "rights": "unknown",
+      "sha": "8fa125287e92c67521c4c009801f73c188f60b74",
+      "size": 478
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/discovery.md",
+      "rights": "unknown",
+      "sha": "119f3bdab6324f0a5bd6278053425d41e87b7713",
+      "size": 2445
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/dragon-chase.md",
+      "rights": "unknown",
+      "sha": "3745b8d0df822a7f9eaaf6e4f77159c0dae80603",
+      "size": 2622
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/operator.md",
+      "rights": "unknown",
+      "sha": "1d345bb5306f5458bd395ae467e0f6f368de4034",
+      "size": 5386
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/outputs/brief.pdf",
+      "rights": "unknown",
+      "sha": "9eb767d3cc64014a6901d9c5d16bdcdac3b3bcb9",
+      "size": 2331
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/outputs/brief.pptx",
+      "rights": "unknown",
+      "sha": "22d60a63af3138a2bf6279e5e72c8b12fb240e98",
+      "size": 39427
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "examples/outputs/discovery-kit.zip",
+      "rights": "unknown",
+      "sha": "3d0c32f5592b8aeefc7413994b6130a52bfb640b",
+      "size": 51807
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "examples/outputs/operator-kit.zip",
+      "rights": "unknown",
+      "sha": "44c3874740a45aacff822bb9f240ff1f64143454",
+      "size": 89053
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "examples/outputs/portable-skills.zip",
+      "rights": "unknown",
+      "sha": "a85e342b76e7030cb2e295abd3b1736b65a80f51",
+      "size": 27246
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/outputs/preview.mp4",
+      "rights": "unknown",
+      "sha": "0025a55f46b00132c87c31f3614df55e43695e61",
+      "size": 941659
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/outputs/series.xlsx",
+      "rights": "unknown",
+      "sha": "c0d28909ec056fbc3b085be316c7c5c284515f77",
+      "size": 6800
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/public-data-chart/README.md",
+      "rights": "unknown",
+      "sha": "cdae0d088a380e17317585eb20c9976c72dfe5a4",
+      "size": 2473
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/public-data-chart/check.py",
+      "rights": "unknown",
+      "sha": "da909ba2007fb43a956fcaa7d5df5311f5477307",
+      "size": 2727
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/public-data-chart/observed.json",
+      "rights": "unknown",
+      "sha": "7d7ccbcf9a9c478790667dde8fd28819a5ce30e8",
+      "size": 1094
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/writing-to-pdf/README.md",
+      "rights": "unknown",
+      "sha": "3a546c845f4b4f7d01cee60b27c25db6d4ffbf3e",
+      "size": 1114
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/writing-to-pdf/print.mjs",
+      "rights": "unknown",
+      "sha": "f1a230fda3af8007e001cb33e04f3b5e018e55ec",
+      "size": 723
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/writing-to-pdf/render.sh",
+      "rights": "unknown",
+      "sha": "632c05f791ea2fdb0bbebc43a09bf6cddf8ae49c",
+      "size": 1020
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/writing-to-pdf/sample.md",
+      "rights": "unknown",
+      "sha": "03942c10d5e036603fbfb629ed14b7b3d72d48cb",
+      "size": 628
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "examples/writing-to-pdf/studio-handoff-example.pdf",
+      "rights": "unknown",
+      "sha": "27a2727fb30567c207227e21848c17cc83c8ba45",
+      "size": 21657
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "guides/build-and-test.md",
+      "rights": "unknown",
+      "sha": "9ba2e0876ee3f587d95a9eb8e70cd147625bf007",
+      "size": 1870
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "guides/orchestration.md",
+      "rights": "unknown",
+      "sha": "022682ddaea0dba5da24b652644bdfb7ce0351cb",
+      "size": 1530
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "guides/studio.md",
+      "rights": "unknown",
+      "sha": "a8059092ca89bb822871c7b33d5ecca244b0a00e",
+      "size": 1185
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "guides/writing-and-research.md",
+      "rights": "unknown",
+      "sha": "9ebba857477c342b51100e82bd2df33340afd545",
+      "size": 1009
+    },
+    {
+      "evidence": null,
+      "group": "supplied-input-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "kimi-agent-swarm.zip",
+      "rights": "unknown",
+      "sha": "1b893088a06d6c6e078fd393c3d9428a382230f9",
+      "size": 39461
+    },
+    {
+      "evidence": null,
+      "group": "supplied-input-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "promptForBuild.md",
+      "rights": "unknown",
+      "sha": "5c3c24a14d693df0c0734cc0d95f529e40fc9772",
+      "size": 130706
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/README.md",
+      "rights": "unknown",
+      "sha": "7fb9b7b22850314b9d2b742bafe42e441f69c229",
+      "size": 1164
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/agent-patterns.md",
+      "rights": "unknown",
+      "sha": "2af93aba0d00eb0ab561ea1b3be3aae362d95851",
+      "size": 3335
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/continue-task.md",
+      "rights": "unknown",
+      "sha": "6f9f7c0181f2b7d189e96f0932f512912b412b30",
+      "size": 2893
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/coordinator.md",
+      "rights": "unknown",
+      "sha": "a3d68cff1bd378f18b64192924e70ea1fd154208",
+      "size": 829
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/engineering.md",
+      "rights": "unknown",
+      "sha": "dcd3ce9e47d2771469c93456509a06601c71ed0a",
+      "size": 933
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/research.md",
+      "rights": "unknown",
+      "sha": "9cc36c18d56571553711eafbf4b16089a64e6062",
+      "size": 762
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/studio-production.md",
+      "rights": "unknown",
+      "sha": "4ae21cce8a3270a6041eda40aae282d2572f6cc5",
+      "size": 935
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/task-operator.md",
+      "rights": "unknown",
+      "sha": "839d140f75d819965c84b77c68b29d7ca7024c02",
+      "size": 3319
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "prompts/writing-to-pdf.md",
+      "rights": "unknown",
+      "sha": "f6d93df535af6832540eebf119fe7ebde9f1bdfb",
+      "size": 1353
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "scripts/audit-agent-skills.py",
+      "rights": "unknown",
+      "sha": "dc890b6ea1341cb68b70c424c0acfd0498f55e68",
+      "size": 2508
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "scripts/example-link-policy.py",
+      "rights": "unknown",
+      "sha": "6a663a85a57d3ca9ce3acea528b46c3b5b6987e7",
+      "size": 1633
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "scripts/inventory-capabilities.py",
+      "rights": "unknown",
+      "sha": "db0efde6dcef0788ddec5f6b56aa8e19791a6661",
+      "size": 1772
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "scripts/pack-offline.py",
+      "rights": "unknown",
+      "sha": "9e8072d9eb58769ac4911fd2c6811c46b01dcb76",
+      "size": 2359
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "scripts/skill-portability.py",
+      "rights": "unknown",
+      "sha": "f005f8110016b03b6016ec11e9e9d7d2e50a8883",
+      "size": 13057
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "scripts/verify-repo.py",
+      "rights": "unknown",
+      "sha": "ae87e686da74171cb6f1be4e876086bcd3e704cf",
+      "size": 4940
+    },
+    {
+      "evidence": null,
+      "group": "supplied-input-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "unknown",
+      "path": "skills.zip",
+      "rights": "unknown",
+      "sha": "0d5b49433ba8ecc7d5fcf94c0e4cf48f580902e3",
+      "size": 234699
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/README.md",
+      "rights": "unknown",
+      "sha": "c7a91f1829d9395148f4377d5dbea7cc230e7cac",
+      "size": 1114
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/device-qa/SKILL.md",
+      "rights": "unknown",
+      "sha": "884295ba83bf11f6345cbbd6eefeed7a4684550f",
+      "size": 814
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/evidence-video/SKILL.md",
+      "rights": "unknown",
+      "sha": "4ba8d312a80018fabb8fa0e70f7e8928b4660f26",
+      "size": 820
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/release-qa/SKILL.md",
+      "rights": "unknown",
+      "sha": "1f304a2a544d643e84edb94dfb7cb59667a372a6",
+      "size": 699
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/review-change/SKILL.md",
+      "rights": "unknown",
+      "sha": "d7e9f67bdd496f1c973c5d4f22eeb33130cb34d7",
+      "size": 701
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/source-research/SKILL.md",
+      "rights": "unknown",
+      "sha": "9ab6e31bcf8d05fe5a2363eeb5758a6769d5f9ef",
+      "size": 650
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "skills/task-delivery/SKILL.md",
+      "rights": "unknown",
+      "sha": "f995edf14049cf87ec8cb72548471f25f2004729",
+      "size": 831
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "templates/capability-inventory.md",
+      "rights": "unknown",
+      "sha": "67c79601dc5203eb66075525429263b80f817599",
+      "size": 556
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "templates/skill.md",
+      "rights": "unknown",
+      "sha": "7eb013e05be3f87c1c3e881e892a038a6f2af7a9",
+      "size": 515
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "templates/task-checkpoint.md",
+      "rights": "unknown",
+      "sha": "cfbaedf738af0344780786bfd32b7aa79f4393b6",
+      "size": 793
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "templates/task-handoff.md",
+      "rights": "unknown",
+      "sha": "f36ccf9a07551f6751a9fe2f471539dcd07a48c9",
+      "size": 328
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "templates/worker-brief.md",
+      "rights": "unknown",
+      "sha": "f618e91b5e11343f8d17c6772f79f6d2b5800381",
+      "size": 550
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tests/test_adoption_contract.py",
+      "rights": "unknown",
+      "sha": "409a3f8294f5dd86ad92b37296ec7a25d36935dc",
+      "size": 2446
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tests/test_connector_routing.py",
+      "rights": "unknown",
+      "sha": "f925f6535008228bb952c282367211ce9f5c1ffd",
+      "size": 2956
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tests/test_portable_skills.py",
+      "rights": "unknown",
+      "sha": "dc4a76741b3537b66839d658ea4d7b6edceb0514",
+      "size": 1704
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tests/test_public_chart_oracle.py",
+      "rights": "unknown",
+      "sha": "e5e59b823b052d531a1e2bc9bd8a5907ce2fc937",
+      "size": 1795
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tests/test_skill_portability.py",
+      "rights": "unknown",
+      "sha": "87e8e5c86adc0a1438675ff8f6096c0eefa78500",
+      "size": 7871
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/README.md",
+      "rights": "unknown",
+      "sha": "53fa20d555e672a540e8cf63be624a8145545a8d",
+      "size": 3459
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/capture.mjs",
+      "rights": "unknown",
+      "sha": "67dc4061c1182ebb50951889c1eba7ee22d82e8d",
+      "size": 5984
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/capture.test.mjs",
+      "rights": "unknown",
+      "sha": "573722255900a48bba2561130e68f83a5967d455",
+      "size": 6733
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/evidence/01-opening.png",
+      "rights": "unknown",
+      "sha": "bf28a80c66e611ea17ef28f0b79d0ab736603a9a",
+      "size": 30186
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/evidence/02-evidence.png",
+      "rights": "unknown",
+      "sha": "a0b7e95f06846f7591335377bb3767bc3fcb41ec",
+      "size": 34359
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/evidence/capture-receipt.json",
+      "rights": "unknown",
+      "sha": "c1801f46c5ee416c1cc9822525b7e46d6130a5d8",
+      "size": 723
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/evidence/local-browser-walkthrough.webm",
+      "rights": "unknown",
+      "sha": "d76efa0163e65f664e608f587f2ce693abbb6c35",
+      "size": 462666
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/fixture.html",
+      "rights": "unknown",
+      "sha": "82174bb10ea46976fb1afabe473493f284263f40",
+      "size": 1922
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/browser-capture/shots.json",
+      "rights": "unknown",
+      "sha": "9cbe46483688661741d9dc84b46d539ebcbc34eb",
+      "size": 399
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/chase-replay/README.md",
+      "rights": "unknown",
+      "sha": "a29b848c933f5825dd63578c386ea32b5d698e50",
+      "size": 3308
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/chase-replay/qa-metrics.json",
+      "rights": "unknown",
+      "sha": "1f378e525f8d17e9f6ae5eaef63b25605e9b1628",
+      "size": 385
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/chase-replay/replay.mjs",
+      "rights": "unknown",
+      "sha": "3e14c947218ad1b988cf4c9830abd1bbd3c683fa",
+      "size": 3363
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/README.md",
+      "rights": "unknown",
+      "sha": "e4524b6651b0012dc999a9c882c13bfc022259ea",
+      "size": 7100
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/SHA256SUMS",
+      "rights": "unknown",
+      "sha": "608377430d5ce37a12b9a3a5aff78b1d52d12e50",
+      "size": 2586
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/VERIFIED.md",
+      "rights": "unknown",
+      "sha": "652e416454321dd376df7302c5236fd71f8c8685",
+      "size": 1839
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/android-verify.sh",
+      "rights": "unknown",
+      "sha": "f4c43b79e608f763e7da42caaf710774089cc6dd",
+      "size": 747
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/android.sh",
+      "rights": "unknown",
+      "sha": "6a7f2a9ab99ec50c2d0ab554d016d9ad5e394bb2",
+      "size": 4270
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/android_smoke.py",
+      "rights": "unknown",
+      "sha": "83d61a649fb6d196c000b03b624449d0b2a5e0b3",
+      "size": 4305
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/README.md",
+      "rights": "unknown",
+      "sha": "863f05db9090e625479f96f527d0bbc929f5a524",
+      "size": 2273
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/artifacts/chromium-desktop.png",
+      "rights": "unknown",
+      "sha": "c1bece7b2e83e1a87975ecb8eac35560dde22cb0",
+      "size": 19315
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/artifacts/chromium-mobile-viewport.png",
+      "rights": "unknown",
+      "sha": "e49a0627fbf4d0a5f059749e3e4552d38dd7d9ea",
+      "size": 16815
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/artifacts/firefox-desktop.png",
+      "rights": "unknown",
+      "sha": "6f13552c75d6099da48fefde9dc7045a75a93df2",
+      "size": 26932
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/artifacts/firefox-mobile-viewport.png",
+      "rights": "unknown",
+      "sha": "b6639e45bf04ddcb003bc19179738b9263e1fa49",
+      "size": 21113
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/artifacts/webkit-desktop.png",
+      "rights": "unknown",
+      "sha": "71e323533d9ffed61fc026cc7756ed068a3ef35c",
+      "size": 22058
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/artifacts/webkit-mobile-viewport.png",
+      "rights": "unknown",
+      "sha": "34cf249453e329f3f8294ad7cb37030401ce61d0",
+      "size": 18910
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/fixture.html",
+      "rights": "unknown",
+      "sha": "bfb4196dc84c268c3b2026c483a6134905e2762a",
+      "size": 1386
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/package-lock.json",
+      "rights": "unknown",
+      "sha": "86693bcebb37a72cd5faf96348fc310d0405ee30",
+      "size": 1158
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/package.json",
+      "rights": "unknown",
+      "sha": "73e03155b195722804a2871bb4b9a89b9586a695",
+      "size": 152
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/run-local.sh",
+      "rights": "unknown",
+      "sha": "82852056b280699772f076472bab81f98ba837f6",
+      "size": 663
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/browser/smoke.mjs",
+      "rights": "unknown",
+      "sha": "717476165ae058ac6d7cad0462cbeb5559c8bbfc",
+      "size": 3964
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/android/atd-api34-tcg.json",
+      "rights": "unknown",
+      "sha": "a4023d1c8b7fc5a31aaa04d6b58402907ac18d18",
+      "size": 277
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/android/first-run.json",
+      "rights": "unknown",
+      "sha": "cc77031819bb190222d53f37a66bc088d7ce5a1f",
+      "size": 167
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/android/retry/android-smoke.json",
+      "rights": "unknown",
+      "sha": "e854aab8cb850a98c6729e3305d209cb638d9b08",
+      "size": 224
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/browser-contact-sheet.png",
+      "rights": "unknown",
+      "sha": "63844fff3b7016f03e0632af2908dd7341a788c3",
+      "size": 55936
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/browser-report.json",
+      "rights": "unknown",
+      "sha": "c1a94e421c43e33ecb12f67cb61a020d886b3bdb",
+      "size": 3046
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/cloud-preflight.txt",
+      "rights": "unknown",
+      "sha": "6ad8b855d352b3cf03d7d033b3eca4a3901eacec",
+      "size": 370
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/manual-guest-check.json",
+      "rights": "unknown",
+      "sha": "73a78a9e6acd68708f2bb9632c42fa036b3d1456",
+      "size": 319
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/evidence/negative-tests.json",
+      "rights": "unknown",
+      "sha": "9b2dbfee689de9e6831c8c899cb4884b2835accc",
+      "size": 168
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/extract-image.py",
+      "rights": "unknown",
+      "sha": "c2de9f581572b07bf49b1a8081f14ca399230482",
+      "size": 1394
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/host-preflight.sh",
+      "rights": "unknown",
+      "sha": "cbf76554ea690e55d35269c64ea1b59b1aa2a2d4",
+      "size": 742
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/install-android.sh",
+      "rights": "unknown",
+      "sha": "09f57c5dfe138e963e1a8f6344aeb3705688437a",
+      "size": 1986
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/device-qa-kit/verify.sh",
+      "rights": "unknown",
+      "sha": "b7d201381c828f2d285feadbbf796da9668e9469",
+      "size": 658
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/README.md",
+      "rights": "unknown",
+      "sha": "b865190a112170e114a44e2f6b36b817fa6bd0ef",
+      "size": 3746
+    },
+    {
+      "evidence": null,
+      "group": "documentary-assets-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/assets/acta-16-crop.png",
+      "rights": "unknown",
+      "sha": "1ae2500ecdd015962147ba9789df406b76cf70c6",
+      "size": 68302
+    },
+    {
+      "evidence": null,
+      "group": "documentary-assets-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/assets/acta-18-crop.png",
+      "rights": "unknown",
+      "sha": "7e8775fbf6ae50228ad2ad3ef6733316dd28ea73",
+      "size": 29387
+    },
+    {
+      "evidence": null,
+      "group": "documentary-assets-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/assets/land.geojson",
+      "rights": "unknown",
+      "sha": "04811d72fff2701ec67587e30ad8942675b511e3",
+      "size": 138160
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/examples/synthetic.json",
+      "rights": "unknown",
+      "sha": "11761f8b00d8dad4dd665b8cb238c89e81143358",
+      "size": 1368
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/examples/verification.json",
+      "rights": "unknown",
+      "sha": "f911450393bfd068a976958753a1e3357526f951",
+      "size": 515
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/project.json",
+      "rights": "unknown",
+      "sha": "1163aafcf37c1cb4bdd79498213a49ab193ff866",
+      "size": 1810
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/render.py",
+      "rights": "unknown",
+      "sha": "d5b57046285c88dffcc973f7b027d3dc6e849c9e",
+      "size": 8803
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/evidence-cut/requirements.txt",
+      "rights": "unknown",
+      "sha": "c9a490a4b74bdbd26c1f180ff940bc58357e8e22",
+      "size": 15
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/README.md",
+      "rights": "unknown",
+      "sha": "54ec6f023d8f575f65fbd0bc4ba334c6348c39d6",
+      "size": 2697
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/chart.py",
+      "rights": "unknown",
+      "sha": "b225e7cb984a531027d7ef445c05f83b9f306a03",
+      "size": 5069
+    },
+    {
+      "evidence": null,
+      "group": "other-binary-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/chart.png",
+      "rights": "unknown",
+      "sha": "5eedfe837dffbaf43bd2e21f13d7252e8d562134",
+      "size": 81762
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/provenance.json",
+      "rights": "unknown",
+      "sha": "ceeba8bd592e94900ec22da9ea84176ec05d77a0",
+      "size": 478
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/receipt.md",
+      "rights": "unknown",
+      "sha": "e4e995b22ddc018da3d0ab9c4f37153e70d69811",
+      "size": 1865
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/series.csv",
+      "rights": "unknown",
+      "sha": "b94b50bfa7393e4fc307902fe7a873ecaa6d59d9",
+      "size": 224
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/source-linked.csv",
+      "rights": "unknown",
+      "sha": "2dc95a33ce46589a84de0811e4048113c3ebc555",
+      "size": 743
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/trace.jsonl",
+      "rights": "unknown",
+      "sha": "65556f3c982ea9d1300cce2dc652819e30262668",
+      "size": 778
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/example/verification.txt",
+      "rights": "unknown",
+      "sha": "07ff6070fde7ce6f89b05aa2a26858171f5b245a",
+      "size": 438
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/requirements.txt",
+      "rights": "unknown",
+      "sha": "1d8ec973cf5ffb1a78c9d0fcc3d006afeb127ea1",
+      "size": 31
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/snapshot/source.json",
+      "rights": "unknown",
+      "sha": "87df522f3280dfe37ae9bab114e2bfc24c74841f",
+      "size": 452
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/snapshot/table.html.txt",
+      "rights": "unknown",
+      "sha": "f4308e660fd0d775c27df51b5b0eec687ffc7e19",
+      "size": 45244
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/extract-to-chart/test_workflow.py",
+      "rights": "unknown",
+      "sha": "695ce155b981aa58b2d24ad1788e6153502dbd5c",
+      "size": 2968
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/fixture-runtime/README.md",
+      "rights": "unknown",
+      "sha": "aa79e89270254f9c6b5193f48065979c109eabfa",
+      "size": 2336
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/fixture-runtime/runtime.mjs",
+      "rights": "unknown",
+      "sha": "96ce67a63f6b11a33b0f3fd74662ed226c4b3d36",
+      "size": 6499
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/fixture-runtime/runtime.test.mjs",
+      "rights": "unknown",
+      "sha": "77f50830bea7ae1a7e56e3e876dd30aad60e88be",
+      "size": 4231
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/game-qa-example/README.md",
+      "rights": "unknown",
+      "sha": "f2a757b68a456e12cc426ad4b140cf7705c9060a",
+      "size": 1376
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/game-qa-example/evidence.json",
+      "rights": "unknown",
+      "sha": "34c9b3cae8c2778e28667a996bb4b39c71edb271",
+      "size": 752
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/game-qa-example/index.html",
+      "rights": "unknown",
+      "sha": "dc27ed19f454eb5b0c0fa6a6e946529c4a3625a6",
+      "size": 1363
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/game-qa-example/run.mjs",
+      "rights": "unknown",
+      "sha": "d6ae9729fb760198b3effa57f9441b56bdfbb978",
+      "size": 2679
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/skill-typo-discovery.py",
+      "rights": "unknown",
+      "sha": "c03cc143f1894d8a6e41b9b2f843e8896565afef",
+      "size": 6893
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/typed-relations/README.md",
+      "rights": "unknown",
+      "sha": "bcbf0ab4f10a06ed01ba70a90071b131262dea9a",
+      "size": 4960
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/typed-relations/relations.py",
+      "rights": "unknown",
+      "sha": "eff67ea9ec81be95bc24039250de370c6f8be2af",
+      "size": 7843
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/typed-relations/test_relations.py",
+      "rights": "unknown",
+      "sha": "7ebe21a93f3d206db7adabda3a5451b84bbf5c3e",
+      "size": 5738
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/README.md",
+      "rights": "unknown",
+      "sha": "e917d8f798f8939907cb77bddc5664ab0f3305c8",
+      "size": 958
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/README.md",
+      "rights": "unknown",
+      "sha": "7d8e8834a1c9767963fec7cea6d4744214e895be",
+      "size": 1642
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/demo.mjs",
+      "rights": "unknown",
+      "sha": "3101165baa47a692f7bf30713763a4114257f31c",
+      "size": 216
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/dispatch.mjs",
+      "rights": "unknown",
+      "sha": "41ea0a7c916b8c8a68c26340af62ea8841e2c021",
+      "size": 2561
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/package-lock.json",
+      "rights": "unknown",
+      "sha": "46cf06babd5384662fd8014939b4595032fa6a16",
+      "size": 790
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/package.json",
+      "rights": "unknown",
+      "sha": "89be39c0caa29ae42dba585259768dba91b7af74",
+      "size": 273
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/policy.mjs",
+      "rights": "unknown",
+      "sha": "6975b4112b0633c171337b969eda97654b7b073a",
+      "size": 635
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/test.mjs",
+      "rights": "unknown",
+      "sha": "299ed328a4da1dc56ef1ae41f43d894c7f2e1c4a",
+      "size": 1721
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/tool-definition.json",
+      "rights": "unknown",
+      "sha": "8d78b2e1b34ee106f7065c29f27e7e34e8a183ff",
+      "size": 392
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/agent-adapter/worker.mjs",
+      "rights": "unknown",
+      "sha": "a0df492cb42e4de4d566096f727b7b068f315b35",
+      "size": 972
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100755",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/smoke.sh",
+      "rights": "unknown",
+      "sha": "28b92f5cd03d6fc663205ae1b77fc4bde6fe6553",
+      "size": 1635
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "tools/unkernel-lab/verified.json",
+      "rights": "unknown",
+      "sha": "7d1d31f991aaeeb611c18449aa8066ea9c3e616d",
+      "size": 349
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "workflows/capability-routing.md",
+      "rights": "unknown",
+      "sha": "465f58aa98623bcf10ecef15b23111f5cbbbd895",
+      "size": 3961
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "workflows/resume-and-close.md",
+      "rights": "unknown",
+      "sha": "959c4fff22e2b6b0dcb80cd7121399760857da97",
+      "size": 4131
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "workflows/skill-lifecycle.md",
+      "rights": "unknown",
+      "sha": "7d8ab87261834587e7b21508e7107944505fa42f",
+      "size": 1248
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "workflows/task-execution.md",
+      "rights": "unknown",
+      "sha": "72001b429da113bbd9e04b79bc0ec1e4ce392da6",
+      "size": 2345
+    },
+    {
+      "evidence": null,
+      "group": "remaining-source-unreviewed",
+      "mode": "100644",
+      "nestedArchive": "not-assessed-nonzip",
+      "path": "workflows/verification.md",
+      "rights": "unknown",
+      "sha": "cc2ef16dcc12f13897fcfb808446dc0f7a27c1ed",
+      "size": 1251
+    }
+  ],
+  "schema": "agenttools-release-review-v1",
+  "scope": "Historical exact Git source tree; legal redistribution is not determined by this inventory.",
+  "snapshotCommit": "8c65e3d339039fa337b00eef29a8cfe4cc830b5a",
+  "snapshotTree": "049a3ffada43f8c497f23da2b7bcf1b74edd7afc"
+}
