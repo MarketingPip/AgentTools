@@ -23,3 +23,12 @@ Check whether success depends on a changing fact or API. Skip lookup for stable 
 - For multistep or interruptible work, [checkpoint, resume, and close](workflows/resume-and-close.md) in the existing project tracker. Keep it current on every working turn with the [continuation prompt](prompts/continue-task.md). Never rely on chat alone for pending commitments.
 - Keep project-specific code with its owner listed in the [project index](docs/project-index.md). Compare changes against the branch you actually reviewed, avoid force-pushes, and never treat a previous green run as a new verification.
 - Before reporting, run `python3 scripts/verify-repo.py` plus the workflow-specific tests and fill a [handoff receipt](templates/task-handoff.md).
+
+## Repository map
+
+- Start with [README.md](README.md) for the overview and [START-HERE.md](START-HERE.md) to route work by outcome.
+- Reusable skills live in `.agents/skills/<name>/`; [.agents/README.md](.agents/README.md) is their canonical index. `skills/` is reference material, not a second installation root.
+- Procedures and project-independent guidance live in `workflows/`, `guides/`, and `docs/`. Check [docs/project-index.md](docs/project-index.md) before placing project-specific material here.
+- Standalone project tools live under `tools/`; skill-specific scripts and fixtures stay with their package. Evaluations and their evidence live under `evals/`.
+- Agent instruction-file support varies by host. [GitHub Copilot's repository-instructions docs](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-repository-instructions) describe `AGENTS.md` files and nearest-file precedence, as well as Copilot-specific repository and path-scoped files. Verify the target agent's docs before relying on a filename.
+- Treat folder names as navigation hints, not proof that a tool works. The [AGENTS.md format](https://agents.md) offers a predictable place for agent guidance; neither it nor host-specific loading rules prove that a particular tree improves task performance. Prefer the existing entry point and acceptance check; don't move or duplicate files just to make the tree look conventional.
