@@ -18,3 +18,7 @@ A browser view of GitHub does not install a skill. Follow the [official skill gu
 ## Portable implementations
 
 The counts above describe a historical host. Run the [inventory](../.agents/skills/capability-inventory/SKILL.md) for this checkout. See [worked tasks](../examples/operator.md) for independent local implementations of charting, document export, slide and workbook generation, and video production. The operator and monitoring driver need the complete checkout. The four artifact packages can be copied individually with their scripts and assets. Managed services and credentials stay with the host.
+
+## December 25 current project discovery
+
+The newer [metadata-only native discovery receipt](native-discovery/native-discovery.md) verifies all 30 canonical project skills enabled using an exact public package fixture, not a full checkout. It does not replace the historical 12-package result or establish detached runtime or Vercel CLI installation.

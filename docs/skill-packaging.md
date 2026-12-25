@@ -6,3 +6,5 @@
 - **Examples must travel:** keep the text, fixture and reproduction instructions in the repository. Do not link to model chats or share URLs, even when a provider currently serves them without login. Use a public primary source for external evidence. CI checks local Markdown targets and rejects known chat-conversation URL patterns in supported example text without visiting providers. This is not an uptime guarantee for external sites.
 
 Run `python3 scripts/verify-repo.py` and `python3 -B -m unittest discover -s tests -p 'test_adoption_contract.py'`. Follow the [setup guide](../SETUP.md) for executable runtimes and checks.
+
+For a measured current Codex project roster, see [native discovery evidence](native-discovery/native-discovery.md). Discovery is not detached installation or runtime verification.
