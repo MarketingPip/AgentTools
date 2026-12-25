@@ -21,7 +21,7 @@ Give an agent a task, the [operator prompt](RUN-ANY-TASK.md) and the tools it ca
 2. If the task needs a skill, choose one from the [package index](.agents/README.md). Use the host's discovery mechanism or read the complete package from the checkout.
 3. Run the smallest acceptance check that can fail. Put the observed result and anything unverified in the [handoff template](templates/task-handoff.md).
 
-[Setup and verification](SETUP.md) · [Packaging contract](docs/skill-packaging.md) · [Worked tasks](examples/operator.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
+[Setup and verification](SETUP.md) · [Packaging contract](docs/skill-packaging.md) · [Portability inventory](docs/skill-portability.md) · [Worked tasks](examples/operator.md) · [Offline bundle](examples/outputs/discovery-kit.zip)
 
 ## What the tests show
 

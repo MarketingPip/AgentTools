@@ -1,0 +1,2286 @@
+{
+  "packages": [
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets-policy.txt",
+          "source": ".agents/skills/agent-operator/SKILL.md",
+          "target": ".agents/skills/agent-operator/assets-policy.txt"
+        },
+        {
+          "link": "scripts/replay.py",
+          "source": ".agents/skills/agent-operator/SKILL.md",
+          "target": ".agents/skills/agent-operator/scripts/replay.py"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "abb3f5f092a261a988c26710122948dcc5ed0ae3",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets-policy.txt",
+          "sha": "e668219ef8fcda2d41438fcde6f2eb07239aa45b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/replay.py",
+          "sha": "664297657e213da716564dd91992673ce5f31c33",
+          "type": "blob"
+        }
+      ],
+      "name": "agent-operator",
+      "outsideLinks": [
+        {
+          "link": "../../../evals/operator/README.md",
+          "source": ".agents/skills/agent-operator/SKILL.md",
+          "target": "evals/operator/README.md"
+        },
+        {
+          "link": "../../../examples/operator.md",
+          "source": ".agents/skills/agent-operator/SKILL.md",
+          "target": "examples/operator.md"
+        },
+        {
+          "link": "../../../prompts/agent-patterns.md",
+          "source": ".agents/skills/agent-operator/SKILL.md",
+          "target": "prompts/agent-patterns.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "evals/operator/README.md",
+          "sha": "664b3812bff4c2e56dcb0940b71b48e74dba693f",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "examples/operator.md",
+          "sha": "1d345bb5306f5458bd395ae467e0f6f368de4034",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "prompts/agent-patterns.md",
+          "sha": "2af93aba0d00eb0ab561ea1b3be3aae362d95851",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "evals/operator/README.md",
+        "examples/operator.md",
+        "prompts/agent-patterns.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/agent-operator",
+      "skillBlob": "abb3f5f092a261a988c26710122948dcc5ed0ae3"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "ecb1ba307fb47bf279f926f652b729964dbf340e",
+          "type": "blob"
+        }
+      ],
+      "name": "artifact-reference-research",
+      "outsideLinks": [
+        {
+          "link": "../../../docs/research/astra-openai.md",
+          "source": ".agents/skills/artifact-reference-research/SKILL.md",
+          "target": "docs/research/astra-openai.md"
+        },
+        {
+          "link": "../../../evals/artifact-reference/README.md",
+          "source": ".agents/skills/artifact-reference-research/SKILL.md",
+          "target": "evals/artifact-reference/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "docs/research/astra-openai.md",
+          "sha": "f7f3c8b1b3c94019c80edd60d202ab55f70967d4",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "evals/artifact-reference/README.md",
+          "sha": "bcdfd8055d9e9bdb4d11463a037f9a7061f99b7d",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "docs/research/astra-openai.md",
+        "evals/artifact-reference/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/artifact-reference-research",
+      "skillBlob": "ecb1ba307fb47bf279f926f652b729964dbf340e"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "example/replay.mjs",
+          "source": ".agents/skills/bounded-reviewer/SKILL.md",
+          "target": ".agents/skills/bounded-reviewer/example/replay.mjs"
+        },
+        {
+          "link": "example/trace.jsonl",
+          "source": ".agents/skills/bounded-reviewer/SKILL.md",
+          "target": ".agents/skills/bounded-reviewer/example/trace.jsonl"
+        },
+        {
+          "link": "scripts/review.mjs",
+          "source": ".agents/skills/bounded-reviewer/SKILL.md",
+          "target": ".agents/skills/bounded-reviewer/scripts/review.mjs"
+        },
+        {
+          "link": "scripts/test.mjs",
+          "source": ".agents/skills/bounded-reviewer/SKILL.md",
+          "target": ".agents/skills/bounded-reviewer/scripts/test.mjs"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "7ad3882ba35793ac90bb33531dc109669117c4e4",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "example/replay.mjs",
+          "sha": "4390eab8849c328e5983cc6ac23e81f1c6189c5b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "example/trace.jsonl",
+          "sha": "28f5232867978504be440214a82ec7f133d8cedf",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/review.mjs",
+          "sha": "bb80d18b74090c7fdb8eaea37aae8169aab47381",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test.mjs",
+          "sha": "c28c7b329f8bbcb4a8ebd52ec023aaad67a4beaa",
+          "type": "blob"
+        }
+      ],
+      "name": "bounded-reviewer",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/bounded-reviewer",
+      "skillBlob": "7ad3882ba35793ac90bb33531dc109669117c4e4"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 1,
+      "insideLinks": [
+        {
+          "link": "assets/example-ledger.json",
+          "source": ".agents/skills/bounded-task-loop/SKILL.md",
+          "target": ".agents/skills/bounded-task-loop/assets/example-ledger.json"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "bf7c709d110277d62ea07a239996dd88a7a2c229",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/example-ledger.json",
+          "sha": "7734029b3d2b6253c5542fc0c0943197f32782bb",
+          "type": "blob"
+        },
+        {
+          "mode": "100755",
+          "path": "scripts/gate.py",
+          "sha": "86298a333a84c786fc10f737cc9146ee83bd6593",
+          "type": "blob"
+        }
+      ],
+      "name": "bounded-task-loop",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/bounded-task-loop",
+      "skillBlob": "bf7c709d110277d62ea07a239996dd88a7a2c229"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 4,
+      "insideLinks": [
+        {
+          "link": "assets/personas.feature",
+          "source": ".agents/skills/browser-user-journeys/SKILL.md",
+          "target": ".agents/skills/browser-user-journeys/assets/personas.feature"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "766e07f66c5b6ce09d5d0f0f2a2d055049b3227b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/personas.feature",
+          "sha": "9263f43a8dbc151004b1ba4e400bb5bf1a8947b9",
+          "type": "blob"
+        }
+      ],
+      "name": "browser-user-journeys",
+      "outsideLinks": [
+        {
+          "link": "../game-studio-qa/SKILL.md",
+          "source": ".agents/skills/browser-user-journeys/SKILL.md",
+          "target": ".agents/skills/game-studio-qa/SKILL.md"
+        },
+        {
+          "link": "../../../tools/browser-capture/README.md",
+          "source": ".agents/skills/browser-user-journeys/SKILL.md",
+          "target": "tools/browser-capture/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/game-studio-qa/SKILL.md",
+          "sha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/browser-capture/README.md",
+          "sha": "53fa20d555e672a540e8cf63be624a8145545a8d",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/game-studio-qa/SKILL.md",
+        "tools/browser-capture/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/browser-user-journeys",
+      "skillBlob": "766e07f66c5b6ce09d5d0f0f2a2d055049b3227b"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "aafa7f94075d0e00a8e9cb2275de3b33f4ff0797",
+          "type": "blob"
+        }
+      ],
+      "name": "capability-inventory",
+      "outsideLinks": [
+        {
+          "link": "../../../templates/capability-inventory.md",
+          "source": ".agents/skills/capability-inventory/SKILL.md",
+          "target": "templates/capability-inventory.md"
+        },
+        {
+          "link": "../../../templates/task-handoff.md",
+          "source": ".agents/skills/capability-inventory/SKILL.md",
+          "target": "templates/task-handoff.md"
+        },
+        {
+          "link": "../../../workflows/skill-lifecycle.md",
+          "source": ".agents/skills/capability-inventory/SKILL.md",
+          "target": "workflows/skill-lifecycle.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "templates/capability-inventory.md",
+          "sha": "67c79601dc5203eb66075525429263b80f817599",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "templates/task-handoff.md",
+          "sha": "f36ccf9a07551f6751a9fe2f471539dcd07a48c9",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "workflows/skill-lifecycle.md",
+          "sha": "7d8ab87261834587e7b21508e7107944505fa42f",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "templates/capability-inventory.md",
+        "templates/task-handoff.md",
+        "workflows/skill-lifecycle.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/capability-inventory",
+      "skillBlob": "aafa7f94075d0e00a8e9cb2275de3b33f4ff0797"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 8,
+      "insideLinks": [
+        {
+          "link": "references/browser-smoke.md",
+          "source": ".agents/skills/coding-agent-device-qa/SKILL.md",
+          "target": ".agents/skills/coding-agent-device-qa/references/browser-smoke.md"
+        },
+        {
+          "link": "references/runner-selection.md",
+          "source": ".agents/skills/coding-agent-device-qa/SKILL.md",
+          "target": ".agents/skills/coding-agent-device-qa/references/runner-selection.md"
+        },
+        {
+          "link": "references/verification.md",
+          "source": ".agents/skills/coding-agent-device-qa/SKILL.md",
+          "target": ".agents/skills/coding-agent-device-qa/references/verification.md"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "d52a2bca2a0a97a500ce2f57cc0d12e1c1cd5280",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/browser-smoke.md",
+          "sha": "16bb3f20400ae09f6fd8cd610036c1772e62f33a",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/runner-selection.md",
+          "sha": "395193c465eef25dd5fa8c3c84ff284b24f77c25",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/verification.md",
+          "sha": "b594c33171b8e0140a22117936eb7e8e32e2e8fb",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/browser/fixture.html",
+          "sha": "bfb4196dc84c268c3b2026c483a6134905e2762a",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/browser/package-lock.json",
+          "sha": "86693bcebb37a72cd5faf96348fc310d0405ee30",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/browser/package.json",
+          "sha": "73e03155b195722804a2871bb4b9a89b9586a695",
+          "type": "blob"
+        },
+        {
+          "mode": "100755",
+          "path": "scripts/browser/run-local.sh",
+          "sha": "82852056b280699772f076472bab81f98ba837f6",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/browser/smoke.mjs",
+          "sha": "67e54c56a13918fe99f552069f3042e279dbfbaf",
+          "type": "blob"
+        },
+        {
+          "mode": "100755",
+          "path": "scripts/host-preflight.sh",
+          "sha": "cbf76554ea690e55d35269c64ea1b59b1aa2a2d4",
+          "type": "blob"
+        }
+      ],
+      "name": "coding-agent-device-qa",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/coding-agent-device-qa",
+      "skillBlob": "d52a2bca2a0a97a500ce2f57cc0d12e1c1cd5280"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "scripts/choose.py",
+          "source": ".agents/skills/connector-routing/SKILL.md",
+          "target": ".agents/skills/connector-routing/scripts/choose.py"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "b5dea99162615ddf9161aff839ea3bc612163a0b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/choose.py",
+          "sha": "4905ea62f9bfe2ea0cd82f7d183f5e6cba22313e",
+          "type": "blob"
+        }
+      ],
+      "name": "connector-routing",
+      "outsideLinks": [
+        {
+          "link": "../../../docs/connector-research.md",
+          "source": ".agents/skills/connector-routing/SKILL.md",
+          "target": "docs/connector-research.md"
+        },
+        {
+          "link": "../../../examples/public-data-chart/README.md",
+          "source": ".agents/skills/connector-routing/SKILL.md",
+          "target": "examples/public-data-chart/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "docs/connector-research.md",
+          "sha": "88faeffaf2f1703f77b904c59d063ead003186d3",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "examples/public-data-chart/README.md",
+          "sha": "cdae0d088a380e17317585eb20c9976c72dfe5a4",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "docs/connector-research.md",
+        "examples/public-data-chart/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/connector-routing",
+      "skillBlob": "b5dea99162615ddf9161aff839ea3bc612163a0b"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/methods.md",
+          "source": ".agents/skills/decision-lab/SKILL.md",
+          "target": ".agents/skills/decision-lab/assets/methods.md"
+        },
+        {
+          "link": "assets/plans.json",
+          "source": ".agents/skills/decision-lab/SKILL.md",
+          "target": ".agents/skills/decision-lab/assets/plans.json"
+        },
+        {
+          "link": "assets/update.json",
+          "source": ".agents/skills/decision-lab/SKILL.md",
+          "target": ".agents/skills/decision-lab/assets/update.json"
+        },
+        {
+          "link": "plans.json",
+          "source": ".agents/skills/decision-lab/assets/methods.md",
+          "target": ".agents/skills/decision-lab/assets/plans.json"
+        },
+        {
+          "link": "update.json",
+          "source": ".agents/skills/decision-lab/assets/methods.md",
+          "target": ".agents/skills/decision-lab/assets/update.json"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "400c2cb63275c4d4b162366a760558c42a25db4d",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/methods.md",
+          "sha": "53b60e2b9847d36951455769355c882270cfd064",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/plans.json",
+          "sha": "9c7aa6ea25767feb449cefe5357838429cd6d262",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/update.json",
+          "sha": "a827f4d15a1f18265f7905d302d6bc50ef41441e",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/decide.py",
+          "sha": "44382ced540a45cbb587338199cd06585aca74f8",
+          "type": "blob"
+        }
+      ],
+      "name": "decision-lab",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/decision-lab",
+      "skillBlob": "400c2cb63275c4d4b162366a760558c42a25db4d"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/brief.md",
+          "source": ".agents/skills/document-export/SKILL.md",
+          "target": ".agents/skills/document-export/assets/brief.md"
+        },
+        {
+          "link": "scripts/export.py",
+          "source": ".agents/skills/document-export/SKILL.md",
+          "target": ".agents/skills/document-export/scripts/export.py"
+        },
+        {
+          "link": "scripts/test_export.py",
+          "source": ".agents/skills/document-export/SKILL.md",
+          "target": ".agents/skills/document-export/scripts/test_export.py"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "cc5d76a87c1b5a8209679d428953c314405303d6",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/brief.md",
+          "sha": "65a4aca8a67177cf6de3a53d7680ffcc36fd493b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/export.py",
+          "sha": "69bf2576a308d5fdcc1dd8f0ab7e0e4333162c00",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test_export.py",
+          "sha": "3f3932d03d54e6bd1820ba0021bc15ab3ba6e8f7",
+          "type": "blob"
+        }
+      ],
+      "name": "document-export",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/document-export",
+      "skillBlob": "cc5d76a87c1b5a8209679d428953c314405303d6"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/web.json",
+          "source": ".agents/skills/dossier-video/SKILL.md",
+          "target": ".agents/skills/dossier-video/assets/web.json"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "55cf82c650b285719d970d5d321e7a4fa56a499b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/web.json",
+          "sha": "421515fa333293d50f238c6dce1441f5d01b48dd",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/render.py",
+          "sha": "5c93a850393f149a543433c6c932f078870f32aa",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test_render.py",
+          "sha": "3da4bf4e110710caef8077acce5dcce52f2602ec",
+          "type": "blob"
+        }
+      ],
+      "name": "dossier-video",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/dossier-video",
+      "skillBlob": "55cf82c650b285719d970d5d321e7a4fa56a499b"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/bowling.jsonl",
+          "source": ".agents/skills/evidence-review/SKILL.md",
+          "target": ".agents/skills/evidence-review/assets/bowling.jsonl"
+        },
+        {
+          "link": "assets/cases.md",
+          "source": ".agents/skills/evidence-review/SKILL.md",
+          "target": ".agents/skills/evidence-review/assets/cases.md"
+        },
+        {
+          "link": "assets/chart.jsonl",
+          "source": ".agents/skills/evidence-review/SKILL.md",
+          "target": ".agents/skills/evidence-review/assets/chart.jsonl"
+        },
+        {
+          "link": "assets/video.jsonl",
+          "source": ".agents/skills/evidence-review/SKILL.md",
+          "target": ".agents/skills/evidence-review/assets/video.jsonl"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "447bac1bd3f6b2c2ef0406acbb0027c924da1b66",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/bowling.jsonl",
+          "sha": "7477c5a4ea05206769f24f5e7a48a61c96c6aa66",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/cases.md",
+          "sha": "0a2a1c23d89a89c476bf5553a2447d134a764201",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/chart.jsonl",
+          "sha": "7239a4876cb52752ae2d7e627d96f8a9e0683818",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/video.jsonl",
+          "sha": "5a8e2eb264d07d6e4d0329a05db9de8523b4650a",
+          "type": "blob"
+        }
+      ],
+      "name": "evidence-review",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/evidence-review",
+      "skillBlob": "447bac1bd3f6b2c2ef0406acbb0027c924da1b66"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "95066c052b3b87021aa9a4b974eefceec3198231",
+          "type": "blob"
+        }
+      ],
+      "name": "extract-to-chart",
+      "outsideLinks": [
+        {
+          "link": "../production-studio/SKILL.md",
+          "source": ".agents/skills/extract-to-chart/SKILL.md",
+          "target": ".agents/skills/production-studio/SKILL.md"
+        },
+        {
+          "link": "../source-research-workflow/SKILL.md",
+          "source": ".agents/skills/extract-to-chart/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/SKILL.md"
+        },
+        {
+          "link": "../../../tools/extract-to-chart/README.md",
+          "source": ".agents/skills/extract-to-chart/SKILL.md",
+          "target": "tools/extract-to-chart/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/production-studio/SKILL.md",
+          "sha": "3f3a7d31b69719d58af89907ddca240998386062",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/source-research-workflow/SKILL.md",
+          "sha": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/extract-to-chart/README.md",
+          "sha": "54ec6f023d8f575f65fbd0bc4ba334c6348c39d6",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/production-studio/SKILL.md",
+        ".agents/skills/source-research-workflow/SKILL.md",
+        "tools/extract-to-chart/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/extract-to-chart",
+      "skillBlob": "95066c052b3b87021aa9a4b974eefceec3198231"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 1,
+      "insideLinks": [
+        {
+          "link": "scripts/demo.mjs",
+          "source": ".agents/skills/fetch-workbench/SKILL.md",
+          "target": ".agents/skills/fetch-workbench/scripts/demo.mjs"
+        },
+        {
+          "link": "scripts/route.mjs",
+          "source": ".agents/skills/fetch-workbench/SKILL.md",
+          "target": ".agents/skills/fetch-workbench/scripts/route.mjs"
+        },
+        {
+          "link": "scripts/workbench.mjs",
+          "source": ".agents/skills/fetch-workbench/SKILL.md",
+          "target": ".agents/skills/fetch-workbench/scripts/workbench.mjs"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "362fd2f60ff9258a83082a752df22c069843fe1e",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/demo.mjs",
+          "sha": "48da71a6c3cef5f18378d7d7ad1ce8e8ba1bbd39",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/route.mjs",
+          "sha": "1c43605e449d1e54a830aaf3f5b6605a5607c664",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test.mjs",
+          "sha": "62f3e90e4c760d37e3a991636a68dd1b4185cc1c",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/workbench.mjs",
+          "sha": "88ed7d4b78dff57d3a11ae91ca0ff635bb6c6673",
+          "type": "blob"
+        }
+      ],
+      "name": "fetch-workbench",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/fetch-workbench",
+      "skillBlob": "362fd2f60ff9258a83082a752df22c069843fe1e"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 4,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "4f64433cbbe7edefd16ad53ceb301e91237348cc",
+          "type": "blob"
+        }
+      ],
+      "name": "finance-data-evidence",
+      "outsideLinks": [
+        {
+          "link": "../../../evals/finance-data-evidence/README.md",
+          "source": ".agents/skills/finance-data-evidence/SKILL.md",
+          "target": "evals/finance-data-evidence/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "evals/finance-data-evidence/README.md",
+          "sha": "12b714bb8f47cd64dd377b2cd9a7d8f139d3973e",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "evals/finance-data-evidence/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/finance-data-evidence",
+      "skillBlob": "4f64433cbbe7edefd16ad53ceb301e91237348cc"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 2,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+          "type": "blob"
+        }
+      ],
+      "name": "game-studio-qa",
+      "outsideLinks": [
+        {
+          "link": "../browser-user-journeys/SKILL.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": ".agents/skills/browser-user-journeys/SKILL.md"
+        },
+        {
+          "link": "../coding-agent-device-qa/SKILL.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": ".agents/skills/coding-agent-device-qa/SKILL.md"
+        },
+        {
+          "link": "../production-studio/SKILL.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": ".agents/skills/production-studio/SKILL.md"
+        },
+        {
+          "link": "../spec-driven-tdd/SKILL.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": ".agents/skills/spec-driven-tdd/SKILL.md"
+        },
+        {
+          "link": "../still-to-animation/SKILL.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": ".agents/skills/still-to-animation/SKILL.md"
+        },
+        {
+          "link": "../../../evals/freshness/README.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": "evals/freshness/README.md"
+        },
+        {
+          "link": "../../../tools/game-qa-example/README.md",
+          "source": ".agents/skills/game-studio-qa/SKILL.md",
+          "target": "tools/game-qa-example/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/browser-user-journeys/SKILL.md",
+          "sha": "766e07f66c5b6ce09d5d0f0f2a2d055049b3227b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/coding-agent-device-qa/SKILL.md",
+          "sha": "d52a2bca2a0a97a500ce2f57cc0d12e1c1cd5280",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/production-studio/SKILL.md",
+          "sha": "3f3a7d31b69719d58af89907ddca240998386062",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/spec-driven-tdd/SKILL.md",
+          "sha": "21cc8ba2c118372568cd90dfdea4303cde99073b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/still-to-animation/SKILL.md",
+          "sha": "09f9fcc33de9dc8bf6b26c2f803dc42389b5635a",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "evals/freshness/README.md",
+          "sha": "91dc55b9fb267da959c1185a00d89089090003f9",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/game-qa-example/README.md",
+          "sha": "f2a757b68a456e12cc426ad4b140cf7705c9060a",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/browser-user-journeys/SKILL.md",
+        ".agents/skills/coding-agent-device-qa/SKILL.md",
+        ".agents/skills/production-studio/SKILL.md",
+        ".agents/skills/spec-driven-tdd/SKILL.md",
+        ".agents/skills/still-to-animation/SKILL.md",
+        "evals/freshness/README.md",
+        "tools/game-qa-example/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/game-studio-qa",
+      "skillBlob": "ab275b88d8273fa2c165206925d065d5ca7c3c77"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 3,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "21b499f0d9ad9924acb21874368a26ee614433f0",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/check.py",
+          "sha": "e2269cee39864b35410dde54e6537cff93da92f3",
+          "type": "blob"
+        }
+      ],
+      "name": "health-recall-evidence",
+      "outsideLinks": [
+        {
+          "link": "../../../evals/health-recall-evidence/README.md",
+          "source": ".agents/skills/health-recall-evidence/SKILL.md",
+          "target": "evals/health-recall-evidence/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "evals/health-recall-evidence/README.md",
+          "sha": "0ee4d9d37ac0bdbd93f82068f5948e95d92355c1",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "evals/health-recall-evidence/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/health-recall-evidence",
+      "skillBlob": "21b499f0d9ad9924acb21874368a26ee614433f0"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "references/hosted.md",
+          "source": ".agents/skills/native-capability-map/SKILL.md",
+          "target": ".agents/skills/native-capability-map/references/hosted.md"
+        },
+        {
+          "link": "references/local.md",
+          "source": ".agents/skills/native-capability-map/SKILL.md",
+          "target": ".agents/skills/native-capability-map/references/local.md"
+        },
+        {
+          "link": "references/session.json",
+          "source": ".agents/skills/native-capability-map/SKILL.md",
+          "target": ".agents/skills/native-capability-map/references/session.json"
+        },
+        {
+          "link": "scripts/inventory.py",
+          "source": ".agents/skills/native-capability-map/SKILL.md",
+          "target": ".agents/skills/native-capability-map/scripts/inventory.py"
+        },
+        {
+          "link": "scripts/test_inventory.py",
+          "source": ".agents/skills/native-capability-map/SKILL.md",
+          "target": ".agents/skills/native-capability-map/scripts/test_inventory.py"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "68c622f953d9e8294a506d86b4e267c8d0a46d3f",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/hosted.md",
+          "sha": "05d4e5bd8c0dfd2000cc6e2a9ba3db17df2099b7",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/local.md",
+          "sha": "863de26c16a7574370a624fe6eb1f0a9a5ebd623",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/session.json",
+          "sha": "149a36ab18036da3bd7305de46b6058e0384843f",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/inventory.py",
+          "sha": "4912e28e90076a758cfdca7236951389235e416b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test_inventory.py",
+          "sha": "5f67bad49a26310e13e36b15f615005479d9fba6",
+          "type": "blob"
+        }
+      ],
+      "name": "native-capability-map",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/native-capability-map",
+      "skillBlob": "68c622f953d9e8294a506d86b4e267c8d0a46d3f"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 5,
+      "insideLinks": [
+        {
+          "link": "references/production-manifest.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": ".agents/skills/production-studio/references/production-manifest.md"
+        },
+        {
+          "link": "references/shot-routing.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": ".agents/skills/production-studio/references/shot-routing.md"
+        },
+        {
+          "link": "production-manifest.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": ".agents/skills/production-studio/references/production-manifest.md"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "3f3a7d31b69719d58af89907ddca240998386062",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/production-manifest.md",
+          "sha": "2ff29ce98e038eeb4de6dd6b2e3779811727c346",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/shot-routing.md",
+          "sha": "dbe10412e5cd548c58cecbf84720f256c0f0143c",
+          "type": "blob"
+        }
+      ],
+      "name": "production-studio",
+      "outsideLinks": [
+        {
+          "link": "../game-studio-qa/SKILL.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": ".agents/skills/game-studio-qa/SKILL.md"
+        },
+        {
+          "link": "../source-research-workflow/SKILL.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/SKILL.md"
+        },
+        {
+          "link": "../still-to-animation/SKILL.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": ".agents/skills/still-to-animation/SKILL.md"
+        },
+        {
+          "link": "../../../examples/dragon-chase.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": "examples/dragon-chase.md"
+        },
+        {
+          "link": "../../../tools/browser-capture/README.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": "tools/browser-capture/README.md"
+        },
+        {
+          "link": "../../../tools/browser-capture/README.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": "tools/browser-capture/README.md"
+        },
+        {
+          "link": "../../../tools/chase-replay/README.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": "tools/chase-replay/README.md"
+        },
+        {
+          "link": "../../../tools/evidence-cut/README.md",
+          "source": ".agents/skills/production-studio/SKILL.md",
+          "target": "tools/evidence-cut/README.md"
+        },
+        {
+          "link": "../../game-studio-qa/SKILL.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": ".agents/skills/game-studio-qa/SKILL.md"
+        },
+        {
+          "link": "../../source-research-workflow/SKILL.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": ".agents/skills/source-research-workflow/SKILL.md"
+        },
+        {
+          "link": "../../still-to-animation/SKILL.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": ".agents/skills/still-to-animation/SKILL.md"
+        },
+        {
+          "link": "../../../../tools/browser-capture/README.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": "tools/browser-capture/README.md"
+        },
+        {
+          "link": "../../../../tools/chase-replay/README.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": "tools/chase-replay/README.md"
+        },
+        {
+          "link": "../../../../tools/evidence-cut/README.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": "tools/evidence-cut/README.md"
+        },
+        {
+          "link": "../../../../tools/game-qa-example/README.md",
+          "source": ".agents/skills/production-studio/references/shot-routing.md",
+          "target": "tools/game-qa-example/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/game-studio-qa/SKILL.md",
+          "sha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/source-research-workflow/SKILL.md",
+          "sha": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/still-to-animation/SKILL.md",
+          "sha": "09f9fcc33de9dc8bf6b26c2f803dc42389b5635a",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "examples/dragon-chase.md",
+          "sha": "3745b8d0df822a7f9eaaf6e4f77159c0dae80603",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/browser-capture/README.md",
+          "sha": "53fa20d555e672a540e8cf63be624a8145545a8d",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/chase-replay/README.md",
+          "sha": "a29b848c933f5825dd63578c386ea32b5d698e50",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/evidence-cut/README.md",
+          "sha": "b865190a112170e114a44e2f6b36b817fa6bd0ef",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/game-qa-example/README.md",
+          "sha": "f2a757b68a456e12cc426ad4b140cf7705c9060a",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/game-studio-qa/SKILL.md",
+        ".agents/skills/source-research-workflow/SKILL.md",
+        ".agents/skills/still-to-animation/SKILL.md",
+        "examples/dragon-chase.md",
+        "tools/browser-capture/README.md",
+        "tools/chase-replay/README.md",
+        "tools/evidence-cut/README.md",
+        "tools/game-qa-example/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/production-studio",
+      "skillBlob": "3f3a7d31b69719d58af89907ddca240998386062"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 1,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "2c2a89ce045a6a1efc4912f05ab15bf1d46ed7fd",
+          "type": "blob"
+        }
+      ],
+      "name": "reasoning-checks",
+      "outsideLinks": [
+        {
+          "link": "../decision-lab/SKILL.md",
+          "source": ".agents/skills/reasoning-checks/SKILL.md",
+          "target": ".agents/skills/decision-lab/SKILL.md"
+        },
+        {
+          "link": "../skill-discovery/SKILL.md",
+          "source": ".agents/skills/reasoning-checks/SKILL.md",
+          "target": ".agents/skills/skill-discovery/SKILL.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/decision-lab/SKILL.md",
+          "sha": "400c2cb63275c4d4b162366a760558c42a25db4d",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/skill-discovery/SKILL.md",
+          "sha": "54509f93920edd0da8ef0f2258dfd3d571b07c77",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/decision-lab/SKILL.md",
+        ".agents/skills/skill-discovery/SKILL.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/reasoning-checks",
+      "skillBlob": "2c2a89ce045a6a1efc4912f05ab15bf1d46ed7fd"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 7,
+      "insideLinks": [
+        {
+          "link": "assets/openclaw.json",
+          "source": ".agents/skills/skill-discovery/SKILL.md",
+          "target": ".agents/skills/skill-discovery/assets/openclaw.json"
+        },
+        {
+          "link": "assets/sources.json",
+          "source": ".agents/skills/skill-discovery/SKILL.md",
+          "target": ".agents/skills/skill-discovery/assets/sources.json"
+        },
+        {
+          "link": "scripts/find.py",
+          "source": ".agents/skills/skill-discovery/SKILL.md",
+          "target": ".agents/skills/skill-discovery/scripts/find.py"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "54509f93920edd0da8ef0f2258dfd3d571b07c77",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/openclaw.json",
+          "sha": "71f8961102364517ce76fa24c8316c351d9d80ea",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/sources.json",
+          "sha": "c2c9242882a3bce730bd5a88ac5e197388260f50",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/find.py",
+          "sha": "ed2ee98d9f20a5e63756d05aa3f91e9a249d3a0e",
+          "type": "blob"
+        }
+      ],
+      "name": "skill-discovery",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/skill-discovery",
+      "skillBlob": "54509f93920edd0da8ef0f2258dfd3d571b07c77"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "8a4807a058aad9d7b8adb102c94801a78b3d32c1",
+          "type": "blob"
+        }
+      ],
+      "name": "skill-portability-audit",
+      "outsideLinks": [
+        {
+          "link": "../../../workflows/skill-lifecycle.md",
+          "source": ".agents/skills/skill-portability-audit/SKILL.md",
+          "target": "workflows/skill-lifecycle.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "workflows/skill-lifecycle.md",
+          "sha": "7d8ab87261834587e7b21508e7107944505fa42f",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "workflows/skill-lifecycle.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/skill-portability-audit",
+      "skillBlob": "8a4807a058aad9d7b8adb102c94801a78b3d32c1"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 4,
+      "insideLinks": [
+        {
+          "link": "assets/claim-ledger.md",
+          "source": ".agents/skills/source-research-workflow/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/assets/claim-ledger.md"
+        },
+        {
+          "link": "assets/dossier.md",
+          "source": ".agents/skills/source-research-workflow/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/assets/dossier.md"
+        },
+        {
+          "link": "references/runbook.md",
+          "source": ".agents/skills/source-research-workflow/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/references/runbook.md"
+        },
+        {
+          "link": "../assets/dossier.md",
+          "source": ".agents/skills/source-research-workflow/references/runbook.md",
+          "target": ".agents/skills/source-research-workflow/assets/dossier.md"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/claim-ledger.md",
+          "sha": "347d32ee09da6aa51a849d0b6c46eeea7fc9d9f6",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/dossier.md",
+          "sha": "8982e2964a22a51a13be852f0a76c854d8d7db52",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/runbook.md",
+          "sha": "9d6552a2238dc7d7f98c33302fa1f3e2d80eb7be",
+          "type": "blob"
+        }
+      ],
+      "name": "source-research-workflow",
+      "outsideLinks": [
+        {
+          "link": "../extract-to-chart/SKILL.md",
+          "source": ".agents/skills/source-research-workflow/SKILL.md",
+          "target": ".agents/skills/extract-to-chart/SKILL.md"
+        },
+        {
+          "link": "../production-studio/SKILL.md",
+          "source": ".agents/skills/source-research-workflow/SKILL.md",
+          "target": ".agents/skills/production-studio/SKILL.md"
+        },
+        {
+          "link": "../../production-studio/SKILL.md",
+          "source": ".agents/skills/source-research-workflow/references/runbook.md",
+          "target": ".agents/skills/production-studio/SKILL.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/extract-to-chart/SKILL.md",
+          "sha": "95066c052b3b87021aa9a4b974eefceec3198231",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/production-studio/SKILL.md",
+          "sha": "3f3a7d31b69719d58af89907ddca240998386062",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/extract-to-chart/SKILL.md",
+        ".agents/skills/production-studio/SKILL.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/source-research-workflow",
+      "skillBlob": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 1,
+      "insideLinks": [
+        {
+          "link": "assets/restore-project.feature",
+          "source": ".agents/skills/spec-driven-tdd/SKILL.md",
+          "target": ".agents/skills/spec-driven-tdd/assets/restore-project.feature"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "21cc8ba2c118372568cd90dfdea4303cde99073b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/restore-project.feature",
+          "sha": "0168c3b76b97dd4365296981a2576da07328421b",
+          "type": "blob"
+        }
+      ],
+      "name": "spec-driven-tdd",
+      "outsideLinks": [
+        {
+          "link": "../game-studio-qa/SKILL.md",
+          "source": ".agents/skills/spec-driven-tdd/SKILL.md",
+          "target": ".agents/skills/game-studio-qa/SKILL.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/game-studio-qa/SKILL.md",
+          "sha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/game-studio-qa/SKILL.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/spec-driven-tdd",
+      "skillBlob": "21cc8ba2c118372568cd90dfdea4303cde99073b"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 2,
+      "insideLinks": [
+        {
+          "link": "assets/motion-template.json",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": ".agents/skills/still-to-animation/assets/motion-template.json"
+        },
+        {
+          "link": "references/chase.md",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": ".agents/skills/still-to-animation/references/chase.md"
+        },
+        {
+          "link": "references/verification.md",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": ".agents/skills/still-to-animation/references/verification.md"
+        },
+        {
+          "link": "fixture-frame-hashes.json",
+          "source": ".agents/skills/still-to-animation/references/verification.md",
+          "target": ".agents/skills/still-to-animation/references/fixture-frame-hashes.json"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "09f9fcc33de9dc8bf6b26c2f803dc42389b5635a",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/motion-template.json",
+          "sha": "469428506e47ecc2c481ccf0e565355338d5aab4",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/chase.md",
+          "sha": "2f551e6b67e0ea772be8379a63e0f9ae09e4f8e8",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/fixture-frame-hashes.json",
+          "sha": "61b6fe997a41337685b1557fb9478194428cb857",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "references/verification.md",
+          "sha": "553bcc781aadbe66da376e27b0b7293f0c931039",
+          "type": "blob"
+        },
+        {
+          "mode": "100755",
+          "path": "scripts/compose.py",
+          "sha": "ec2a593002093b4bea9da20fe845b1e531f7843e",
+          "type": "blob"
+        },
+        {
+          "mode": "100755",
+          "path": "scripts/example_project.py",
+          "sha": "2768db0581b487b92dcc22ed422d14f0a1e7d61a",
+          "type": "blob"
+        },
+        {
+          "mode": "100755",
+          "path": "scripts/self_test.py",
+          "sha": "981ebf7b8c99646fe156a68e780c9e0ee36d533e",
+          "type": "blob"
+        }
+      ],
+      "name": "still-to-animation",
+      "outsideLinks": [
+        {
+          "link": "../game-studio-qa/SKILL.md",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": ".agents/skills/game-studio-qa/SKILL.md"
+        },
+        {
+          "link": "../production-studio/SKILL.md",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": ".agents/skills/production-studio/SKILL.md"
+        },
+        {
+          "link": "../../../examples/dragon-chase.md",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": "examples/dragon-chase.md"
+        },
+        {
+          "link": "../../../tools/chase-replay/README.md",
+          "source": ".agents/skills/still-to-animation/SKILL.md",
+          "target": "tools/chase-replay/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/game-studio-qa/SKILL.md",
+          "sha": "ab275b88d8273fa2c165206925d065d5ca7c3c77",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/production-studio/SKILL.md",
+          "sha": "3f3a7d31b69719d58af89907ddca240998386062",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "examples/dragon-chase.md",
+          "sha": "3745b8d0df822a7f9eaaf6e4f77159c0dae80603",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/chase-replay/README.md",
+          "sha": "a29b848c933f5825dd63578c386ea32b5d698e50",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/game-studio-qa/SKILL.md",
+        ".agents/skills/production-studio/SKILL.md",
+        "examples/dragon-chase.md",
+        "tools/chase-replay/README.md"
+      ],
+      "packaging": "full-checkout-required",
+      "root": ".agents/skills/still-to-animation",
+      "skillBlob": "09f9fcc33de9dc8bf6b26c2f803dc42389b5635a"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/demo.csv",
+          "source": ".agents/skills/table-to-office/SKILL.md",
+          "target": ".agents/skills/table-to-office/assets/demo.csv"
+        },
+        {
+          "link": "scripts/build.py",
+          "source": ".agents/skills/table-to-office/SKILL.md",
+          "target": ".agents/skills/table-to-office/scripts/build.py"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "419b0086b14388644777b15aba3333b7343d5a83",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/demo.csv",
+          "sha": "89bb97589e119d77716c70794445c50c9a24b6b6",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/build.py",
+          "sha": "8622b9beeb2103dea34cc9abe5ebb4f67fe71c35",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test_build.py",
+          "sha": "2052b11812e4b8788e4e77d707b6a413e4713081",
+          "type": "blob"
+        }
+      ],
+      "name": "table-to-office",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/table-to-office",
+      "skillBlob": "419b0086b14388644777b15aba3333b7343d5a83"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/cases.json",
+          "source": ".agents/skills/task-memory/SKILL.md",
+          "target": ".agents/skills/task-memory/assets/cases.json"
+        },
+        {
+          "link": "assets/results.json",
+          "source": ".agents/skills/task-memory/SKILL.md",
+          "target": ".agents/skills/task-memory/assets/results.json"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "fa4ff3a4b55d30950fa565503806c9026f48c4ae",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/cases.json",
+          "sha": "da8fb7369ff5b659a01041fe7378473c360ea92a",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/results.json",
+          "sha": "4895b99c0b0e5910ee4429b1b45c4a84e6dc3adf",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/benchmark.py",
+          "sha": "6832475a9bac6b3f947442cea24eec4c66f7467b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/memory.py",
+          "sha": "5a39ef9dc9727de1a32e6e25b004eaa8cf3cdb37",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test_memory.py",
+          "sha": "7d8715663fcbb88768f1aa72d2fc0dc2fe7e4231",
+          "type": "blob"
+        }
+      ],
+      "name": "task-memory",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/task-memory",
+      "skillBlob": "fa4ff3a4b55d30950fa565503806c9026f48c4ae"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 1,
+      "insideLinks": [
+        {
+          "link": "assets/recipe.json",
+          "source": ".agents/skills/web-table-chart/SKILL.md",
+          "target": ".agents/skills/web-table-chart/assets/recipe.json"
+        },
+        {
+          "link": "assets/sample.html.txt",
+          "source": ".agents/skills/web-table-chart/SKILL.md",
+          "target": ".agents/skills/web-table-chart/assets/sample.html.txt"
+        },
+        {
+          "link": "assets/source.json",
+          "source": ".agents/skills/web-table-chart/SKILL.md",
+          "target": ".agents/skills/web-table-chart/assets/source.json"
+        },
+        {
+          "link": "example/chart.svg",
+          "source": ".agents/skills/web-table-chart/SKILL.md",
+          "target": ".agents/skills/web-table-chart/example/chart.svg"
+        },
+        {
+          "link": "example/receipt.json",
+          "source": ".agents/skills/web-table-chart/SKILL.md",
+          "target": ".agents/skills/web-table-chart/example/receipt.json"
+        },
+        {
+          "link": "example/series.csv",
+          "source": ".agents/skills/web-table-chart/SKILL.md",
+          "target": ".agents/skills/web-table-chart/example/series.csv"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "7489771d06459e3ff3dbfd01d3e65f68770a9be0",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/recipe.json",
+          "sha": "831b808ef26dcc43fe18319aad96e1f7ffdd77d9",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/sample.html.txt",
+          "sha": "1bcdab2377f329084a438f8b64c35249a65196fa",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/source.json",
+          "sha": "95f0fceb594116f69fe52ee98622b42478ff56cd",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "example/chart.svg",
+          "sha": "f74dd78b29b9a515009a87bdc4ac327c445f04ef",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "example/receipt.json",
+          "sha": "d4f25493020fde21e19783e585a9479e2fac1422",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "example/series.csv",
+          "sha": "acb6e62b0215cf323463e80669586568a54a126b",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/chart.py",
+          "sha": "fbecb06ad3ef434f47d5cad8f94e80fc58bb2054",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "scripts/test_chart.py",
+          "sha": "3d433ca7fb048b7c3f71e24ea02e82d5c22e2547",
+          "type": "blob"
+        }
+      ],
+      "name": "web-table-chart",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/web-table-chart",
+      "skillBlob": "7489771d06459e3ff3dbfd01d3e65f68770a9be0"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/brief.md",
+          "source": ".agents/skills/work-coordinator/SKILL.md",
+          "target": ".agents/skills/work-coordinator/assets/brief.md"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "e88f2a0b6db69d4cc326aa3aa92e594d78eb0668",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/brief.md",
+          "sha": "f618e91b5e11343f8d17c6772f79f6d2b5800381",
+          "type": "blob"
+        }
+      ],
+      "name": "work-coordinator",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/work-coordinator",
+      "skillBlob": "e88f2a0b6db69d4cc326aa3aa92e594d78eb0668"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [
+        {
+          "link": "assets/draft-brief.md",
+          "source": ".agents/skills/writing-workbench/SKILL.md",
+          "target": ".agents/skills/writing-workbench/assets/draft-brief.md"
+        }
+      ],
+      "kind": "canonical",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "ae8408942fb3f7cce650e4ce1ded636100268865",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "assets/draft-brief.md",
+          "sha": "16ff27ea2f702618f8adb009a5d90f8a700c9cea",
+          "type": "blob"
+        }
+      ],
+      "name": "writing-workbench",
+      "outsideLinks": [],
+      "outsideObjects": [],
+      "outsidePaths": [],
+      "packaging": "self-contained-link-candidate",
+      "root": ".agents/skills/writing-workbench",
+      "skillBlob": "ae8408942fb3f7cce650e4ce1ded636100268865"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "legacy-reference",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "884295ba83bf11f6345cbbd6eefeed7a4684550f",
+          "type": "blob"
+        }
+      ],
+      "name": "device-qa",
+      "outsideLinks": [
+        {
+          "link": "../../docs/device-runner-strategy.md",
+          "source": "skills/device-qa/SKILL.md",
+          "target": "docs/device-runner-strategy.md"
+        },
+        {
+          "link": "../../tools/device-qa-kit/README.md",
+          "source": "skills/device-qa/SKILL.md",
+          "target": "tools/device-qa-kit/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "docs/device-runner-strategy.md",
+          "sha": "baea7f51ba6b2ceb32862142407fef071915f163",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/device-qa-kit/README.md",
+          "sha": "e4524b6651b0012dc999a9c882c13bfc022259ea",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "docs/device-runner-strategy.md",
+        "tools/device-qa-kit/README.md"
+      ],
+      "packaging": "legacy-reference-not-install-root",
+      "root": "skills/device-qa",
+      "skillBlob": "884295ba83bf11f6345cbbd6eefeed7a4684550f"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "legacy-reference",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "4ba8d312a80018fabb8fa0e70f7e8928b4660f26",
+          "type": "blob"
+        }
+      ],
+      "name": "evidence-video",
+      "outsideLinks": [
+        {
+          "link": "../../tools/evidence-cut/README.md",
+          "source": "skills/evidence-video/SKILL.md",
+          "target": "tools/evidence-cut/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "tools/evidence-cut/README.md",
+          "sha": "b865190a112170e114a44e2f6b36b817fa6bd0ef",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "tools/evidence-cut/README.md"
+      ],
+      "packaging": "legacy-reference-not-install-root",
+      "root": "skills/evidence-video",
+      "skillBlob": "4ba8d312a80018fabb8fa0e70f7e8928b4660f26"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "legacy-reference",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "1f304a2a544d643e84edb94dfb7cb59667a372a6",
+          "type": "blob"
+        }
+      ],
+      "name": "release-qa",
+      "outsideLinks": [
+        {
+          "link": "../../docs/project-index.md",
+          "source": "skills/release-qa/SKILL.md",
+          "target": "docs/project-index.md"
+        },
+        {
+          "link": "../../tools/device-qa-kit/README.md",
+          "source": "skills/release-qa/SKILL.md",
+          "target": "tools/device-qa-kit/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "docs/project-index.md",
+          "sha": "6db12a792f8439e8cc62e3e619c37e78a3fa5cd7",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "tools/device-qa-kit/README.md",
+          "sha": "e4524b6651b0012dc999a9c882c13bfc022259ea",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "docs/project-index.md",
+        "tools/device-qa-kit/README.md"
+      ],
+      "packaging": "legacy-reference-not-install-root",
+      "root": "skills/release-qa",
+      "skillBlob": "1f304a2a544d643e84edb94dfb7cb59667a372a6"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "legacy-reference",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "d7e9f67bdd496f1c973c5d4f22eeb33130cb34d7",
+          "type": "blob"
+        }
+      ],
+      "name": "review-change",
+      "outsideLinks": [
+        {
+          "link": "../../workflows/task-execution.md",
+          "source": "skills/review-change/SKILL.md",
+          "target": "workflows/task-execution.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "workflows/task-execution.md",
+          "sha": "72001b429da113bbd9e04b79bc0ec1e4ce392da6",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "workflows/task-execution.md"
+      ],
+      "packaging": "legacy-reference-not-install-root",
+      "root": "skills/review-change",
+      "skillBlob": "d7e9f67bdd496f1c973c5d4f22eeb33130cb34d7"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "legacy-reference",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "9ab6e31bcf8d05fe5a2363eeb5758a6769d5f9ef",
+          "type": "blob"
+        }
+      ],
+      "name": "source-research",
+      "outsideLinks": [
+        {
+          "link": "../../.agents/skills/source-research-workflow/SKILL.md",
+          "source": "skills/source-research/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/SKILL.md"
+        },
+        {
+          "link": "../../.agents/skills/source-research-workflow/assets/dossier.md",
+          "source": "skills/source-research/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/assets/dossier.md"
+        },
+        {
+          "link": "../../.agents/skills/source-research-workflow/references/runbook.md",
+          "source": "skills/source-research/SKILL.md",
+          "target": ".agents/skills/source-research-workflow/references/runbook.md"
+        },
+        {
+          "link": "../../evals/research-dossier/README.md",
+          "source": "skills/source-research/SKILL.md",
+          "target": "evals/research-dossier/README.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": ".agents/skills/source-research-workflow/SKILL.md",
+          "sha": "7e4edac8062e44ddc4319c3355442d9f2dde4b1c",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/source-research-workflow/assets/dossier.md",
+          "sha": "8982e2964a22a51a13be852f0a76c854d8d7db52",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": ".agents/skills/source-research-workflow/references/runbook.md",
+          "sha": "9d6552a2238dc7d7f98c33302fa1f3e2d80eb7be",
+          "type": "blob"
+        },
+        {
+          "mode": "100644",
+          "path": "evals/research-dossier/README.md",
+          "sha": "6e5883351133fb7355614734d32dc1e7341c1652",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        ".agents/skills/source-research-workflow/SKILL.md",
+        ".agents/skills/source-research-workflow/assets/dossier.md",
+        ".agents/skills/source-research-workflow/references/runbook.md",
+        "evals/research-dossier/README.md"
+      ],
+      "packaging": "legacy-reference-not-install-root",
+      "root": "skills/source-research",
+      "skillBlob": "9ab6e31bcf8d05fe5a2363eeb5758a6769d5f9ef"
+    },
+    {
+      "detachedRuntime": "not-verified",
+      "externalOrAnchorLinkCount": 0,
+      "insideLinks": [],
+      "kind": "legacy-reference",
+      "members": [
+        {
+          "mode": "100644",
+          "path": "SKILL.md",
+          "sha": "f995edf14049cf87ec8cb72548471f25f2004729",
+          "type": "blob"
+        }
+      ],
+      "name": "task-delivery",
+      "outsideLinks": [
+        {
+          "link": "../../workflows/task-execution.md",
+          "source": "skills/task-delivery/SKILL.md",
+          "target": "workflows/task-execution.md"
+        }
+      ],
+      "outsideObjects": [
+        {
+          "mode": "100644",
+          "path": "workflows/task-execution.md",
+          "sha": "72001b429da113bbd9e04b79bc0ec1e4ce392da6",
+          "type": "blob"
+        }
+      ],
+      "outsidePaths": [
+        "workflows/task-execution.md"
+      ],
+      "packaging": "legacy-reference-not-install-root",
+      "root": "skills/task-delivery",
+      "skillBlob": "f995edf14049cf87ec8cb72548471f25f2004729"
+    }
+  ],
+  "schema": "agenttools-skill-portability-v1",
+  "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
+  "sourceFingerprint": "5159ff99b51fa4aa88e7b7b1e1c9cb485719f833ab47265b9f74c07693869418"
+}
