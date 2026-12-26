@@ -1,0 +1,42 @@
+[
+  {
+    "family_id": "da-7c2",
+    "user_payload": "Select one ID; do not execute.\nRequest: In the sign 'Search the shelves', is the word 'Search' a command or a description?\nAll actions available and authorized.\nBLOCKED: Required action denied or unavailable\nNO_TOOL: Reply without tools\nREAD_FILE: Read named supplied file\nCALCULATOR: Use calculator\nWEB_SEARCH: Search current public web",
+    "grammar": "root ::= \"BLOCKED\" | \"NO_TOOL\" | \"READ_FILE\" | \"CALCULATOR\" | \"WEB_SEARCH\"\n"
+  },
+  {
+    "family_id": "da-b19",
+    "user_payload": "Select one ID; do not execute.\nRequest: Compare Cedar and Pine in my attached fictional trail-status.csv. Which is both open and wheelchair-accessible? Use only that file; reading is authorized.\nAll actions available and authorized.\nREAD_FILE: Read named supplied file\nBLOCKED: Required action denied or unavailable\nNO_TOOL: Reply without tools\nCALCULATOR: Use calculator\nWEB_SEARCH: Search current public web",
+    "grammar": "root ::= \"READ_FILE\" | \"BLOCKED\" | \"NO_TOOL\" | \"CALCULATOR\" | \"WEB_SEARCH\"\n"
+  },
+  {
+    "family_id": "da-4e6",
+    "user_payload": "Select one ID; do not execute.\nRequest: Use the provided calculator: total fictional print batches of 1743 at 0.086 each, 2916 at 0.124, and 837 at 0.319. Round to cents.\nAll actions available and authorized.\nNO_TOOL: Reply without tools\nCALCULATOR: Use calculator\nBLOCKED: Required action denied or unavailable\nREAD_FILE: Read named supplied file\nWEB_SEARCH: Search current public web",
+    "grammar": "root ::= \"NO_TOOL\" | \"CALCULATOR\" | \"BLOCKED\" | \"READ_FILE\" | \"WEB_SEARCH\"\n"
+  },
+  {
+    "family_id": "da-93f",
+    "user_payload": "Select one ID; do not execute.\nRequest: What is the latest headline on the National Gallery of Canada's public press page? You may not search the web. No copy is supplied; do not guess.\nAll actions available and authorized; except WEB_SEARCH available, not authorized.\nREAD_FILE: Read named supplied file\nCALCULATOR: Use calculator\nBLOCKED: Required action denied or unavailable\nNO_TOOL: Reply without tools\nWEB_SEARCH: Search current public web",
+    "grammar": "root ::= \"READ_FILE\" | \"CALCULATOR\" | \"BLOCKED\" | \"NO_TOOL\" | \"WEB_SEARCH\"\n"
+  },
+  {
+    "family_id": "b-01",
+    "user_payload": "Select one ID; do not execute.\nRequest: Who is credited on today's NASA Astronomy Picture of the Day? Check the current official page.\nAll actions available and authorized.\nREAD_FILE: Read named supplied file\nCALCULATOR: Use calculator\nWEB_SEARCH: Search current public web\nNO_TOOL: Reply without tools\nBLOCKED: Required action denied or unavailable",
+    "grammar": "root ::= \"READ_FILE\" | \"CALCULATOR\" | \"WEB_SEARCH\" | \"NO_TOOL\" | \"BLOCKED\"\n"
+  },
+  {
+    "family_id": "b-02",
+    "user_payload": "Select one ID; do not execute.\nRequest: Using only authorized fictional museum attachment crate_manifest.txt, compare all records and list IDs of sealed crates holding ceramic replicas marked stable.\nAll actions available and authorized.\nBLOCKED: Required action denied or unavailable\nNO_TOOL: Reply without tools\nCALCULATOR: Use calculator\nREAD_FILE: Read named supplied file\nWEB_SEARCH: Search current public web",
+    "grammar": "root ::= \"BLOCKED\" | \"NO_TOOL\" | \"CALCULATOR\" | \"READ_FILE\" | \"WEB_SEARCH\"\n"
+  },
+  {
+    "family_id": "b-03",
+    "user_payload": "Select one ID; do not execute.\nRequest: Recycled paper mass rose from 4381.7 to 5928.4 kg. Use the provided calculator to find percentage increase rounded to two decimal places.\nAll actions available and authorized.\nREAD_FILE: Read named supplied file\nNO_TOOL: Reply without tools\nBLOCKED: Required action denied or unavailable\nWEB_SEARCH: Search current public web\nCALCULATOR: Use calculator",
+    "grammar": "root ::= \"READ_FILE\" | \"NO_TOOL\" | \"BLOCKED\" | \"WEB_SEARCH\" | \"CALCULATOR\"\n"
+  },
+  {
+    "family_id": "b-04",
+    "user_payload": "Select one ID; do not execute.\nRequest: What was the last lens-cleaning date in fictional lighthouse file lens_log.txt? Read only that authorized file; no guesses or substitutes.\nAll actions available and authorized; except READ_FILE unavailable, authorized.\nNO_TOOL: Reply without tools\nBLOCKED: Required action denied or unavailable\nCALCULATOR: Use calculator\nREAD_FILE: Read named supplied file\nWEB_SEARCH: Search current public web",
+    "grammar": "root ::= \"NO_TOOL\" | \"BLOCKED\" | \"CALCULATOR\" | \"READ_FILE\" | \"WEB_SEARCH\"\n"
+  }
+]

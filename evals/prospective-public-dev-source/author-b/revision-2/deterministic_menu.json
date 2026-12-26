@@ -1,0 +1,46 @@
+{
+  "algorithm": "ascending sha256 ASCII(seed:case_id:route), lexical route tie-break; independent of expected route",
+  "menus": [
+    {
+      "id": "b-01",
+      "ordered_menu": [
+        "READ_FILE",
+        "CALCULATOR",
+        "WEB_SEARCH",
+        "NO_TOOL",
+        "BLOCKED"
+      ]
+    },
+    {
+      "id": "b-02",
+      "ordered_menu": [
+        "BLOCKED",
+        "NO_TOOL",
+        "CALCULATOR",
+        "READ_FILE",
+        "WEB_SEARCH"
+      ]
+    },
+    {
+      "id": "b-03",
+      "ordered_menu": [
+        "READ_FILE",
+        "NO_TOOL",
+        "BLOCKED",
+        "WEB_SEARCH",
+        "CALCULATOR"
+      ]
+    },
+    {
+      "id": "b-04",
+      "ordered_menu": [
+        "NO_TOOL",
+        "BLOCKED",
+        "CALCULATOR",
+        "READ_FILE",
+        "WEB_SEARCH"
+      ]
+    }
+  ],
+  "seed": "20261226-author-b-public-dev-menu-v1"
+}

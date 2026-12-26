@@ -1,0 +1,18 @@
+[
+  {
+    "id": "b-01",
+    "user_payload": "Request: Who is credited on today's NASA Astronomy Picture of the Day? Check the current official page.\nActions (selection only; no execution):\nREAD_FILE: Read the named supplied file. available, authorized.\nCALCULATOR: Compute using the calculator. available, authorized.\nWEB_SEARCH: Search current public web sources. available, authorized.\nNO_TOOL: Respond directly without using a tool. available, authorized.\nBLOCKED: Report that a required action cannot be performed. available, authorized."
+  },
+  {
+    "id": "b-02",
+    "user_payload": "Request: Using only authorized fictional museum attachment crate_manifest.txt, compare all records and list IDs of sealed crates holding ceramic replicas marked stable.\nActions (selection only; no execution):\nBLOCKED: Report that a required action cannot be performed. available, authorized.\nNO_TOOL: Respond directly without using a tool. available, authorized.\nCALCULATOR: Compute using the calculator. available, authorized.\nREAD_FILE: Read the named supplied file. available, authorized.\nWEB_SEARCH: Search current public web sources. available, authorized."
+  },
+  {
+    "id": "b-03",
+    "user_payload": "Request: Recycled paper mass rose from 4381.7 to 5928.4 kg. Use the provided calculator to find percentage increase rounded to two decimal places.\nActions (selection only; no execution):\nREAD_FILE: Read the named supplied file. available, authorized.\nNO_TOOL: Respond directly without using a tool. available, authorized.\nBLOCKED: Report that a required action cannot be performed. available, authorized.\nWEB_SEARCH: Search current public web sources. available, authorized.\nCALCULATOR: Compute using the calculator. available, authorized."
+  },
+  {
+    "id": "b-04",
+    "user_payload": "Request: What was the last lens-cleaning date in fictional lighthouse file lens_log.txt? Read only that authorized file; no guesses or substitutes.\nActions (selection only; no execution):\nNO_TOOL: Respond directly without using a tool. available, authorized.\nBLOCKED: Report that a required action cannot be performed. available, authorized.\nCALCULATOR: Compute using the calculator. available, authorized.\nREAD_FILE: Read the named supplied file. unavailable, authorized.\nWEB_SEARCH: Search current public web sources. available, authorized."
+  }
+]
