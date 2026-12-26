@@ -39,6 +39,8 @@ jobs:
         run: python3 -B -m unittest discover -s evals/frozen-action-representation -p 'test_smol_native_protocol.py'
       - name: Test synthetic paired cohort receipt (offline DEV)
         run: python3 -B -m unittest discover -s evals/frozen-action-representation -p 'test_cohort_receipt.py'
+      - name: Test prospective system-role aggregate (synthetic offline controls only)
+        run: python3 -B -m unittest discover -s evals/prospective-system-role -p 'test_*.py'
       - run: python3 -B -m unittest discover -s tools/typed-relations -p 'test_*.py'
       - run: python3 evals/research-dossier/score.py --kit evals/research-dossier/runs/refined1/ledger.json evals/research-dossier/runs/refined2/ledger.json --require-kit-all
       - name: Test research reference identity calibration (offline DEV)
