@@ -8,7 +8,7 @@ from urllib.parse import unquote
 TEXT = {
     ".md", ".markdown", ".txt", ".html", ".htm", ".xml", ".svg", ".json", ".yaml",
     ".yml", ".feature", ".py", ".sh", ".js", ".mjs", ".cjs", ".ts", ".tsx",
-    ".jsx", ".css", ".csv", ".ipynb",
+    ".jsx", ".css", ".csv", ".ipynb", ".jsonl", ".ndjson", ".log",
 }
 CHAT_LINK = re.compile(r"""(?ix)
     (?<![\w.@-])
@@ -26,8 +26,24 @@ CHAT_LINK = re.compile(r"""(?ix)
 """)
 
 
+def normalize_links(text: str) -> str:
+    return unescape(unquote(unescape(text))).replace(r"\/", "/")
+
+
 def has_chat_link(text: str) -> bool:
-    return CHAT_LINK.search(unescape(unquote(unescape(text))).replace(r"\/", "/")) is not None
+    normalized = normalize_links(text)
+    if CHAT_LINK.search(normalized):
+        return True
+    # Structured trace exports may spell URL punctuation or ASCII host
+    # characters as JSON Unicode escapes. Decode printable ASCII only; do
+    # not reinterpret arbitrary escapes or require valid whole-document JSON.
+    def ascii_escape(match):
+        code = int(match.group(1), 16)
+        return chr(code) if 0x20 <= code <= 0x7e else match.group(0)
+    decoded = re.sub(r"\\u00([0-9a-fA-F]{2})", ascii_escape, normalized)
+    # A decoded ASCII escape can introduce %, & or an escaped slash. Apply
+    # the same normalization once more, only when the Unicode pass changed it.
+    return decoded != normalized and CHAT_LINK.search(normalize_links(decoded)) is not None
 
 
 def example_violations(examples: Path) -> list[Path]:
