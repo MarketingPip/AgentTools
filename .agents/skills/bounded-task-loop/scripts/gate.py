@@ -26,9 +26,17 @@ def assessment(d):
     return {"complete":not blocked and used<=budget,"open_checks":blocked,"budget_exhausted":used>=budget,
             "evidence_review":"Verify referenced artifacts independently; this is a ledger gate only."}
 
+def unique_object(pairs):
+    record = {}
+    for key, value in pairs:
+        if key in record:
+            raise ValueError("duplicate JSON object key")
+        record[key] = value
+    return record
+
 def main():
     try:
-        result=assessment(json.loads(Path(sys.argv[1]).read_text()))
+        result=assessment(json.loads(Path(sys.argv[1]).read_text(), object_pairs_hook=unique_object))
     except (ValueError, KeyError, TypeError, OSError, IndexError) as e:
         print(json.dumps({"complete":False,"error":str(e)}))
         return 2
