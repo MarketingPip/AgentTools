@@ -38,18 +38,32 @@ export function grade(job, reply) {
     reviewerCorrect: reply.sum === sum && reply.verdict === verdict};
 }
 
-async function readResult(response) {
-  check(response.status === 200 && !response.redirected &&
-    (!response.url || response.url === endpoint), 'response denied');
-  check(/^application\/json(?:;|$)/i.test(response.headers.get('content-type') || ''),
-    'expected JSON');
-  const reader = response.body?.getReader();
-  check(reader, 'missing body');
+function cancel(body) {
+  try { void body?.cancel().catch(() => {}); } catch { /* best effort */ }
+}
+
+async function readResult(response, signal) {
+  let reader;
+  try {
+    signal.throwIfAborted();
+    check(response.status === 200 && !response.redirected &&
+      (!response.url || response.url === endpoint), 'response denied');
+    check(/^application\/json(?:;|$)/i.test(response.headers.get('content-type') || ''),
+      'expected JSON');
+    reader = response.body?.getReader();
+    check(reader, 'missing body');
+  } catch (error) {
+    cancel(response.body);
+    throw error;
+  }
+  const abort = () => cancel(reader);
+  signal.addEventListener('abort', abort, {once:true});
   const bytes = new Uint8Array(16384);
   let used = 0;
   try {
     for (;;) {
       const {done, value} = await reader.read();
+      signal.throwIfAborted();
       if (done) break;
       check(value instanceof Uint8Array && value.length > 0 &&
         used + value.length <= bytes.length, 'response size');
@@ -57,7 +71,9 @@ async function readResult(response) {
       used += value.length;
     }
   } finally {
-    void reader.cancel().catch(() => {});
+    signal.removeEventListener('abort', abort);
+    cancel(reader);
+    reader.releaseLock();
   }
   const obj = JSON.parse(new TextDecoder('utf-8', {fatal:true}).decode(bytes.subarray(0, used)));
   check(obj.model === model && obj.done === true &&
@@ -97,7 +113,7 @@ export function createReviewer({fetchImpl, approval, timeoutMs = 10000}) {
             options: {temperature: 0, num_predict: 64},
             messages: [{role: 'user', content: prompt(job)}]})
         });
-        return grade(job, await readResult(response));
+        return grade(job, await readResult(response, controller.signal));
       };
       return await Promise.race([request(), deadline]);
     } catch {
