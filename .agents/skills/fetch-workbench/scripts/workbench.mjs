@@ -11,14 +11,21 @@ async function download(fetcher, url, max, signal) {
     method: 'GET', credentials: 'omit', redirect: 'error', cache: 'no-store',
     referrerPolicy: 'no-referrer', signal
   });
-  signal.throwIfAborted();
-  if (response.redirected || response.url !== url || response.status !== 200)
-    throw Error('unexpected source or status');
-  const length = response.headers.get('content-length');
-  if (length !== null && (!/^\d+$/.test(length) || Number(length) > max))
-    throw Error('invalid size header');
-
-  const reader = response.body.getReader();
+  let reader;
+  try {
+    signal.throwIfAborted();
+    if (response.redirected || response.url !== url || response.status !== 200)
+      throw Error('unexpected source or status');
+    const length = response.headers.get('content-length');
+    if (length !== null && (!/^\d+$/.test(length) || Number(length) > max))
+      throw Error('invalid size header');
+    reader = response.body.getReader();
+  } catch (error) {
+    // Rejecting metadata does not itself stop an already-open response body.
+    // A transport can also return a response after the deadline has elapsed.
+    try { void response.body?.cancel().catch(() => {}); } catch {}
+    throw error;
+  }
   const cancel = () => reader.cancel().catch(() => {});
   signal.addEventListener("abort", cancel, {once:true});
   const bytes = new Uint8Array(max);

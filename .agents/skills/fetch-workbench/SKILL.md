@@ -25,7 +25,7 @@ const result = await read();
 const newlines = result.text.split('\n').length - 1;
 ```
 
-The reader requests GET with credentials omitted, redirects rejected and no referrer. It requires HTTP 200 and a matching final response URL. The ceiling is 4 MiB of decoded response bytes and 30 seconds per read. Leave additional memory for transport, copies, digest and UTF-8 conversion. A timeout requests cancellation. The host controls hard resource limits, CORS and actual network enforcement.
+The reader requests GET with credentials omitted, redirects rejected and no referrer. It requires HTTP 200 and a matching final response URL. The ceiling is 4 MiB of decoded response bytes and 30 seconds per read. Leave additional memory for transport, copies, digest and UTF-8 conversion. A timeout requests cancellation, including when a response arrives after the deadline. Rejected response metadata also triggers best-effort cancellation of the unread body; cancellation is never awaited and does not replace the original validation error. The host controls hard resource limits, CORS and actual network enforcement.
 
 ## Optional virtual shell
 
@@ -33,7 +33,7 @@ If a task specifically requires testing a virtual shell pipeline and the project
 
 ## Evidence
 
-From this package run `node scripts/demo.mjs` and `node --test scripts/test.mjs`. Node 24.24.0 returned 21 bytes and 3 newlines. Nine offline tests passed, including synthetic streamed responses, oversized bodies, deadlines, tampering, redirects and a simulated shell constructor. The real just-bash test skipped because the dependency was absent. Browser, live HTTPS and real shell execution remain unverified.
+From this package run `node scripts/demo.mjs` and `node --test scripts/test.mjs`. Node 24.24.0 returned 21 bytes and 3 newlines. Twelve offline tests passed, including synthetic streamed responses, oversized bodies, deadlines, tampering, redirects, cancellation on rejected or late responses and a simulated shell constructor. The real just-bash test skipped because the dependency was absent. Browser, live HTTPS and real shell execution remain unverified.
 
 ## Split host and VM
 
