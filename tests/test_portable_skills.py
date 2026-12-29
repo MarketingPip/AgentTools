@@ -1,5 +1,7 @@
 """Safe offline fixtures for portable skill tooling."""
+import contextlib
 import importlib.util
+import io
 import json
 import subprocess
 import sys
@@ -207,6 +209,59 @@ class DecisionLabInputTests(unittest.TestCase):
         result = self.run_case(json.dumps({"mode":"bayes","prior":0.1,"p_e_if_h":0.8,"p_e_if_not_h":0.2}))
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertAlmostEqual(json.loads(result.stdout)["posterior"], 8/26)
+
+
+class BoundedTaskLoopGateTests(unittest.TestCase):
+    GATE = ROOT / ".agents" / "skills" / "bounded-task-loop" / "scripts" / "gate.py"
+
+    def run_case(self, raw):
+        spec = importlib.util.spec_from_file_location("ledger_gate", self.GATE)
+        gate = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gate)
+        with tempfile.TemporaryDirectory() as temp:
+            path = Path(temp) / "ledger.json"
+            path.write_text(raw, encoding="utf-8")
+            out = io.StringIO()
+            with patch.object(sys, "argv", [str(self.GATE), str(path)]), contextlib.redirect_stdout(out):
+                exit_code = gate.main()
+        return exit_code, json.loads(out.getvalue())
+
+    def test_valid_complete_and_blocked_ledgers_preserve_semantics(self):
+        check = {"id": "required-check", "required": True, "status": "pass", "evidence": "receipt.json"}
+        record = {"attempts_used": 1, "attempt_budget": 1, "checks": [check]}
+        code, result = self.run_case(json.dumps(record))
+        self.assertEqual(code, 0)
+        self.assertTrue(result["complete"])
+        self.assertTrue(result["budget_exhausted"])
+        self.assertEqual(result["open_checks"], [])
+        for changed, expected in (({"status": "fail"}, ["required-check"]), ({"evidence": ""}, ["required-check"])):
+            value = {**record, "checks": [{**check, **changed}]}
+            code, result = self.run_case(json.dumps(value))
+            self.assertEqual(code, 1)
+            self.assertFalse(result["complete"])
+            self.assertEqual(result["open_checks"], expected)
+        code, result = self.run_case(json.dumps({**record, "attempts_used": 2}))
+        self.assertEqual(code, 1)
+        self.assertFalse(result["complete"])
+
+    def test_ambiguous_ledger_cannot_claim_completion(self):
+        cases = (
+            '{"attempts_used":2,"attempt_budget":1,"attempt_budget":2,"checks":[{"id":"a","required":true,"status":"pass","evidence":"receipt"}]}',
+            '{"attempts_used":1,"attempt_budget":1,"checks":[{"id":"a","required":true,"status":"fail","status":"pass","evidence":"receipt"}]}',
+            '{"attempts_used":1,"attempt_budget":1,"checks":[{"id":"a","required":true,"status":"pass","evidence":"","evidence":"receipt"}]}',
+            '{"attempts_used":1,"attempt_budget":1,"checks":[{"id":"a","required":true,"required":false,"status":"fail"},{"id":"b","required":true,"status":"pass","evidence":"receipt"}]}',
+            r'{"attempts_used":1,"attempt_budget":1,"checks":[{"id":"a","required":true,"status":"fail","stat\u0075s":"pass","evidence":"receipt"}]}',
+            '{"attempts_used":1,"attempt_budget":1,"checks":[{"id":"a","required":true,"status":"fail"}],"checks":[{"id":"b","required":true,"status":"pass","evidence":"receipt"}]}',
+        )
+        for raw in cases:
+            with self.subTest(raw=raw):
+                code, result = self.run_case(raw)
+                self.assertEqual(code, 2)
+                self.assertEqual(result, {"complete": False, "error": "duplicate JSON object key"})
+
+    def test_duplicate_keys_rejected_even_when_last_value_denies(self):
+        raw = '{"attempts_used":0,"attempt_budget":1,"checks":[{"id":"a","required":true,"status":"pass","status":"fail","evidence":"receipt"}]}'
+        self.assertEqual(self.run_case(raw), (2, {"complete": False, "error": "duplicate JSON object key"}))
 
 
 if __name__ == "__main__":
