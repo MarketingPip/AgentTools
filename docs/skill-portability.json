@@ -161,7 +161,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "7ad3882ba35793ac90bb33531dc109669117c4e4",
+          "sha": "ca80b317dccdd7d9af23f7bef52d2740cdbcfa12",
           "type": "blob"
         },
         {
@@ -179,13 +179,13 @@
         {
           "mode": "100644",
           "path": "scripts/review.mjs",
-          "sha": "bb80d18b74090c7fdb8eaea37aae8169aab47381",
+          "sha": "af88382f47d541831cda4e41f830041153832c16",
           "type": "blob"
         },
         {
           "mode": "100644",
           "path": "scripts/test.mjs",
-          "sha": "c28c7b329f8bbcb4a8ebd52ec023aaad67a4beaa",
+          "sha": "6a8c014758830ac43577c2fc0e5f100c3beda8c0",
           "type": "blob"
         }
       ],
@@ -195,7 +195,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/bounded-reviewer",
-      "skillBlob": "7ad3882ba35793ac90bb33531dc109669117c4e4"
+      "skillBlob": "ca80b317dccdd7d9af23f7bef52d2740cdbcfa12"
     },
     {
       "detachedRuntime": "not-verified",
@@ -829,7 +829,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "362fd2f60ff9258a83082a752df22c069843fe1e",
+          "sha": "10df8f5b595798aab473639d2cbcdf424cefbdb3",
           "type": "blob"
         },
         {
@@ -847,13 +847,13 @@
         {
           "mode": "100644",
           "path": "scripts/test.mjs",
-          "sha": "62f3e90e4c760d37e3a991636a68dd1b4185cc1c",
+          "sha": "523154135f85d86788a173c00447fa4e96d891ef",
           "type": "blob"
         },
         {
           "mode": "100644",
           "path": "scripts/workbench.mjs",
-          "sha": "88ed7d4b78dff57d3a11ae91ca0ff635bb6c6673",
+          "sha": "ffd0550a733a2cd3b1e9a03e2a46eb9a00a2b2ad",
           "type": "blob"
         }
       ],
@@ -863,7 +863,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/fetch-workbench",
-      "skillBlob": "362fd2f60ff9258a83082a752df22c069843fe1e"
+      "skillBlob": "10df8f5b595798aab473639d2cbcdf424cefbdb3"
     },
     {
       "detachedRuntime": "not-verified",
@@ -1347,7 +1347,7 @@
         {
           "mode": "100644",
           "path": ".agents/skills/skill-discovery/SKILL.md",
-          "sha": "54509f93920edd0da8ef0f2258dfd3d571b07c77",
+          "sha": "eda421a3241920473e62b8cb37e6dda56ef5240a",
           "type": "blob"
         }
       ],
@@ -1384,7 +1384,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "54509f93920edd0da8ef0f2258dfd3d571b07c77",
+          "sha": "eda421a3241920473e62b8cb37e6dda56ef5240a",
           "type": "blob"
         },
         {
@@ -1402,7 +1402,7 @@
         {
           "mode": "100644",
           "path": "scripts/find.py",
-          "sha": "ed2ee98d9f20a5e63756d05aa3f91e9a249d3a0e",
+          "sha": "329b9dfacfa2de91a3d74ebea13c80839acdc09e",
           "type": "blob"
         }
       ],
@@ -1412,7 +1412,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/skill-discovery",
-      "skillBlob": "54509f93920edd0da8ef0f2258dfd3d571b07c77"
+      "skillBlob": "eda421a3241920473e62b8cb37e6dda56ef5240a"
     },
     {
       "detachedRuntime": "not-verified",
@@ -1795,7 +1795,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "fa4ff3a4b55d30950fa565503806c9026f48c4ae",
+          "sha": "16b81dae272691de3f5a49bdb7d969abf6321b2f",
           "type": "blob"
         },
         {
@@ -1819,13 +1819,13 @@
         {
           "mode": "100644",
           "path": "scripts/memory.py",
-          "sha": "5a39ef9dc9727de1a32e6e25b004eaa8cf3cdb37",
+          "sha": "b6b896b7231b061322d032c38af4b9973f4c7033",
           "type": "blob"
         },
         {
           "mode": "100644",
           "path": "scripts/test_memory.py",
-          "sha": "7d8715663fcbb88768f1aa72d2fc0dc2fe7e4231",
+          "sha": "65f4384b5929f781dffa9ec6452948f54985be28",
           "type": "blob"
         }
       ],
@@ -1835,7 +1835,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/task-memory",
-      "skillBlob": "fa4ff3a4b55d30950fa565503806c9026f48c4ae"
+      "skillBlob": "16b81dae272691de3f5a49bdb7d969abf6321b2f"
     },
     {
       "detachedRuntime": "not-verified",
@@ -1877,7 +1877,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "7489771d06459e3ff3dbfd01d3e65f68770a9be0",
+          "sha": "201ab56153c56e088d6b3c798db77ce436aa5c61",
           "type": "blob"
         },
         {
@@ -1919,13 +1919,13 @@
         {
           "mode": "100644",
           "path": "scripts/chart.py",
-          "sha": "fbecb06ad3ef434f47d5cad8f94e80fc58bb2054",
+          "sha": "bb5ac95b4bba60c38c6133c702045530ea59b066",
           "type": "blob"
         },
         {
           "mode": "100644",
           "path": "scripts/test_chart.py",
-          "sha": "3d433ca7fb048b7c3f71e24ea02e82d5c22e2547",
+          "sha": "31ec04669ab3207c557d1d72187c8796e5a74007",
           "type": "blob"
         }
       ],
@@ -1935,7 +1935,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/web-table-chart",
-      "skillBlob": "7489771d06459e3ff3dbfd01d3e65f68770a9be0"
+      "skillBlob": "201ab56153c56e088d6b3c798db77ce436aa5c61"
     },
     {
       "detachedRuntime": "not-verified",
@@ -2282,5 +2282,5 @@
   ],
   "schema": "agenttools-skill-portability-v1",
   "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
-  "sourceFingerprint": "5159ff99b51fa4aa88e7b7b1e1c9cb485719f833ab47265b9f74c07693869418"
+  "sourceFingerprint": "e3d67d79c5202bcc2746951a805cc5b4bd578271b97b6b24b2895845cd5c7e3d"
 }
