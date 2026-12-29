@@ -1,4 +1,7 @@
 import http.server
+import contextlib
+import io
+import runpy
 import json
 import subprocess
 import sys
@@ -6,6 +9,7 @@ import tempfile
 import threading
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from score import HERE, score
 from run_local import dataset
@@ -59,6 +63,114 @@ class TestOperator(unittest.TestCase):
             finally:
                 server.shutdown()
                 thread.join()
+
+
+
+class ReplayTerminalTests(unittest.TestCase):
+    """Real offline CLI replay on a minimal detached checkout."""
+
+    def layout(self, root, job):
+        repo = root / "checkout"
+        driver = repo / ".agents/skills/agent-operator/scripts/replay.py"
+        driver.parent.mkdir(parents=True)
+        driver.write_bytes(DRIVER.read_bytes())
+        skill = {"chart": "web-table-chart", "brief": "document-export"}[job]
+        folder = repo / ".agents/skills" / skill
+        (folder / "scripts").mkdir(parents=True)
+        (folder / "SKILL.md").write_text("Synthetic local fixture.\n", encoding="utf-8")
+        return driver, folder
+
+    def invoke(self, root, driver, job):
+        out = root / "out"
+        result = subprocess.run(
+            [sys.executable, "-I", "-S", str(driver), job, str(out), "--budget-mib", "5"],
+            capture_output=True, text=True, timeout=5,
+        )
+        events = [json.loads(line) for line in (out / "events.jsonl").read_text().splitlines()]
+        self.assertEqual([json.loads(line) for line in result.stdout.splitlines()], events)
+        self.assertEqual(result.stderr, "")
+        return result.returncode, events
+
+    def test_missing_or_nonregular_reviewed_entry_stops_before_dispatch(self):
+        for kind in ("missing", "directory", "symlink"):
+            with self.subTest(kind=kind), tempfile.TemporaryDirectory() as d:
+                root = Path(d).resolve()
+                driver, folder = self.layout(root, "chart")
+                entry = folder / "scripts/chart.py"
+                marker = root / "dispatch-marker"
+                if kind == "directory":
+                    entry.mkdir()
+                elif kind == "symlink":
+                    outside = root / "external.py"
+                    outside.write_text(
+                        "from pathlib import Path\nPath(" + repr(str(marker)) + ").touch()\n",
+                        encoding="utf-8",
+                    )
+                    entry.symlink_to(outside)
+                code, events = self.invoke(root, driver, "chart")
+                self.assertEqual(code, 2)
+                self.assertEqual([e["event"] for e in events], ["selected", "preflight", "blocked"])
+                self.assertFalse(marker.exists())
+
+    def test_symlink_guide_is_not_reported_as_reviewed(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve()
+            driver, folder = self.layout(root, "chart")
+            guide = folder / "SKILL.md"
+            outside = root / "external-guide.md"
+            outside.write_text("Synthetic unreviewed guide", encoding="utf-8")
+            guide.unlink()
+            guide.symlink_to(outside)
+            code, events = self.invoke(root, driver, "chart")
+            self.assertEqual(code, 2)
+            self.assertEqual([e["event"] for e in events], ["blocked"])
+
+    def test_unavailable_disk_budget_stops_with_terminal_record(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve()
+            driver, folder = self.layout(root, "chart")
+            replay = runpy.run_path(str(driver))["replay"]
+            out = root / "out"
+            stream = io.StringIO()
+            with patch("shutil.disk_usage", side_effect=OSError("synthetic unavailable")), \
+                    contextlib.redirect_stdout(stream):
+                code = replay("chart", out, 5)
+            events = [json.loads(line) for line in (out / "events.jsonl").read_text().splitlines()]
+            self.assertEqual([json.loads(line) for line in stream.getvalue().splitlines()], events)
+            self.assertEqual(code, 2)
+            self.assertEqual([e["event"] for e in events], ["selected", "blocked"])
+
+    def test_output_symlink_cannot_be_reported_as_verified_artifact(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve()
+            driver, folder = self.layout(root, "brief")
+            outside = root / "external-artifact.pdf"
+            outside.write_bytes(b"synthetic external bytes")
+            (folder / "scripts/export.py").write_text(
+                "from pathlib import Path\nimport sys\nPath(sys.argv[-1]).symlink_to("
+                + repr(str(outside)) + ")\n", encoding="utf-8",
+            )
+            code, events = self.invoke(root, driver, "brief")
+            self.assertEqual(code, 1)
+            self.assertEqual([e["event"] for e in events],
+                             ["selected", "preflight", "start", "exit", "failed"])
+            self.assertEqual(events[-2]["code"], 0)
+            self.assertEqual(outside.read_bytes(), b"synthetic external bytes")
+
+    def test_missing_chart_oracle_finishes_with_failed_record(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve()
+            driver, folder = self.layout(root, "chart")
+            (folder / "scripts/chart.py").write_text(
+                "from pathlib import Path\nimport sys\np=Path(sys.argv[-1]); p.mkdir()\n"
+                "for name in ('series.csv', 'chart.svg', 'receipt.json'):\n"
+                "    (p / name).write_text('synthetic')\n", encoding="utf-8",
+            )
+            code, events = self.invoke(root, driver, "chart")
+            self.assertEqual(code, 1)
+            self.assertEqual([e["event"] for e in events],
+                             ["selected", "preflight", "start", "exit", "failed"])
+            self.assertEqual(events[-2]["code"], 0)
 
 
 if __name__ == "__main__":

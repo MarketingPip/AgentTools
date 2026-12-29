@@ -32,7 +32,7 @@
         {
           "mode": "100644",
           "path": "scripts/replay.py",
-          "sha": "664297657e213da716564dd91992673ce5f31c33",
+          "sha": "5e04473777fa55a5051cc0107f49447e9a5d4d1a",
           "type": "blob"
         }
       ],
@@ -2282,5 +2282,5 @@
   ],
   "schema": "agenttools-skill-portability-v1",
   "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
-  "sourceFingerprint": "8cc5d4ce3ed96d7f177028cda4de0a51ae0220af3ed778a92f6368d464f76115"
+  "sourceFingerprint": "df4a2e03a0cca222b98bdac232a80b2315e46dbc2001ba1ee29584c389d3d4d0"
 }
