@@ -26,10 +26,14 @@ class Table(HTMLParser):
         self.cell = None
 
     def handle_starttag(self, tag, attrs):
+        raw_attrs = attrs
         attrs = dict(attrs)
         if tag == 'table':
             if self.active:
                 raise ValueError('nested table')
+            table_ids = [value for name, value in raw_attrs if name == 'id']
+            if len(table_ids) > 1 and self.target in table_ids:
+                raise ValueError('duplicate selected table id attribute')
             self.active = attrs.get('id') == self.target
             self.found += self.active
         if self.active:
@@ -38,6 +42,8 @@ class Table(HTMLParser):
             if tag in ('th', 'td'):
                 if not self.rows or self.cell is not None:
                     raise ValueError('malformed row')
+                if any(sum(name == key for name, _ in raw_attrs) > 1 for key in ('id', 'headers')):
+                    raise ValueError('duplicate cell attribute')
                 self.cell = [tag, attrs.get('id'), attrs.get('headers', '').split(), '']
                 self.rows[-1].append(self.cell)
             if tag == 'br':
@@ -68,11 +74,14 @@ def extract(data, recipe):
     if table.found != 1 or table.active or table.cell:
         raise ValueError('expected one complete table')
     heads = [cell for row in table.rows for cell in row if cell[0] == 'th']
-    ids = [h[1] for h in heads if h[1]]
+    ids = [cell[1] for row in table.rows for cell in row if cell[1]]
     if len(ids) != len(set(ids)):
-        raise ValueError('duplicate header id')
+        raise ValueError('duplicate cell id')
     group = one([h[1] for h in heads if h[3] == recipe['group']], 'group')
-    col = one([h[1] for h in heads if group in h[2] and h[3] == recipe['period']], 'period')
+    period = one([h for h in heads if group in h[2] and h[3] == recipe['period']], 'period')
+    col = period[1]
+    if not col or col == group or period[2] != [group]:
+        raise ValueError('ambiguous period header relationship')
     labels = recipe['rows']
     if not 1 <= len(labels) <= 30 or len(set(labels)) != len(labels):
         raise ValueError('expected 1–30 distinct categories')
@@ -81,7 +90,10 @@ def extract(data, recipe):
         row, key = one([(row, h[1]) for row in table.rows for h in row
                         if h[0] == 'th' and h[3] == name and h[1]], name)
         val = one([c for c in row if c[0] == 'td' and col in c[2]], name)
-        if key not in val[2] or group not in val[2] or not re.fullmatch(r'[+-]?[0-9]{1,8}(?:\.[0-9]{1,6})?', val[3]):
+        required = {key, group, col}
+        if len(required) != 3 or len(val[2]) != 3 or set(val[2]) != required:
+            raise ValueError('ambiguous source cell headers for ' + name)
+        if not re.fullmatch(r'[+-]?[0-9]{1,8}(?:\.[0-9]{1,6})?', val[3]):
             raise ValueError('invalid source cell for ' + name)
         if len(name) > 32 or any(s.startswith(('=', '+', '-', '@')) for s in (name, key)):
             raise ValueError('unsupported label or row id')

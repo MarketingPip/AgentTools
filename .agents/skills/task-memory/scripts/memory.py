@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import sqlite3
+import stat
 import time
 
 
@@ -35,6 +36,24 @@ def valid(value, limit):
     return value
 
 
+def private_entry(path, *, directory=False, optional=False):
+    """Preflight a trusted local storage entry; never chmod existing data."""
+    try:
+        info = path.lstat()
+    except FileNotFoundError:
+        if optional:
+            return False
+        raise
+    if directory:
+        if not stat.S_ISDIR(info.st_mode):
+            raise ValueError("use a private, non-symlink directory")
+    elif not stat.S_ISREG(info.st_mode) or info.st_nlink != 1:
+        raise ValueError("use a regular, singly linked non-symlink database and sidecars")
+    if os.name == "posix" and (info.st_uid != os.getuid() or info.st_mode & 0o077):
+        raise ValueError("memory storage must be owner-only on POSIX")
+    return True
+
+
 def execute(root, project, action, key="", fact="", source="", days=7, k=3, now=None):
     if not re.fullmatch("[a-z][a-z0-9-]{0,47}", project):
         raise ValueError("invalid project")
@@ -48,16 +67,23 @@ def execute(root, project, action, key="", fact="", source="", days=7, k=3, now=
     if not (1 <= days <= 365 and 1 <= k <= 10):
         raise ValueError("days 1..365 and k 1..10 required")
     now = int(time.time()) if now is None else now
-    path = root / ("memory-" + project + ".sqlite")
-    if root.is_symlink() or path.is_symlink():
-        raise ValueError("use a private, non-symlink directory and database")
-    if action == "add":
+    if not private_entry(root, directory=True, optional=action == "add"):
         root.mkdir(mode=0o700, exist_ok=True)
+        private_entry(root, directory=True)
+    path = root / ("memory-" + project + ".sqlite")
+    # SQLite may open its journal/WAL/shared-memory sidecars implicitly.
+    # Refuse unsafe existing entries before creating or opening the database.
+    for suffix in ("-journal", "-wal", "-shm"):
+        private_entry(path.with_name(path.name + suffix), optional=True)
+    if not private_entry(path, optional=action == "add"):
         try:
             os.close(os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600))
         except FileExistsError:
             pass
-    with closing(sqlite3.connect(path.resolve().as_uri()+"?mode=rw", uri=True)) as db, db:
+        private_entry(path)
+    # This preflight detects unsafe existing entries, not a race-proof sandbox
+    # against privileged or same-owner processes moving the files concurrently.
+    with closing(sqlite3.connect(path.absolute().as_uri()+"?mode=rw", uri=True)) as db, db:
         db.row_factory = sqlite3.Row
         db.execute("PRAGMA secure_delete=ON")
         db.execute("BEGIN IMMEDIATE" if action != "find" else "BEGIN")
