@@ -19,6 +19,10 @@ JOBS = {
 
 
 def digest(path):
+    # Only review regular files at their exact local paths. A symlink is not
+    # evidence that the checkout (or newly created output) owns these bytes.
+    if path.resolve(strict=True) != path or not path.is_file():
+        raise OSError("expected a regular local file")
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
@@ -38,10 +42,15 @@ def replay(job, out, budget=None):
             return 2 if status == "blocked" else 1
 
         guide = folder / "SKILL.md"
-        if not guide.is_file():
-            return stop("blocked", "Missing skill package")
-        record("selected", skill=skill, reason=reason, guide_sha256=digest(guide))
-        free = shutil.disk_usage(out).free // 2**20
+        try:
+            guide_hash = digest(guide)
+        except (OSError, RuntimeError):
+            return stop("blocked", "Missing or unavailable skill package")
+        record("selected", skill=skill, reason=reason, guide_sha256=guide_hash)
+        try:
+            free = shutil.disk_usage(out).free // 2**20
+        except OSError:
+            return stop("blocked", "Scratch budget unavailable")
         available = free if budget is None else min(free, budget)
         record("preflight", available_mib=available, minimum_mib=minimum)
         if available < minimum:
@@ -59,7 +68,11 @@ def replay(job, out, budget=None):
         if cmd[0] == "node" and not shutil.which("node"):
             return stop("blocked", "Node unavailable. Review the supplied Gherkin cases.")
         entry = next(a for a in cmd if a.endswith((".py", ".mjs")))
-        record("start", argv=cmd, cwd=str(cwd.relative_to(ROOT)), entry_sha256=digest(cwd / entry))
+        try:
+            entry_hash = digest(cwd / entry)
+        except (OSError, RuntimeError):
+            return stop("blocked", "Missing or unavailable reviewed entry")
+        record("start", argv=cmd, cwd=str(cwd.relative_to(ROOT)), entry_sha256=entry_hash)
         argv = [sys.executable if a == "python" else a.replace("@out",str(out)) for a in cmd]
         start = time.monotonic()
         try:
@@ -73,11 +86,16 @@ def replay(job, out, budget=None):
             return stop("failed", "Inspect local stderr. Retry only after correcting the cause.")
         for rel in outputs:
             p = out / rel
-            if not p.is_file() or not p.stat().st_size:
-                return stop("failed", "Missing or empty " + rel)
-            if job == "chart" and digest(p) != digest(folder / "example" / p.name):
-                return stop("failed", "Chart replay diverged from fixture")
-            record("artifact", path=rel, sha256=digest(p), bytes=p.stat().st_size)
+            try:
+                actual_hash = digest(p)
+                size = p.stat().st_size
+                if not size:
+                    return stop("failed", "Missing or empty " + rel)
+                if job == "chart" and actual_hash != digest(folder / "example" / p.name):
+                    return stop("failed", "Chart replay diverged from fixture")
+            except (OSError, RuntimeError):
+                return stop("failed", "Cannot verify local artifact " + rel)
+            record("artifact", path=rel, sha256=actual_hash, bytes=size)
         record("passed", scope={"chart":"fixture match","brief":"PDF exporter checks",
                                 "video":"stream decode","bowling":"rules only"}[job])
         return 0
