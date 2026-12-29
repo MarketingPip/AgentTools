@@ -93,3 +93,38 @@ test('deadline cancels a stalled body', async () => {
   await assert.rejects(bindFile({...manifest,timeoutMs:20},{fetcher:()=>reply({body})}),/deadline/);
   assert.ok(cancelled);
 });
+test('rejecting response metadata cancels its unread body', async () => {
+  for (const delta of [
+    {redirected:true}, {url:'https://example.org/other'}, {status:404},
+    {headers:new Headers({'content-length':'22'})},
+    {headers:new Headers({'content-length':'not-a-number'})}
+  ]) {
+    let cancelled = 0;
+    const body = new ReadableStream({
+      cancel() { cancelled++; return new Promise(()=>{}); }
+    });
+    await assert.rejects(bindFile(manifest,{fetcher:()=>reply({...delta,body})}),
+      /source or status|size header/);
+    assert.equal(cancelled,1);
+    assert.equal(body.locked,false);
+  }
+});
+test('late response after deadline is cancelled even if transport ignored abort', async () => {
+  let resolveFetch, cancelled = 0;
+  const pending = new Promise(resolve => { resolveFetch = resolve; });
+  const body = new ReadableStream({cancel() { cancelled++; }});
+  const read = bindFile({...manifest,timeoutMs:20},{fetcher:()=>pending});
+  await assert.rejects(read(),/deadline/);
+  resolveFetch(reply({body}));
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(cancelled,1);
+  assert.equal(body.locked,false);
+});
+test('rejected body cancellation preserves original validation error', async () => {
+  const body = new ReadableStream({
+    cancel() { return Promise.reject(Error('cancel unavailable')); }
+  });
+  await assert.rejects(bindFile(manifest,{fetcher:()=>reply({status:403,body})}),
+    /source or status/);
+  await new Promise(resolve => setImmediate(resolve));
+});
