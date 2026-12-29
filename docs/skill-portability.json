@@ -305,7 +305,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "aafa7f94075d0e00a8e9cb2275de3b33f4ff0797",
+          "sha": "b51cf65baf7922d91a49f3fffbcb250c64e38916",
           "type": "blob"
         }
       ],
@@ -354,7 +354,7 @@
       ],
       "packaging": "full-checkout-required",
       "root": ".agents/skills/capability-inventory",
-      "skillBlob": "aafa7f94075d0e00a8e9cb2275de3b33f4ff0797"
+      "skillBlob": "b51cf65baf7922d91a49f3fffbcb250c64e38916"
     },
     {
       "detachedRuntime": "not-verified",
@@ -2282,5 +2282,5 @@
   ],
   "schema": "agenttools-skill-portability-v1",
   "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
-  "sourceFingerprint": "df4a2e03a0cca222b98bdac232a80b2315e46dbc2001ba1ee29584c389d3d4d0"
+  "sourceFingerprint": "a3622eaf29dfb45114569bf7fa0777b97a63747262efe6919ab7bc75cfb2bc59"
 }

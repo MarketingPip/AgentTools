@@ -32,6 +32,103 @@ class PortableSkillsTests(unittest.TestCase):
         self.assertTrue(data["project_skills"])
         self.assertNotIn(str(Path.home()), json.dumps(data))
 
+    def inventory_cli(self, checkout):
+        script = checkout / "scripts/inventory-capabilities.py"
+        script.parent.mkdir(parents=True, exist_ok=True)
+        script.write_bytes(INV.read_bytes())
+        result = subprocess.run(
+            [sys.executable, "-I", "-S", str(script), "--json"],
+            capture_output=True, text=True, timeout=5,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(result.stderr, "")
+        self.assertNotIn(str(checkout), result.stdout)
+        return json.loads(result.stdout)
+
+    def test_inventory_only_admits_regular_project_markers(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve()
+            checkout = root / "checkout"
+            skills = checkout / ".agents/skills"
+            local = skills / "local-good"
+            local.mkdir(parents=True)
+            (local / "SKILL.md").write_text("synthetic marker content")
+            (skills / "directory-marker/SKILL.md").mkdir(parents=True)
+            outside = root / "outside"
+            outside.mkdir()
+            (outside / "SKILL.md").write_text("synthetic external marker")
+            for name in ("link-marker", "dangling-marker"):
+                (skills / name).mkdir()
+            try:
+                (skills / "link-marker/SKILL.md").symlink_to(outside / "SKILL.md")
+                (skills / "dangling-marker/SKILL.md").symlink_to(root / "missing")
+                (skills / "unrelated-package").symlink_to(outside, target_is_directory=True)
+            except OSError:
+                self.skipTest("Symlinks unavailable")
+            data = self.inventory_cli(checkout)
+            self.assertEqual(data["project_skills"], ["local-good"])
+            self.assertFalse(data["project_skills_incomplete"])
+            self.assertNotIn("synthetic external marker", json.dumps(data))
+            self.assertNotIn("unrelated-package", json.dumps(data))
+            index = root / "empty-index.json"
+            index.write_text("{}")
+            finder = load_discovery()
+            names = [row["name"] for row in finder.candidates(index, skills)]
+            self.assertEqual(data["project_skills"], names)
+
+    def test_inventory_refuses_symbolic_project_skill_containers(self):
+        for alias in (".agents", ".agents/skills"):
+            with self.subTest(alias=alias), tempfile.TemporaryDirectory() as d:
+                root = Path(d).resolve()
+                checkout = root / "checkout"
+                checkout.mkdir()
+                target = root / "unrelated-directory"
+                source = target / "skills" if alias == ".agents" else target
+                (source / "unrelated-marker").mkdir(parents=True)
+                (source / "unrelated-marker/SKILL.md").write_text("synthetic external marker")
+                link = checkout / alias
+                link.parent.mkdir(parents=True, exist_ok=True)
+                try:
+                    link.symlink_to(target, target_is_directory=True)
+                except OSError:
+                    self.skipTest("Symlinks unavailable")
+                data = self.inventory_cli(checkout)
+                self.assertEqual(data["project_skills"], [])
+                self.assertTrue(data["project_skills_incomplete"])
+                self.assertNotIn("unrelated-marker", json.dumps(data))
+
+    def test_inventory_preserves_positive_markers_when_one_probe_is_denied(self):
+        spec = importlib.util.spec_from_file_location("project_inventory", INV)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d).resolve()
+            for name in ("a-accessible", "b-denied", "c-accessible"):
+                p = root / ".agents/skills" / name
+                p.mkdir(parents=True)
+                (p / "SKILL.md").write_text("synthetic")
+            denied = root / ".agents/skills/b-denied/SKILL.md"
+            lstat = Path.lstat
+
+            def metadata(path, *args, **kwargs):
+                if path == denied:
+                    raise PermissionError("synthetic metadata denial")
+                return lstat(path, *args, **kwargs)
+
+            with patch.object(Path, "lstat", metadata), \
+                    patch.object(Path, "open", side_effect=AssertionError("unexpected content read")):
+                data = module.inventory(root)
+            self.assertEqual(data["project_skills"], ["a-accessible", "c-accessible"])
+            self.assertTrue(data["project_skills_incomplete"])
+            self.assertNotIn(str(root), json.dumps(data))
+
+    def test_inventory_distinguishes_confirmed_absent_container(self):
+        with tempfile.TemporaryDirectory() as d:
+            checkout = Path(d).resolve() / "empty-checkout"
+            data = self.inventory_cli(checkout)
+            self.assertEqual(data["project_skills"], [])
+            self.assertFalse(data["project_skills_incomplete"])
+
     def test_positive_fixture(self):
         with tempfile.TemporaryDirectory() as d:
             p = Path(d) / "sample"
