@@ -11,6 +11,17 @@ def number(value):
     return value
 
 
+def unique_object(pairs):
+    """Reject ambiguous input instead of silently overriding a decision fact."""
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            # Do not echo arbitrary caller-provided option or constraint names.
+            raise ValueError("duplicate JSON object key")
+        result[key] = value
+    return result
+
+
 def assess(task):
     if task["mode"] == "bayes":
         prior, positive, false_positive = (number(task[k]) for k in ("prior","p_e_if_h","p_e_if_not_h"))
@@ -52,7 +63,7 @@ if __name__ == "__main__":
     p.add_argument("case",type=Path)
     args = p.parse_args()
     try:
-        result = assess(json.loads(args.case.read_text(encoding="utf8")))
+        result = assess(json.loads(args.case.read_text(encoding="utf8"), object_pairs_hook=unique_object))
     except (ValueError,KeyError,TypeError,AttributeError,OSError,OverflowError) as exc:
         p.error(str(exc))
     print(json.dumps(result,indent=2))
