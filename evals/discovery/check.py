@@ -65,9 +65,15 @@ class Search(unittest.TestCase):
 
     def test_refresh(self):
         row = {"type":"blob","path":"skills/demo/SKILL.md"}
-        fixture = {"tree":[row],"sha":"a"*40,"truncated":False}
-        with patch.object(find,"request",return_value=fixture):
-            self.assertEqual(find.refresh("openai/skills")[0]["name"],"demo")
+        commit_sha, tree_sha = "a"*40, "b"*40
+        head = {"sha":commit_sha,"commit":{"tree":{"sha":tree_sha}}}
+        fixture = {"tree":[row],"sha":tree_sha,"truncated":False}
+        api = "https://api.github.com/repos/openai/skills"
+        responses = {api+"/commits/HEAD":head,api+"/git/trees/"+tree_sha+"?recursive=1":fixture}
+        with patch.object(find,"request",side_effect=responses.__getitem__):
+            item = find.refresh("openai/skills")[0]
+            self.assertEqual(item["name"],"demo")
+            self.assertEqual(item["pin"],commit_sha)
             fixture["truncated"] = True
             with self.assertRaises(ValueError):
                 find.refresh("openai/skills")

@@ -155,14 +155,25 @@ def skills_sh(query, limit):
 def refresh(repo):
     if not valid_path(repo) or repo.count("/") != 1:
         raise ValueError("use owner/repository")
-    tree = request("https://api.github.com/repos/"+repo+"/git/trees/HEAD?recursive=1")
+    # GitHub returns distinct commit and tree object IDs. Only a commit
+    # pins a blob URL; read its exact tree to avoid a moving HEAD.
+    api = "https://api.github.com/repos/" + repo
+    head = request(api + "/commits/HEAD")
+    commit_sha = head["sha"]
+    tree_sha = head["commit"]["tree"]["sha"]
+    if not all(isinstance(sha, str) and re.fullmatch("[0-9a-f]{40}", sha)
+               for sha in (commit_sha, tree_sha)):
+        raise ValueError("invalid HEAD commit or tree pin")
+    tree = request(api + "/git/trees/" + tree_sha + "?recursive=1")
+    if tree["sha"] != tree_sha:
+        raise ValueError("tree pin mismatch")
     if tree["truncated"] is not False:
         raise ValueError("incomplete tree")
     paths = [item["path"] for item in tree["tree"]
              if item["type"]=="blob" and item["path"].endswith("/SKILL.md")]
     if not paths:
         raise ValueError("empty tree")
-    return list(upstream(repo,tree["sha"],paths))
+    return list(upstream(repo,commit_sha,paths))
 
 
 def directory(query,limit):
