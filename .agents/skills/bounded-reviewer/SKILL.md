@@ -16,7 +16,7 @@ node example/replay.mjs
 node --test scripts/test.mjs
 ~~~
 
-The [replay](example/replay.mjs) injects a fake fetch function. It records a simulated POST and a wrong reviewer verdict. The [observed events](example/trace.jsonl) end with reviewerCorrect=false, demonstrating that the independent check overrules the reviewer. Node 24.24.0 passed four tests. No live model was invoked. This measures adapter behaviour only.
+The [replay](example/replay.mjs) injects a fake fetch function. It records a simulated POST and a wrong reviewer verdict. The [observed events](example/trace.jsonl) end with reviewerCorrect=false, demonstrating that the independent check overrules the reviewer. Node 24.24.0 passed eight tests. No live model was invoked. This measures adapter behaviour only.
 
 ## Trusted host with ES modules
 
@@ -35,7 +35,7 @@ export async function runApprovedReview(host) {
 }
 ~~~
 
-The host supplies the approval method. Only the two fixed jobs sum-good and sum-bad are supported. The [tests](scripts/test.mjs) exercise exact scope matching, concurrency, failure handling and grading. The adapter requires Fetch, AbortController, Web Streams, TextDecoder and timers. Responses are limited to 16 KiB with a default ten-second deadline.
+The host supplies the approval method. Only the two fixed jobs sum-good and sum-bad are supported. The [tests](scripts/test.mjs) exercise exact scope matching, concurrency, failure handling and grading. The adapter requires Fetch, AbortController, Web Streams, TextDecoder and timers. Responses are limited to 16 KiB with a default ten-second deadline. The deadline covers the active response reader, not just receipt of headers. Cancellation is best-effort and is not awaited; rejected or late bodies are discarded, and a reader is released even when cancellation never settles. The one-use budget remains consumed, regardless of cleanup or whether a server received the request.
 
 ## Manual agent prompt for a fetch-only host
 

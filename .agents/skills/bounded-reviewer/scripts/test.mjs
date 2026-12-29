@@ -57,3 +57,53 @@ test('no retries on HTTP, schema, size, redirect or timeout failure', async () =
     await assert.rejects(run(approval.job), /budget/);
   }
 });
+
+test('completed response releases its stream lock', async () => {
+  const response = Response.json(envelope);
+  const run = createReviewer({approval, fetchImpl:async()=>response});
+  assert.equal((await run(approval.job)).reviewerCorrect,true);
+  assert.equal(response.body.locked,false);
+});
+test('deadline retires an active stalled reader even if cancellation never settles', async () => {
+  let cancelled = 0, calls = 0, signal;
+  const body = new ReadableStream({
+    cancel() { cancelled++; return new Promise(()=>{}); }
+  });
+  const run = createReviewer({approval, timeoutMs:20, fetchImpl:async (_,opts)=>{
+    calls++; signal=opts.signal;
+    return new Response(body,{headers:{'content-type':'application/json'}});
+  }});
+  await assert.rejects(run(approval.job), /unavailable.*budget consumed/);
+  await assert.rejects(run(approval.job), /budget exhausted/);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(calls,1);
+  assert.ok(signal.aborted);
+  assert.equal(cancelled,1);
+  assert.equal(body.locked,false);
+});
+test('late reviewer body cannot be read or graded after budget expires', async () => {
+  let resolveFetch, cancelled = 0, calls = 0, reads = 0;
+  const pending = new Promise(resolve=>{resolveFetch=resolve;});
+  const response = new Response(new ReadableStream({
+    pull(c) { reads++; c.enqueue(new TextEncoder().encode(JSON.stringify(envelope))); c.close(); },
+    cancel() { cancelled++; },
+  }, {highWaterMark:0}),{headers:{'content-type':'application/json'}});
+  const run = createReviewer({approval, timeoutMs:20, fetchImpl:async()=>{calls++;return pending;}});
+  await assert.rejects(run(approval.job), /unavailable.*budget consumed/);
+  resolveFetch(response);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(reads,0);
+  assert.equal(cancelled,1);
+  assert.equal(response.body.locked,false);
+  await assert.rejects(run(approval.job), /budget exhausted/);
+  assert.equal(calls,1);
+});
+test('rejected response status releases unread body without replacing budget error', async () => {
+  let cancelled = 0;
+  const body = new ReadableStream({cancel(){cancelled++;return Promise.reject(Error('cancel failed'));}});
+  const run = createReviewer({approval,fetchImpl:async()=>new Response(body,{status:403})});
+  await assert.rejects(run(approval.job), /unavailable.*budget consumed/);
+  await assert.rejects(run(approval.job), /budget exhausted/);
+  assert.equal(cancelled,1);
+  assert.equal(body.locked,false);
+});
