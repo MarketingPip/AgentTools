@@ -566,7 +566,7 @@
         {
           "mode": "100644",
           "path": "scripts/decide.py",
-          "sha": "44382ced540a45cbb587338199cd06585aca74f8",
+          "sha": "74e84741f18e2848a4272a992ecb57201e2c41f8",
           "type": "blob"
         }
       ],
@@ -2282,5 +2282,5 @@
   ],
   "schema": "agenttools-skill-portability-v1",
   "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
-  "sourceFingerprint": "e3d67d79c5202bcc2746951a805cc5b4bd578271b97b6b24b2895845cd5c7e3d"
+  "sourceFingerprint": "dcd9ad71f1ac868b1b17a1c55fcea673e2c7e16684940253764d390251da67ab"
 }

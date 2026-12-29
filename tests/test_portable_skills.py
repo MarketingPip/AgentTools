@@ -152,5 +152,62 @@ class SkillDiscoveryRefreshTests(unittest.TestCase):
                     list(self.discovery.upstream(self.REPO, self.COMMIT, [path]))
 
 
+
+class DecisionLabInputTests(unittest.TestCase):
+    """Exercise the actual stdlib CLI on synthetic, independent decision cases."""
+    DECIDE = ROOT / ".agents" / "skills" / "decision-lab" / "scripts" / "decide.py"
+
+    def run_case(self, source):
+        with tempfile.TemporaryDirectory() as d:
+            case = Path(d) / "case.json"
+            case.write_text(source, encoding="utf8")
+            return subprocess.run([sys.executable, "-I", "-S", str(self.DECIDE), str(case)],
+                                  capture_output=True, text=True)
+
+    def test_duplicate_constraints_cannot_turn_denial_into_permission(self):
+        for checks in ('"permitted": false, "permitted": true',
+                       '"permitted": true, "permitted": false',
+                       '"permitted": false, "permit\\u0074ed": true'):
+            with self.subTest(checks=checks):
+                source = ('{"mode":"regret","required":["permitted"],"scenarios":["s"],'
+                          '"options":{"unsafe":{"checks":{' + checks + '},"utility":{"s":1}}}}')
+                result = self.run_case(source)
+                self.assertEqual(result.returncode, 2)
+                self.assertEqual(result.stdout, "")
+                self.assertIn("duplicate JSON object key", result.stderr)
+                self.assertNotIn("permitted", result.stderr)
+
+    def test_duplicate_option_utility_and_bayes_keys_rejected(self):
+        for source in (
+            '{"mode":"regret","required":["ok"],"scenarios":["s"],"options":{"a":{"checks":{"ok":false},"utility":{"s":0}},"a":{"checks":{"ok":true},"utility":{"s":1}}}}',
+            '{"mode":"regret","required":["ok"],"scenarios":["s"],"options":{"a":{"checks":{"ok":true},"utility":{"s":0,"s":1}}}}',
+            '{"mode":"bayes","prior":0.1,"prior":0.9,"p_e_if_h":0.8,"p_e_if_not_h":0.2}',
+            '{"mode":"bayes","mode":"regret","prior":0.1,"p_e_if_h":0.8,"p_e_if_not_h":0.2}',
+        ):
+            with self.subTest(source=source):
+                result = self.run_case(source)
+                self.assertEqual(result.returncode, 2)
+                self.assertEqual(result.stdout, "")
+                self.assertIn("duplicate JSON object key", result.stderr)
+
+    def test_valid_eligible_and_blocked_and_bayes_preserved(self):
+        options = {
+            "denied": {"checks":{"permitted":False}, "utility":{"s":1}},
+            "local": {"checks":{"permitted":True}, "utility":{"s":0.3}},
+        }
+        task = {"mode":"regret", "required":["permitted"], "scenarios":["s"], "options":options}
+        result = self.run_case(json.dumps(task))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(result.stdout)["choices"], ["local"])
+        self.assertEqual(json.loads(result.stdout)["blocked"], {"denied":["permitted"]})
+        task["options"].pop("local")
+        result = self.run_case(json.dumps(task))
+        self.assertEqual(result.returncode, 1, result.stderr)
+        self.assertEqual(json.loads(result.stdout)["status"], "blocked")
+        result = self.run_case(json.dumps({"mode":"bayes","prior":0.1,"p_e_if_h":0.8,"p_e_if_not_h":0.2}))
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertAlmostEqual(json.loads(result.stdout)["posterior"], 8/26)
+
+
 if __name__ == "__main__":
     unittest.main()
