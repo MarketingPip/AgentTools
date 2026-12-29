@@ -117,5 +117,40 @@ class SkillDiscoveryRefreshTests(unittest.TestCase):
             request.assert_not_called()
 
 
+    def test_refresh_includes_standalone_root_skill(self):
+        # Public path identity only: actual video-reader HEAD and root leaf.
+        repo = "junglin830/video-reader"
+        commit = "72ff9544045dd59837e17fe8d8faac9b09dce2a6"
+        tree_sha = "c0b342aa1fa38f9c5b31eaaee075b46b1227e67f"
+        head = {"sha": commit, "commit": {"tree": {"sha": tree_sha}}}
+        tree = {"sha": tree_sha, "truncated": False, "tree": [
+            {"type": "blob", "path": "SKILL.md", "sha": "6368b219d9372f8a470417c388ef761d943afe8d"},
+        ]}
+        with patch.object(self.discovery, "request", side_effect=[head, tree]):
+            rows = self.discovery.refresh(repo)
+        self.assertEqual(rows, [{
+            "name": "video-reader", "name_basis": "repository-slug", "source": repo,
+            "path": "SKILL.md", "pin": commit,
+            "url": f"https://github.com/{repo}/blob/{commit}/SKILL.md",
+        }])
+        self.assertEqual(self.discovery.rank("video reader", rows)[0]["path"], "SKILL.md")
+
+    def test_root_and_nested_index_paths_distinct(self):
+        rows = list(self.discovery.upstream(self.REPO, self.COMMIT, ["SKILL.md", "skills/notes/SKILL.md"]))
+        self.assertEqual([r["name"] for r in rows], ["sample-skills", "notes"])
+        self.assertEqual(rows[0]["name_basis"], "repository-slug")
+        self.assertNotIn("name_basis", rows[1])
+        self.assertEqual(rows[1]["path"], "skills/notes/SKILL.md")
+        self.assertEqual(self.discovery.rank("notes", rows)[0]["name"], "notes")
+        # The file basename itself is not a meaningful ranking tag.
+        self.assertNotIn("md", self.discovery.features(rows[0])[1])
+
+    def test_root_path_validation_still_fails_closed(self):
+        for path in ("NotSKILL.md", "skill.md", "./SKILL.md", "../SKILL.md", "/SKILL.md"):
+            with self.subTest(path=path):
+                with self.assertRaises(ValueError):
+                    list(self.discovery.upstream(self.REPO, self.COMMIT, [path]))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -61,10 +61,14 @@ def upstream(repo, sha, paths):
     if not valid_path(repo) or repo.count("/") != 1 or not re.fullmatch("[0-9a-f]{40}",sha):
         raise ValueError("invalid repository or pin")
     for path in paths:
-        if not valid_path(path) or not path.endswith("/SKILL.md"):
+        if not valid_path(path) or not (path == "SKILL.md" or path.endswith("/SKILL.md")):
             raise ValueError("invalid path")
-        yield dict(name=path.split("/")[-2], source=repo, path=path,
+        name = repo.split("/")[-1] if path == "SKILL.md" else path.split("/")[-2]
+        row = dict(name=name, source=repo, path=path,
                    url=f"https://github.com/{repo}/blob/{sha}/{path}", pin=sha)
+        if path == "SKILL.md":
+            row["name_basis"] = "repository-slug"
+        yield row
 
 
 def candidates(index=INDEX, root=HOME.parent):
@@ -79,7 +83,8 @@ def features(row):
     local = row["source"]=="local"
     name = row["name"]
     words = terms(name)
-    tags = terms(LOCAL.get(name,"")) if local else terms(row["path"].rsplit("/",2)[0])
+    tags = terms(LOCAL.get(name,"")) if local else terms(
+        "" if row["path"] == "SKILL.md" else row["path"].rsplit("/",2)[0])
     if not local:
         tags |= terms(row["source"].split("/")[0])
     return words, tags
@@ -170,7 +175,7 @@ def refresh(repo):
     if tree["truncated"] is not False:
         raise ValueError("incomplete tree")
     paths = [item["path"] for item in tree["tree"]
-             if item["type"]=="blob" and item["path"].endswith("/SKILL.md")]
+             if item["type"]=="blob" and (item["path"] == "SKILL.md" or item["path"].endswith("/SKILL.md"))]
     if not paths:
         raise ValueError("empty tree")
     return list(upstream(repo,commit_sha,paths))
