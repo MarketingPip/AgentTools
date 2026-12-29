@@ -25,7 +25,7 @@ Use this route for simple static tables on restricted hosts. For a question abou
    python3 -I -S scripts/chart.py refreshed --input release.html --recipe reviewed.json
    ~~~
 
-The parser accepts UTF-8 up to 2 MB, one table with the requested ID, a named header group and child period, and 1–30 named rows. Each numeric cell must reference the row, group and period IDs via HTML headers. Use short labels and plain decimal numbers. Reject suppressed data, drift or ambiguity and check the source before retrying. The receipt records the declared URL, not proof of acquisition.
+The parser accepts UTF-8 up to 2 MB, one table with the requested ID, a named header group and child period, and 1–30 named rows. A table declaring the requested ID must not repeat its ID attribute. Every nonempty cell ID must be unique across header and data cells in the selected table; duplicate ID or headers attributes on a cell are rejected. The selected period header must link to exactly its one measure-group ID. Each selected numeric cell must have exactly three distinct HTML headers tokens: its row, group and period IDs, in any order. Additional hierarchy, unknown or conflicting IDs, and duplicate tokens are not supported; use a reviewed parser or export rather than guessing their meaning. Use short labels and plain decimal numbers. Reject suppressed data, drift or ambiguity and check the source before retrying. The receipt records the declared URL, not proof of acquisition.
 
 ## Worked run
 
