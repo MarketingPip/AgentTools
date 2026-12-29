@@ -31,7 +31,7 @@ No shell? Use the host skill list, [skills.sh](https://skills.sh/), [GitHub Awes
 
 ## Coverage
 
-The [finder](scripts/find.py) ranks tokens from names, selected aliases, project tags and path context. Scores are relative, not probabilities. Only a few explicit output formats are filtered. Search for a capability such as “ticket triage” rather than pasting the customer message. The snapshot contains paths, including variants, nested files and duplicates. It does not bundle upstream instruction text. English keywords work best. For an organization-maintained index use --index with the same repository, sha and paths structure.
+The [finder](scripts/find.py) ranks tokens from names, selected aliases, project tags and path context. Scores are relative, not probabilities. Only a few explicit output formats are filtered. Search for a capability such as “ticket triage” rather than pasting the customer message. The snapshot contains paths, including variants, nested files and duplicates. A standalone repository-root SKILL.md is also a lead: its displayed name is the repository slug, not verified skill frontmatter. It does not bundle upstream instruction text. English keywords work best. For an organization-maintained index use --index with the same repository, sha and paths structure.
 
 ## OpenClaw directory
 
