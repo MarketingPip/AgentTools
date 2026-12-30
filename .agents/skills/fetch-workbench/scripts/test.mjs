@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {bindFile, countNewlines} from './workbench.mjs';
 
 const manifest = {
@@ -20,6 +21,38 @@ test('offline snapshot is immutable and ignores caller arguments', async () => {
   const result = await read('https://invalid.example/');
   assert.equal(result.mode,'offline');
   assert.equal(result.text,csv);
+});
+test('UTF-8 text handoff preserves exact pinned bytes, including an initial BOM', async () => {
+  const digest = bytes => createHash('sha256').update(bytes).digest('hex');
+  for (const text of ['plain\r\n', '\uFEFFday,hits\r\n🌍,é\n', '\uFEFF', '\uFEFF\uFEFFx']) {
+    const bytes = encode(text);
+    const pin = {...manifest, maxBytes:bytes.length, sha256:digest(bytes)};
+    const offline = await bindFile(pin, {replay:bytes})();
+    const streamed = await bindFile(pin, {fetcher:()=>reply({
+      body:new ReadableStream({
+        start(controller) {
+          for (const byte of bytes) controller.enqueue(Uint8Array.of(byte));
+          controller.close();
+        }
+      })
+    })})();
+    for (const [result, mode] of [[offline,'offline'],[streamed,'fetch']]) {
+      assert.equal(result.mode,mode);
+      assert.equal(result.size,bytes.length);
+      assert.equal(result.sha256,pin.sha256);
+      assert.deepEqual(encode(result.text),bytes);
+      assert.equal(digest(encode(result.text)),pin.sha256);
+    }
+  }
+});
+test('matching digest cannot make invalid UTF-8 transferable as text', async () => {
+  const bytes = Uint8Array.of(0xef,0xbb,0xbf,0xc3,0x28);
+  const pin = {...manifest, maxBytes:bytes.length,
+    sha256:createHash('sha256').update(bytes).digest('hex')};
+  await assert.rejects(bindFile(pin,{replay:bytes})(), /UTF-8|encoding/i);
+  await assert.rejects(bindFile(pin,{fetcher:()=>reply({
+    body:new ReadableStream({start(c){c.enqueue(bytes);c.close();}})
+  })})(), /UTF-8|encoding/i);
 });
 test('fetch honors host destination and options', async () => {
   const read = bindFile(manifest, {fetcher: (url, opts) => {
