@@ -829,7 +829,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "10df8f5b595798aab473639d2cbcdf424cefbdb3",
+          "sha": "456a879ffa4aa8541a6f88f72b22d4d5fb27eb58",
           "type": "blob"
         },
         {
@@ -847,13 +847,13 @@
         {
           "mode": "100644",
           "path": "scripts/test.mjs",
-          "sha": "523154135f85d86788a173c00447fa4e96d891ef",
+          "sha": "5ff3fbc2c7325687beda81fa01d8586bcada8493",
           "type": "blob"
         },
         {
           "mode": "100644",
           "path": "scripts/workbench.mjs",
-          "sha": "ffd0550a733a2cd3b1e9a03e2a46eb9a00a2b2ad",
+          "sha": "cf510e615c09d2888051068e86010f8a37ca8e59",
           "type": "blob"
         }
       ],
@@ -863,7 +863,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/fetch-workbench",
-      "skillBlob": "10df8f5b595798aab473639d2cbcdf424cefbdb3"
+      "skillBlob": "456a879ffa4aa8541a6f88f72b22d4d5fb27eb58"
     },
     {
       "detachedRuntime": "not-verified",
@@ -2282,5 +2282,5 @@
   ],
   "schema": "agenttools-skill-portability-v1",
   "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
-  "sourceFingerprint": "a3622eaf29dfb45114569bf7fa0777b97a63747262efe6919ab7bc75cfb2bc59"
+  "sourceFingerprint": "0c82a7c14b5b3b613dbc726f7493917555e2cfe764f0984fc1f85ffd315bde7b"
 }

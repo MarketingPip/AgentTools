@@ -75,7 +75,9 @@ export function bindFile({url, sha256, maxBytes, timeoutMs = 5000}, {fetcher, re
       const digest = await crypto.subtle.digest('SHA-256', bytes);
       const hash = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2,'0')).join('');
       if (hash !== sha256) throw Error('digest mismatch');
-      const text = new TextDecoder('utf-8', {fatal:true}).decode(bytes);
+      // Keep an initial UTF-8 BOM as a character so the returned text can
+      // be re-encoded and written without changing the verified bytes.
+      const text = new TextDecoder('utf-8', {fatal:true, ignoreBOM:true}).decode(bytes);
       return {mode:offline ? 'offline' : 'fetch', sha256, size:bytes.length, text};
     }
     try {
