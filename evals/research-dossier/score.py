@@ -15,10 +15,29 @@ KEY={
 }
 GROUPS={(c["id"],f'{r["id"]}:{i}'):r["group"] for c in json.loads((ROOT/"packet.json").read_text())["cases"] for r in c["records"] for i in r["lines"]}
 
+def load_ledger(raw):
+    def unique_object(pairs):
+        result={}
+        for key,value in pairs:
+            if key in result:
+                raise ValueError("duplicate JSON key")
+            result[key]=value
+        return result
+    return json.loads(raw,object_pairs_hook=unique_object)
+
 def score(data):
+    if type(data) is not dict or type(data.get("cases")) is not list:
+        raise ValueError("cases must be an array")
     rows={}
+    seen_cases=set()
+    case_ids={cid for cid,_ in KEY}
     for c in data["cases"]:
+        if type(c) is not dict or type(c.get("id")) is not str or c["id"] not in case_ids or c["id"] in seen_cases or type(c.get("claims")) is not list:
+            raise ValueError("duplicate, unknown or malformed case")
+        seen_cases.add(c["id"])
         for row in c["claims"]:
+            if type(row) is not dict or type(row.get("id")) is not str:
+                raise ValueError("malformed claim")
             k=(c["id"],row["id"])
             if k in rows or k not in KEY:
                 raise ValueError(f"duplicate or unknown claim {k}")
@@ -34,10 +53,12 @@ def score(data):
             if row["event_date"]!=date: problem.append("chronology")
             if row["attributed_to"]!=source: problem.append("attribution")
             refs=row["sources"]; groups=row["independent_groups"]
-            if len(refs)!=len(set(refs)) or not set(required)<=set(refs)<=set(allowed):
+            valid_refs=type(refs) is list and all(type(ref) is str for ref in refs)
+            valid_groups=type(groups) is list and all(type(group) is str for group in groups)
+            if not valid_refs or len(refs)!=len(set(refs)) or not set(required)<=set(refs)<=set(allowed):
                 problem.append("locator")
-            expected={GROUPS.get((k[0],ref)) for ref in refs}
-            if None in expected or set(groups)!=expected or len(groups)!=len(set(groups)):
+            expected={GROUPS.get((k[0],ref)) for ref in refs} if valid_refs else None
+            if not valid_groups or expected is None or None in expected or set(groups)!=expected or len(groups)!=len(set(groups)):
                 problem.append("provenance")
         if problem: errors[":".join(k)]=problem
     return {"passed_claims":len(KEY)-len(errors),"required_claims":len(KEY),"failures":errors}
@@ -54,7 +75,32 @@ def self_test():
         finding=score(bad)["failures"]
         k=bad["cases"][c]["id"]+":"+bad["cases"][c]["claims"][i]["id"]
         assert error in finding.get(k,[]),name
-    return {"negative_controls_rejected":len(tests),"positive_control_passed":True}
+    # The task requires actual JSON arrays, not objects with equivalent keys.
+    malformed_arrays=0
+    for field,error in (("sources","locator"),("independent_groups","provenance")):
+        for invalid in ({}, "", [None], {"R1:1":True}):
+            bad=copy.deepcopy(gold)
+            bad["cases"][0]["claims"][2][field]=invalid
+            assert error in score(bad)["failures"].get("A:C3",[]),(field,invalid)
+            malformed_arrays+=1
+    for field,error in (("sources","locator"),("independent_groups","provenance")):
+        bad=copy.deepcopy(gold)
+        row=bad["cases"][0]["claims"][0]
+        row[field]={key:True for key in row[field]}
+        assert error in score(bad)["failures"].get("A:C1",[]),field
+        malformed_arrays+=1
+    malformed_cases=0
+    for extra in ({"id":"A","claims":[]},{"id":"extra","claims":[]},{"id":"B","claims":{}}):
+        bad=copy.deepcopy(gold)
+        bad["cases"].append(extra)
+        try: score(bad)
+        except ValueError: malformed_cases+=1
+        else: raise AssertionError("malformed case accepted")
+    for raw in ('{"cases":[],'+json.dumps(gold)[1:],json.dumps(gold).replace('"status": "documented"','"status":"unsupported","status":"documented"',1)):
+        try: load_ledger(raw)
+        except ValueError: malformed_cases+=1
+        else: raise AssertionError("duplicate JSON key accepted")
+    return {"negative_controls_rejected":len(tests)+malformed_arrays+malformed_cases,"positive_control_passed":True}
 
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument("--baseline",type=Path,nargs="*",default=[]); parser.add_argument("--kit",type=Path,nargs="*",default=[]); parser.add_argument("--require-kit-all",action="store_true"); args=parser.parse_args()
@@ -63,7 +109,7 @@ def main():
         runs=[]
         for p in paths:
             try:
-                entry=score(json.loads(p.read_text(encoding="utf-8"))); entry["dossier_present"]=p.with_name("dossier.md").is_file() and p.with_name("dossier.md").stat().st_size>0
+                entry=score(load_ledger(p.read_text(encoding="utf-8"))); entry["dossier_present"]=p.with_name("dossier.md").is_file() and p.with_name("dossier.md").stat().st_size>0
             except (OSError,ValueError,KeyError,TypeError,AttributeError) as e:
                 entry={"passed_claims":0,"required_claims":len(KEY),"dossier_present":False,"error":str(e)}
             runs.append(entry)

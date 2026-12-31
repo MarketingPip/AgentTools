@@ -50,5 +50,48 @@ class Inventory(unittest.TestCase):
         self.assertEqual(packages["skill-installer"], "unseen")
 
 
+class PartialInventory(unittest.TestCase):
+    def test_marker_error_preserves_later_verified_packages(self):
+        # Model one inaccessible marker; every other lookup uses the real probe.
+        import stat
+        root = Path("/synthetic-authorized-root")
+        seen = []
+        def kind(path):
+            seen.append(path)
+            if path == root or path.parent == root:
+                return stat.S_IFDIR
+            if path == root / "create-statusline" / "SKILL.md":
+                raise PermissionError("synthetic marker inaccessible")
+            if path == root / "imagegen" / "SKILL.md":
+                return stat.S_IFREG
+            return 0
+
+        with patch("inventory.kind", side_effect=kind):
+            result = inventory([root])
+        self.assertTrue(result["incomplete"])
+        self.assertEqual(result["packages"]["imagegen"], "present")
+        self.assertEqual(result["packages"]["create-statusline"], "unknown")
+        self.assertEqual(result["packages"]["review-agent"], "unknown")
+        self.assertIn(root / "skill-installer" / "SKILL.md", seen)
+        self.assertNotIn(str(root), json.dumps(result))
+
+    def test_inaccessible_root_preserves_later_root(self):
+        import stat
+        blocked, available = Path("/synthetic-blocked-root"), Path("/synthetic-authorized-root")
+        def kind(path):
+            if path == blocked:
+                raise PermissionError("synthetic root inaccessible")
+            if path == available or path == available / "review-agent":
+                return stat.S_IFDIR
+            if path == available / "review-agent" / "SKILL.md":
+                return stat.S_IFREG
+            return 0
+        with patch("inventory.kind", side_effect=kind):
+            result = inventory([blocked, available])
+        self.assertTrue(result["incomplete"])
+        self.assertEqual(result["packages"]["review-agent"], "present")
+        self.assertEqual(result["packages"]["imagegen"], "unknown")
+
+
 if __name__ == "__main__":
     unittest.main()

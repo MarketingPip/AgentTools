@@ -30,11 +30,15 @@ def inventory(roots):
             if not stat.S_ISDIR(kind(root)):
                 incomplete = True
                 continue
-            for name in KNOWN:
-                if probe(root, name):
-                    found.add(name)
         except (ValueError, OSError):
             incomplete = True
+            continue
+        for name in KNOWN:
+            try:
+                if probe(root, name):
+                    found.add(name)
+            except (ValueError, OSError):
+                incomplete = True
     return {
         "check": "filename-only",
         "incomplete": incomplete,
