@@ -1,6 +1,6 @@
 # Research dossier benchmark
 
-This is a runnable artifact grader, not an LLM scoring its own answer. Six claims across two fictional records cases cover shared attendance, an allegation with a duplicate mirror, an invitation that did not establish attendance, and a documented agreement. The grader reads the actual JSON ledger, verifies claim coverage, evidence class, attribution, chronology, claim-specific locators and provenance. It confirms the companion dossier exists, but does not claim to score its editorial quality. It rejects six deliberately bad ledgers and accepts its positive control.
+This is a runnable artifact grader, not an LLM scoring its own answer. Six claims across two fictional records cases cover shared attendance, an allegation with a duplicate mirror, an invitation that did not establish attendance, and a documented agreement. The grader reads the actual JSON ledger, verifies claim coverage, evidence class, attribution, chronology, claim-specific locators and provenance. It confirms the companion dossier exists, but does not claim to score its editorial quality. It rejects six deliberately bad claim ledgers, fifteen malformed-structure controls (including objects masquerading as evidence arrays, duplicate/unknown cases, and duplicate JSON keys), and accepts its positive control.
 
 | Agent condition | Fresh runs | Claim passes | Complete structured ledgers |
 | --- | ---: | ---: | ---: |

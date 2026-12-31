@@ -1086,7 +1086,7 @@
         {
           "mode": "100644",
           "path": "SKILL.md",
-          "sha": "68c622f953d9e8294a506d86b4e267c8d0a46d3f",
+          "sha": "864a63851d0a1b301c2726729c54dfaa0ace7a73",
           "type": "blob"
         },
         {
@@ -1110,13 +1110,13 @@
         {
           "mode": "100644",
           "path": "scripts/inventory.py",
-          "sha": "4912e28e90076a758cfdca7236951389235e416b",
+          "sha": "b31cb223c78212d997437a8a8bc4e83b907247fb",
           "type": "blob"
         },
         {
           "mode": "100644",
           "path": "scripts/test_inventory.py",
-          "sha": "5f67bad49a26310e13e36b15f615005479d9fba6",
+          "sha": "64bdb3cab1483613c279ea87fe1febe70344a421",
           "type": "blob"
         }
       ],
@@ -1126,7 +1126,7 @@
       "outsidePaths": [],
       "packaging": "self-contained-link-candidate",
       "root": ".agents/skills/native-capability-map",
-      "skillBlob": "68c622f953d9e8294a506d86b4e267c8d0a46d3f"
+      "skillBlob": "864a63851d0a1b301c2726729c54dfaa0ace7a73"
     },
     {
       "detachedRuntime": "not-verified",
@@ -2229,7 +2229,7 @@
         {
           "mode": "100644",
           "path": "evals/research-dossier/README.md",
-          "sha": "6e5883351133fb7355614734d32dc1e7341c1652",
+          "sha": "b3562af430d5799f866972fc8fbd781e89b23a3b",
           "type": "blob"
         }
       ],
@@ -2282,5 +2282,5 @@
   ],
   "schema": "agenttools-skill-portability-v1",
   "scope": "Tracked Markdown links and package member Git objects; dynamic code/dependency/runtime closure not assessed.",
-  "sourceFingerprint": "0c82a7c14b5b3b613dbc726f7493917555e2cfe764f0984fc1f85ffd315bde7b"
+  "sourceFingerprint": "06ec9cd385c7e73f80e3a4e56c2534c5f211d8d3f86721ef0f2b115f4f05dcde"
 }

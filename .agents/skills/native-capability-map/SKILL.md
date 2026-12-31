@@ -18,7 +18,7 @@ python3 -B scripts/inventory.py "$HOME/.codex/skills/.system"
 python3 -B scripts/test_inventory.py -v
 ```
 
-On Windows pass a known local folder to `py -3 scripts/inventory.py`. Do not substitute a network share. Without Python use the host's own registry or mark availability unknown. Exit 0 means the probe finished. Exit 2 flags a missing or inaccessible root, so unresolved names stay unknown. A present marker can be empty, disabled or unusable.
+On Windows pass a known local folder to `py -3 scripts/inventory.py`. Do not substitute a network share. Without Python use the host's own registry or mark availability unknown. Exit 0 means the probe finished. Exit 2 flags a missing or inaccessible root or marker, so unresolved names stay unknown while successfully observed markers remain present. An inaccessible marker must not prevent checking the other named packages in an authorized root. A present marker can be empty, disabled or unusable.
 
 ## Example decision record
 
