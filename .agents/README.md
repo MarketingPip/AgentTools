@@ -35,6 +35,11 @@ Open this repository in Codex and invoke a focused skill by name (for example, `
 | [document-export](skills/document-export/SKILL.md) | Writing · Export a checked PDF or printable HTML. |
 | [dossier-video](skills/dossier-video/SKILL.md) | Video · Turn documented claims into narrated footage. |
 
+| [paul-rand-design](skills/paul-rand-design/SKILL.md) | Apply Paul Rand principles and the 7-criteria rubric to identities and design critiques. |
+| [rand-svg-logo-pipeline](skills/rand-svg-logo-pipeline/SKILL.md) | Engineer SVG logos against deterministic gates (one-color, fax, blur, micro-scale, economy, WCAG) and scalar M. |
+| [design-laws-and-failure-modes](skills/design-laws-and-failure-modes/SKILL.md) | Audit UX with classic design heuristics and operational failure laws. |
+| [karpathy-ralph-casino-ux](skills/karpathy-ralph-casino-ux/SKILL.md) | Tune behavioral game-UX mechanics with keep-or-revert loops under Ontario AGCO guardrails. |
+
 The project follows the [Agent Skills format](https://agentskills.io/specification) and [Codex project skill layout](https://developers.openai.com/codex/skills/). For a maintained external skill, start with [the upstream catalog](../docs/upstream-skills.md).
 
 ## Validation

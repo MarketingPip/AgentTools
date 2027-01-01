@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <path d="M188 132 L64 72 L64 192 Z M324 132 L448 72 L448 192 Z" fill="#000000"/>
+  <path fill-rule="evenodd" d="M204 132 a52 52 0 1 0 104 0 a52 52 0 1 0 -104 0 Z M236 132 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0 Z" fill="#000000"/>
+  <path fill-rule="evenodd" d="M208 200 L304 200 L344 440 L168 440 Z M222 272 L290 272 L296 300 L216 300 Z M206 356 L306 356 L312 384 L200 384 Z" fill="#000000"/>
+</svg>

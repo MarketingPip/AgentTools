@@ -6,6 +6,7 @@ The root [MIT license](LICENSE) applies to original AgentTools material that Mar
 | --- | --- |
 | GSM8K questions and answer keys reproduced under `evals/operator/` | Preserve the [upstream MIT notice](evals/operator/LICENSE.gsm8k) and [source attribution](evals/operator/README.md). |
 | CPI source snapshot and row excerpts in `.agents/skills/web-table-chart/assets/` | U.S. Bureau of Labor Statistics data, separately attributed in [the source record](.agents/skills/web-table-chart/assets/source.json); not claimed as original AgentTools material. |
+| Paul Rand design suite (`.agents/skills/paul-rand-design/`, `rand-svg-logo-pipeline/`, `design-laws-and-failure-modes/`, `karpathy-ralph-casino-ux/`, `evals/paul-rand-logo/`, `docs/universal-design-framework.md`) | User-built suite ported 2026-12-31, MIT with attribution to Jared / MarketingPip. Paul Rand, Andrej Karpathy, and Geoffrey Huntley material is paraphrased/credited nominatively; no endorsement implied. Casino-effect subset merged into karpathy-ralph-casino-ux. |
 | External skill indexes, package dependencies, and linked projects | References and dependency metadata only; the linked material remains under its own terms. |
 | Cinematic archives and recordings, documentary source crops, and other assets or generated bundles without a verified manifest of rights | No permission is granted by this repository's MIT license. Review every included file and nested asset before redistributing. |
 

@@ -22,6 +22,8 @@
 - **Health recall evidence:** [offline workflow and tests](health-recall-evidence/README.md) use synthetic notices for exact DIN/lot matching, revision precedence, provenance and fail-closed checks. No live product was assessed.
 - **Financial data evidence:** [USD/CAD workflow and tests](finance-data-evidence/README.md) exercise exact rounding, currency direction, missing observations and capture provenance. A separate historical Bank of Canada observation was checked. These are domain-tool checks, not agent uplift or investing advice.
 
+- **Paul Rand logo skills:** [paired frozen-model benchmark](paul-rand-logo/README.md), 5 briefs, blind deterministic gate scoring. Round 1 mean M 70.89 baseline (0/5 all-gates) vs 89.05 with skills (3/5); after one revision 74.92 (0/5) vs 89.67 (5/5). Scorer is the suite's own gates, n=5, one model — proves gate-passing robustness, not aesthetic superiority.
+
 ## Next evaluation protocol
 
 Freeze the same model/version, task text, tool access, attempt/token budget and artifact checks. Randomize and blind the condition labels for evaluators. Add hard held-out tasks from writing to true PDF, a failed export, conflicting sources, real browser work, unavailable device/authorization and trivial no-kit questions. Run repeated trials in baseline, kit and kit-with-tool-feedback conditions. Report verified completion, false claims of completion, unnecessary action count, latency/cost and regressions. Use automatic assertions where meaningful. A local language model can judge editorial quality once calibrated on known counterexamples; keep deterministic artifact tests authoritative. Avoid claiming broad gains from one small batch.

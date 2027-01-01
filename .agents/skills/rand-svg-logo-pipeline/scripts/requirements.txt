@@ -1,0 +1,6 @@
+# Pinned from the verified reproduction venv, 2026-12-31 (Python 3.12).
+# System tools also required: pdftoppm (Poppler) and ffmpeg (MP4 reveal only).
+opencv-python-headless==5.1.0.95
+numpy==2.6.0
+pillow==13.0.0
+weasyprint==70.0
