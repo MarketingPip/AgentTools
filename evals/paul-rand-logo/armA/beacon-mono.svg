@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <defs>
+    <clipPath id="c"><circle cx="256" cy="256" r="232"/></clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="232" fill="#000000"/>
+  <g clip-path="url(#c)">
+    <polygon points="256,148 24,84 24,212" fill="#FFFFFF"/>
+    <polygon points="256,148 488,84 488,212" fill="#FFFFFF"/>
+    <polygon points="228,196 284,196 306,424 206,424" fill="#FFFFFF"/>
+    <polygon points="222,252 290,252 296,304 216,304" fill="#000000"/>
+    <polygon points="212,356 300,356 306,424 206,424" fill="#000000"/>
+    <rect x="216" y="176" width="80" height="20" rx="6" fill="#000000"/>
+    <rect x="232" y="126" width="48" height="52" fill="#FFFFFF"/>
+    <rect x="248" y="126" width="16" height="52" fill="#000000"/>
+    <polygon points="218,126 294,126 256,82" fill="#FFFFFF"/>
+    <circle cx="256" cy="74" r="10" fill="#FFFFFF"/>
+    <rect x="242" y="316" width="28" height="46" rx="14" fill="#FFFFFF"/>
+    <path d="M24 424 Q84 384 144 424 T264 424 T384 424 T504 424 L504 512 L24 512 Z" fill="#FFFFFF"/>
+    <path d="M24 452 Q84 420 144 452 T264 452 T384 452 T504 452" fill="none" stroke="#000000" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

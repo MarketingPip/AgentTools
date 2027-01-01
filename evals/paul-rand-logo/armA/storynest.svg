@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <circle cx="256" cy="150" r="62" fill="#FFB703"/>
+  <path d="M306 112 L372 132 L306 162 Z" fill="#E85D26"/>
+  <circle cx="276" cy="134" r="11" fill="#17365D"/>
+  <path d="M212 150 C238 118 282 118 298 150 C278 182 234 186 212 150 Z" fill="#2EC4B6"/>
+  <path d="M104 236 C160 286 352 286 408 236 C392 322 330 366 256 366 C182 366 120 322 104 236 Z" fill="#8A5A33"/>
+  <path d="M124 258 C186 302 326 302 388 258" fill="none" stroke="#5C3A21" stroke-width="16" stroke-linecap="round"/>
+  <path d="M148 306 C204 340 308 340 364 306" fill="none" stroke="#C98A4B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 366 C206 330 128 322 64 344 L64 452 C128 430 206 438 256 474 C306 438 384 430 448 452 L448 344 C384 322 306 330 256 366 Z" fill="#17365D"/>
+  <path d="M256 384 C214 354 148 346 92 362 L92 428 C148 412 214 420 256 450 C298 420 364 412 420 428 L420 362 C364 346 298 354 256 384 Z" fill="#FFF4D6"/>
+  <line x1="256" y1="384" x2="256" y2="450" stroke="#17365D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M122 386 C160 376 198 380 228 396 M284 396 C314 380 352 376 390 386" fill="none" stroke="#2EC4B6" stroke-width="10" stroke-linecap="round"/>
+</svg>
