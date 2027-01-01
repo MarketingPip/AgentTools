@@ -17,7 +17,7 @@ Raw blind scores, mappings, and reproduction controls: [scores.json](scores.json
 | Brief | A M | A gates | B M | B gates | ΔM |
 | --- | ---: | --- | ---: | --- | ---: |
 | aegis | 76.44 | 3/6 | 91.78 | 6/6 | +15.34 |
-| beacon | 70.05 | 5/6 | 87.66 | 5/6 (micro fail) | +17.61 |
+| beacon | 70.05 | 4/6 | 87.66 | 5/6 (micro fail) | +17.61 |
 | ember | 74.40 | 4/6 | 90.49 | 6/6 | +16.09 |
 | storynest | 54.03 | 2/6 | 89.57 | 6/6 | +35.54 |
 | voltpath | 79.55 | 5/6 | 85.77 | 5/6 (micro fail) | +6.22 |
